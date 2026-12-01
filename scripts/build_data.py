@@ -1,8 +1,8 @@
 """Builds src/data/*.json from the Sorted export, the deck lists and the Forge card catalog.
 Run locally (needs the source files); the generated JSON is committed."""
 import csv, re, json, os, sys, collections, unicodedata
-A = '/mnt/user-data/attachments/fdd9ec3a-46fd-5b16-a741-07cae4c59b1f/d4780b4a-3c963e3b-55e3-4dfb-a67a-c77c7fe767c1.csv'
-V = '/home/claude/out/decks/v14/'
+A = '/mnt/user-data/attachments/fdd9ec3a-46fd-5b16-a741-07cae4c59b1f/3df18646-63caa22b-5061-4b27-b553-580b0bbb3b46.csv'  # export of 1 Dec 2026
+V = '/home/claude/out/decks/v15/'
 FORGE = '/tmp/claude-0/-home-claude/fdd9ec3a-46fd-5b16-a741-07cae4c59b1f/scratchpad/forge/forge-gui/res/'
 OUT = os.path.join(os.path.dirname(__file__), '..', 'src', 'data')
 BASIC = {'Plains', 'Island', 'Swamp', 'Mountain', 'Forest'}
@@ -78,7 +78,7 @@ for r in csv.DictReader(open(A, encoding='utf-8').readlines()[1:]):
     k = (r['Set Code'], int(r['Card Number']), r['Printing'])
     inv[k] += int(r['Quantity']); meta[k] = (key(r['Card Name']), r['Rarity'])
 # user corrections after the export (Nov 2026)
-inv[('HOB', 207, 'Normal')] -= 1; inv[('HOB', 207, 'Foil')] += 1; meta[('HOB', 207, 'Foil')] = meta[('HOB', 207, 'Normal')]
+# (the HOB207 normal->foil correction is part of the export since Nov 2026)
 inv = +inv
 for (s, n, pr), (nm, rar) in meta.items():
     cid = f'{s}-{n}'
@@ -126,6 +126,20 @@ def take_listed(nm, s, n):
         k = (s, n, pr)
         if pool[k] > 0: pool[k] -= 1; return k
     return take(nm, n, False)
+# Special basic lands per deck (Dec 2026 land plan); the rest are regular basics
+def LP(**kw): return kw
+LANDPLAN = {
+    ('dwarves', 'Plains'): {('HOB', 313, 'Foil'): 3, ('HOB', 314, 'Foil'): 3, ('HOB', 315, 'Foil'): 3},
+    ('dwarves', 'Mountain'): {('HOB', 192, 'Foil'): 6, ('HOB', 197, 'Foil'): 3},
+    ('wolves', 'Swamp'): {('HOB', 191, 'Foil'): 6, ('HOB', 196, 'Foil'): 3, ('HOB', 196, 'Normal'): 2},
+    ('wolves', 'Forest'): {('HOB', 193, 'Foil'): 6, ('HOB', 198, 'Foil'): 4},
+    ('goblins', 'Mountain'): {('HOB', 197, 'Foil'): 1, ('HOB', 197, 'Normal'): 3},
+    ('goblins', 'Swamp'): {('HOB', 196, 'Normal'): 2},
+    ('humans', 'Plains'): {('HOB', 189, 'Foil'): 6, ('HOB', 194, 'Foil'): 3},
+    ('humans', 'Island'): {('HOB', 190, 'Foil'): 6, ('HOB', 195, 'Foil'): 3, ('HOB', 195, 'Normal'): 2},
+    ('elves', 'Island'): {('HOB', 195, 'Normal'): 2},
+    ('elves', 'Forest'): {('HOB', 198, 'Normal'): 3},
+}
 # Order matters: the decks pick the best copies in priority order. All four first decks
 # (main decks, then spare piles) got every foil and special version before the Elves were built (22 Nov 2026).
 ORDER = [(d, 'main') for d in DECKS[:4]] + [(d, 'spares') for d in DECKS[:4]] + [(DECKS[4], 'main'), (DECKS[4], 'spares')]
@@ -134,14 +148,17 @@ for (did, f, short, built, _), part in ORDER:
     target = loc if built else plan
     for nm, s, n in parse(path):
         if s is None:
-            fancy_basic = [k for k in byname(nm) if score(k) > 0] if (built and part == 'main') else []
-            if fancy_basic:   # e.g. the special Island HOB195 replaces one basic Island
-                k = fancy_basic[0]; pool[k] -= 1; target[f'{did}:{part}'][k] += 1
+            plan_l = LANDPLAN.get((did, nm)) if part == 'main' else None
+            k = next((k for k in plan_l if plan_l[k] > 0 and pool[k] > 0), None) if plan_l else None
+            if k:             # special basics as sorted on 1 Dec 2026
+                plan_l[k] -= 1; pool[k] -= 1; target[f'{did}:{part}'][k] += 1
             else:
                 basics.setdefault(did, collections.Counter())[nm] += 1
             continue
         if did == 'dwarves' and part == 'main' and nm == 'The Misty Mountains Cold':
             k = ('HOB', 104, 'Foil'); pool[k] -= 1       # kept the foil 104 instead of the 321 promo
+        elif did == 'goblins' and part == 'main' and nm == 'Tidings of War':
+            k = take_listed(nm, s, n)                   # the new foil went to Box 2 (Tidings leaves once Smite is bought)
         elif did == 'wolves' and part == 'spares' and nm == 'Nighthowl Pursuer':
             k = take_listed(nm, s, n)                   # foils not swapped in (spare pile still being checked)
         else:

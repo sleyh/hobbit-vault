@@ -42,8 +42,13 @@
    },
    {
     "card": "HOB-90",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "HOB-90",
     "printing": "Normal",
-    "qty": 2
+    "qty": 1
    },
    {
     "card": "HOB-91",
@@ -111,6 +116,16 @@
     "qty": 1
    },
    {
+    "card": "HOB-192",
+    "printing": "Foil",
+    "qty": 6
+   },
+   {
+    "card": "HOB-197",
+    "printing": "Foil",
+    "qty": 3
+   },
+   {
     "card": "HOB-202",
     "printing": "Foil",
     "qty": 2
@@ -164,6 +179,21 @@
     "card": "HOB-311",
     "printing": "Foil",
     "qty": 1
+   },
+   {
+    "card": "HOB-313",
+    "printing": "Foil",
+    "qty": 3
+   },
+   {
+    "card": "HOB-314",
+    "printing": "Foil",
+    "qty": 3
+   },
+   {
+    "card": "HOB-315",
+    "printing": "Foil",
+    "qty": 3
    }
   ],
   "spares": [
@@ -204,7 +234,7 @@
    },
    {
     "card": "HOB-101",
-    "printing": "Normal",
+    "printing": "Foil",
     "qty": 1
    },
    {
@@ -214,12 +244,12 @@
    },
    {
     "card": "HOB-108",
-    "printing": "Normal",
+    "printing": "Foil",
     "qty": 1
    },
    {
     "card": "HOB-109",
-    "printing": "Normal",
+    "printing": "Foil",
     "qty": 1
    },
    {
@@ -263,10 +293,7 @@
     "qty": 1
    }
   ],
-  "basics": {
-   "Mountain": 9,
-   "Plains": 9
-  }
+  "basics": {}
  },
  {
   "id": "wolves",
@@ -292,7 +319,7 @@
    {
     "card": "HOB-75",
     "printing": "Normal",
-    "qty": 2
+    "qty": 1
    },
    {
     "card": "HOB-77",
@@ -312,12 +339,12 @@
    {
     "card": "HOB-81",
     "printing": "Normal",
-    "qty": 2
+    "qty": 1
    },
    {
     "card": "HOB-117",
     "printing": "Normal",
-    "qty": 2
+    "qty": 3
    },
    {
     "card": "HOB-126",
@@ -383,6 +410,36 @@
     "card": "HOB-188",
     "printing": "Normal",
     "qty": 2
+   },
+   {
+    "card": "HOB-191",
+    "printing": "Foil",
+    "qty": 6
+   },
+   {
+    "card": "HOB-193",
+    "printing": "Foil",
+    "qty": 6
+   },
+   {
+    "card": "HOB-196",
+    "printing": "Foil",
+    "qty": 3
+   },
+   {
+    "card": "HOB-196",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "HOB-198",
+    "printing": "Foil",
+    "qty": 4
+   },
+   {
+    "card": "HOB-224",
+    "printing": "Normal",
+    "qty": 1
    },
    {
     "card": "HOB-260",
@@ -487,10 +544,7 @@
     "qty": 1
    }
   ],
-  "basics": {
-   "Forest": 10,
-   "Swamp": 11
-  }
+  "basics": {}
  },
  {
   "id": "goblins",
@@ -504,9 +558,19 @@
   "sleeves": "Gandalf, Spark Starter",
   "main": [
    {
+    "card": "HOC-9",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "HOB-62",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
     "card": "HOB-62",
     "printing": "Normal",
-    "qty": 4
+    "qty": 3
    },
    {
     "card": "HOB-69",
@@ -589,6 +653,21 @@
     "qty": 1
    },
    {
+    "card": "HOB-196",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "HOB-197",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "HOB-197",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
     "card": "HOB-200",
     "printing": "Normal",
     "qty": 3
@@ -615,11 +694,6 @@
    },
    {
     "card": "HOB-227",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
-    "card": "HOB-299",
     "printing": "Normal",
     "qty": 1
    }
@@ -682,7 +756,7 @@
    },
    {
     "card": "HOB-115",
-    "printing": "Normal",
+    "printing": "Foil",
     "qty": 1
    },
    {
@@ -707,8 +781,8 @@
    }
   ],
   "basics": {
-   "Mountain": 10,
-   "Swamp": 11
+   "Mountain": 6,
+   "Swamp": 9
   }
  },
  {
@@ -809,8 +883,13 @@
    },
    {
     "card": "HOB-145",
+    "printing": "Foil",
+    "qty": 2
+   },
+   {
+    "card": "HOB-145",
     "printing": "Normal",
-    "qty": 3
+    "qty": 1
    },
    {
     "card": "HOB-146",
@@ -833,9 +912,29 @@
     "qty": 3
    },
    {
+    "card": "HOB-189",
+    "printing": "Foil",
+    "qty": 6
+   },
+   {
+    "card": "HOB-190",
+    "printing": "Foil",
+    "qty": 6
+   },
+   {
+    "card": "HOB-194",
+    "printing": "Foil",
+    "qty": 3
+   },
+   {
+    "card": "HOB-195",
+    "printing": "Foil",
+    "qty": 3
+   },
+   {
     "card": "HOB-195",
     "printing": "Normal",
-    "qty": 1
+    "qty": 2
    },
    {
     "card": "HOB-218",
@@ -861,7 +960,7 @@
   "spares": [
    {
     "card": "HOB-5",
-    "printing": "Normal",
+    "printing": "Foil",
     "qty": 1
    },
    {
@@ -960,10 +1059,7 @@
     "qty": 1
    }
   ],
-  "basics": {
-   "Island": 10,
-   "Plains": 9
-  }
+  "basics": {}
  },
  {
   "id": "elves",
@@ -979,12 +1075,7 @@
    {
     "card": "HOB-37",
     "printing": "Foil",
-    "qty": 1
-   },
-   {
-    "card": "HOB-37",
-    "printing": "Normal",
-    "qty": 1
+    "qty": 2
    },
    {
     "card": "HOB-39",
@@ -994,12 +1085,12 @@
    {
     "card": "HOB-48",
     "printing": "Foil",
-    "qty": 1
+    "qty": 2
    },
    {
     "card": "HOB-48",
     "printing": "Normal",
-    "qty": 3
+    "qty": 2
    },
    {
     "card": "HOB-118",
@@ -1019,11 +1110,6 @@
    {
     "card": "HOB-121",
     "printing": "Foil",
-    "qty": 1
-   },
-   {
-    "card": "HOB-124",
-    "printing": "Normal",
     "qty": 1
    },
    {
@@ -1112,7 +1198,22 @@
     "qty": 1
    },
    {
+    "card": "HOB-195",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "HOB-198",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
     "card": "HOB-213",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "HOB-230",
     "printing": "Normal",
     "qty": 1
    },
@@ -1220,8 +1321,8 @@
    }
   ],
   "basics": {
-   "Forest": 9,
-   "Island": 8
+   "Forest": 6,
+   "Island": 6
   }
  }
 ]

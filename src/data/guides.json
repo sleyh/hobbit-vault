@@ -282,7 +282,11 @@
    },
    "Smaug, Wicked Worm": {
     "role": "5/5 flyer that draws when you spend Treasure.",
-    "play": "Best after The Sackville-Bagginses made a Treasure; spend it on your next spell to draw."
+    "play": "Spend a Treasure from Smaug's attacks or Glóin on your next spell to draw."
+   },
+   "Smaug the Impenetrable": {
+    "role": "7-mana 8/7 flyer with haste and indestructible.",
+    "play": "Your finisher: it attacks the turn it lands and survives their removal and blockers."
    },
    "Goblin-town": {
     "role": "Dual land that can grow a Goblin by +2.",
@@ -468,9 +472,9 @@
     "role": "Finds a permanent and swings big on land drops.",
     "play": "Play it then a land in the same turn so it attacks as a 6/6."
    },
-   "Down in the Valley": {
-    "role": "Finds a land, then makes an Elf per land drop.",
-    "play": "Turn-3 play: chapter I finds a land, chapter II makes tokens."
+   "Beorn the Fierce": {
+    "role": "5-mana 6/6 trampler; each combat it turns one creature into a +2/+2 Bear with trample.",
+    "play": "Every turn make another creature a Bear; with three Bears (Beorn counts) you also draw two each combat."
    },
    "Galion, Elvenking's Butler": {
     "role": "4/4 that copies its size onto another attacker.",
