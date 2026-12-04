@@ -267,6 +267,9 @@ G['rabbits'] = {'main': {
   "Byrke, Long Ear of the Law": ("4/4 vigilance that puts counters and doubles blockers' trouble.", "Your bomb: counters on two creatures, then attack."),
   "Serra Redeemer": ("2/4 flyer that gives small creatures two counters.", "Play before your tokens so each gets +2/+2."),
   "Rabid Bite": ("Your creature deals damage to theirs.", "Use with Druid of the Spade or Burrowguard Mentor."),
+  "Vigorbloom Charm": ("Protects a creature (hexproof, indestructible) or pumps your team.", "Hold it up against removal or a board wipe."),
+  "Eager Glyphmage": ("3/3 that brings a 1/1 flying token.", "The token draws with Caretaker's Talent and turns on Druid of the Spade."),
+  "Spiritcall Enthusiast": ("3/3 that becomes prepared whenever tokens enter.", "Play it before your token makers to cast its spell side for free."),
 }, 'spares': {}}
 G['otters'] = {'main': {
   "Bria, Riptide Rogue": ("Gives your creatures prowess and makes one unblockable per spell.", "Your engine: protect it and cast a spell every turn."),
@@ -288,6 +291,16 @@ G['otters'] = {'main': {
   "War Squeak": ("+1/+1 and haste; one blocker can't block.", "Cheap spell that triggers prowess."),
   "Sword of Vengeance": ("+2/+0, first strike, vigilance, trample, haste.", "Best on an unblockable creature."),
   "Patchwork Banner": ("+1/+1 to a creature type and mana.", "Name Otter."),
+  "Archmage Emeritus": ("Draws a card for every instant or sorcery you cast.", "Your best engine: play it, then chain cheap spells."),
+  "Geist of Saint Thalia": ("1/2 flyer; your noncreature spells cost 1 less.", "Turn-2 play that makes every spell turn cheaper."),
+  "Tome Blast": ("2 damage, again from the graveyard later.", "Kill a small creature now and another one late."),
+  "Manhole Missile": ("3 damage to a creature at instant speed.", "Kill a blocker before combat or an attacker after."),
+  "Shellshock": ("X damage to one creature of each opponent.", "Scales into late-game removal."),
+  "Quick Study": ("Draw two at instant speed.", "Cast it at the end of their turn."),
+  "Essence Scatter": ("Counters a creature spell.", "Hold it up for their biggest creature."),
+  "Slash, Reptile Rampager": ("5-mana 7/5 that pings the opponent for 2 per creature you add.", "Your finisher; play creatures after it."),
+  "Visionary's Dance": ("Two 3/3 flyers, or cycle it early.", "Cycle it for 2 if you need a land; cast it late."),
+  "Heated Argument": ("6 damage to a creature.", "Your answer to their biggest creature."),
 }, 'spares': {}}
 
 out = {d: {'plan': PLANS[d], 'main': {k: {'role': r, 'play': p} for k, (r, p) in v['main'].items()}, 'spares': v['spares']} for d, v in G.items()}

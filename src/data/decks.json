@@ -1342,6 +1342,11 @@
     "qty": 4
    },
    {
+    "card": "SOS-11",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
     "card": "BLB-15",
     "printing": "Normal",
     "qty": 1
@@ -1352,19 +1357,9 @@
     "qty": 2
    },
    {
-    "card": "BLB-17",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
     "card": "BLB-25",
     "printing": "Normal",
     "qty": 2
-   },
-   {
-    "card": "BLB-26",
-    "printing": "Normal",
-    "qty": 1
    },
    {
     "card": "BLB-27",
@@ -1377,19 +1372,24 @@
     "qty": 2
    },
    {
+    "card": "SOS-33",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
     "card": "BLB-37",
     "printing": "Normal",
     "qty": 3
    },
    {
+    "card": "FRA-160",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
     "card": "BLB-170",
     "printing": "Normal",
     "qty": 4
-   },
-   {
-    "card": "BLB-181",
-    "printing": "Normal",
-    "qty": 1
    },
    {
     "card": "BLB-187",
@@ -1450,12 +1450,17 @@
   "sleeves": "Bloomburrow",
   "main": [
    {
-    "card": "BLB-42",
-    "printing": "Normal",
+    "card": "TMC-25",
+    "printing": "Surge Foil",
     "qty": 1
    },
    {
-    "card": "BLB-59",
+    "card": "SOS-47",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "SOS-47",
     "printing": "Normal",
     "qty": 1
    },
@@ -1463,6 +1468,11 @@
     "card": "BLB-64",
     "printing": "Normal",
     "qty": 3
+   },
+   {
+    "card": "SOS-65",
+    "printing": "Normal",
+    "qty": 1
    },
    {
     "card": "BLB-72",
@@ -1475,7 +1485,17 @@
     "qty": 1
    },
    {
-    "card": "BLB-77",
+    "card": "TMT-94",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "SOS-118",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "SOS-135",
     "printing": "Normal",
     "qty": 1
    },
@@ -1490,17 +1510,22 @@
     "qty": 3
    },
    {
-    "card": "BLB-157",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
-    "card": "BLB-160",
+    "card": "SPG-150",
     "printing": "Normal",
     "qty": 1
    },
    {
     "card": "BLB-204",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TMT-208",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "FRA-214",
     "printing": "Normal",
     "qty": 1
    },
@@ -1515,34 +1540,14 @@
     "qty": 1
    },
    {
+    "card": "SOS-242",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
     "card": "BLB-243",
     "printing": "Normal",
     "qty": 3
-   },
-   {
-    "card": "BLB-245",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
-    "card": "BLB-246",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
-    "card": "BLB-247",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
-    "card": "BLB-250",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
-    "card": "BLB-251",
-    "printing": "Normal",
-    "qty": 1
    },
    {
     "card": "BLB-255",
@@ -1573,11 +1578,6 @@
     "card": "BLB-391",
     "printing": "Normal",
     "qty": 3
-   },
-   {
-    "card": "BLB-395",
-    "printing": "Normal",
-    "qty": 1
    },
    {
     "card": "BLB-397",

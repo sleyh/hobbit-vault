@@ -72,9 +72,13 @@ for c in catalog.values():
 print('no oracle for', sorted(set(missing)), file=sys.stderr)
 
 # ---------- inventory ----------
+# cards from other sets that play in the Bloomburrow decks (Dec 2026)
+EXTRA_CARDS = {"Vigorbloom Charm", "Eager Glyphmage", "Spiritcall Enthusiast", "Archmage Emeritus", "Geist of Saint Thalia",
+               "Tome Blast", "Manhole Missile", "Shellshock", "Quick Study", "Essence Scatter", "Slash, Reptile Rampager",
+               "Visionary's Dance", "Heated Argument"}
 inv = collections.Counter(); meta = {}
 for r in csv.DictReader(open(A, encoding='utf-8').readlines()[1:]):
-    if r['Set Code'] not in ('HOB', 'HOC', 'BLB'): continue
+    if r['Set Code'] not in ('HOB', 'HOC', 'BLB') and key(r['Card Name']) not in EXTRA_CARDS: continue
     k = (r['Set Code'], int(r['Card Number']), r['Printing'])
     inv[k] += int(r['Quantity']); meta[k] = (key(r['Card Name']), r['Rarity'])
 # user corrections after the export (Nov 2026)
@@ -93,7 +97,7 @@ def parse(p):
     out = []
     for l in open(p, encoding='utf-8'):
         l = l.strip()
-        m = re.match(r'(\d+)\s+(.+?)\s+\((HOB|HOC|BLB)\)\s+(\d+)', l)
+        m = re.match(r'(\d+)\s+(.+?)\s+\((HOB|HOC|BLB|SOS|FRA|SPG|TMT|TMC)\)\s+(\d+)', l)
         if m: out += [(m.group(2), m.group(3), int(m.group(4)))] * int(m.group(1)); continue
         m = re.match(r'(\d+)\s+(\w+)$', l)
         if m and m.group(2) in BASIC: out += [(m.group(2), None, None)] * int(m.group(1))
@@ -178,7 +182,7 @@ for k, q in pool.items():
     if q > 0: bynum[k[:2]].append(k)
 for (s, n), ks in bynum.items():
     rar = meta[ks[0]][1]
-    if s == 'BLB':   # Bloomburrow cards not in a deck: their own box
+    if s not in ('HOB', 'HOC'):   # Bloomburrow (and other non-Hobbit) cards not in a deck: their own box
         for k in ks: loc['blb'][k] += pool[k]
         continue
     if s == 'HOC' or n > 188 or rar in ('rare', 'mythic'):

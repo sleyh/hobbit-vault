@@ -24,8 +24,11 @@ const pick = (c) => {
 }
 try {
   const out = {}
-  for (const set of ['hob', 'hoc', 'blb']) {
-    const en = await all(`set:${set} lang:en`)
+  // sets of cards that play in the Bloomburrow decks are optional: a failing one is skipped
+  const OPTIONAL = new Set(['sos', 'fra', 'spg', 'tmt', 'tmc'])
+  for (const set of ['hob', 'hoc', 'blb', 'sos', 'fra', 'spg', 'tmt', 'tmc']) {
+    let en = []
+    try { en = await all(`set:${set} lang:en`) } catch (e) { if (!OPTIONAL.has(set)) throw e; console.warn('skipped set', set, e.message); continue }
     let de = []
     try { de = await all(`set:${set} lang:de`) } catch (e) { console.warn('no German printings for', set, e.message) }
     for (const c of en) {

@@ -652,6 +652,18 @@
    "Rabid Bite": {
     "role": "Your creature deals damage to theirs.",
     "play": "Use with Druid of the Spade or Burrowguard Mentor."
+   },
+   "Vigorbloom Charm": {
+    "role": "Protects a creature (hexproof, indestructible) or pumps your team.",
+    "play": "Hold it up against removal or a board wipe."
+   },
+   "Eager Glyphmage": {
+    "role": "3/3 that brings a 1/1 flying token.",
+    "play": "The token draws with Caretaker's Talent and turns on Druid of the Spade."
+   },
+   "Spiritcall Enthusiast": {
+    "role": "3/3 that becomes prepared whenever tokens enter.",
+    "play": "Play it before your token makers to cast its spell side for free."
    }
   },
   "spares": {}
@@ -734,6 +746,46 @@
    "Patchwork Banner": {
     "role": "+1/+1 to a creature type and mana.",
     "play": "Name Otter."
+   },
+   "Archmage Emeritus": {
+    "role": "Draws a card for every instant or sorcery you cast.",
+    "play": "Your best engine: play it, then chain cheap spells."
+   },
+   "Geist of Saint Thalia": {
+    "role": "1/2 flyer; your noncreature spells cost 1 less.",
+    "play": "Turn-2 play that makes every spell turn cheaper."
+   },
+   "Tome Blast": {
+    "role": "2 damage, again from the graveyard later.",
+    "play": "Kill a small creature now and another one late."
+   },
+   "Manhole Missile": {
+    "role": "3 damage to a creature at instant speed.",
+    "play": "Kill a blocker before combat or an attacker after."
+   },
+   "Shellshock": {
+    "role": "X damage to one creature of each opponent.",
+    "play": "Scales into late-game removal."
+   },
+   "Quick Study": {
+    "role": "Draw two at instant speed.",
+    "play": "Cast it at the end of their turn."
+   },
+   "Essence Scatter": {
+    "role": "Counters a creature spell.",
+    "play": "Hold it up for their biggest creature."
+   },
+   "Slash, Reptile Rampager": {
+    "role": "5-mana 7/5 that pings the opponent for 2 per creature you add.",
+    "play": "Your finisher; play creatures after it."
+   },
+   "Visionary's Dance": {
+    "role": "Two 3/3 flyers, or cycle it early.",
+    "play": "Cycle it for 2 if you need a land; cast it late."
+   },
+   "Heated Argument": {
+    "role": "6 damage to a creature.",
+    "play": "Your answer to their biggest creature."
    }
   },
   "spares": {}
