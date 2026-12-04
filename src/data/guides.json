@@ -42,6 +42,18 @@
     "role": "Makes a Treasure every turn and can turn into a 6/6 flying Dragon.",
     "play": "Best on turn 3 with Dori or Smaug out. The Treasures also count for Storied and fuel Smaug's attack trigger."
    },
+   "Óin the Brave": {
+    "role": "2-mana 1/3 Dwarf that loots, with haste and +1/+0 once Storied is on.",
+    "play": "Early blocker against small attackers; discard extra lands to draw."
+   },
+   "Gandalf, Spark Starter": {
+    "role": "6-mana 4/3 reach that deals 3 damage split as you like.",
+    "play": "Kill up to three Pests or goblins, or finish off a damaged blocker."
+   },
+   "Magnificent End": {
+    "role": "5 damage to a creature; costs 2 if it targets a tapped one.",
+    "play": "Kill an attacker after it taps, or a creature tapped for mana."
+   },
    "Pinecone Strike": {
     "role": "Cheap instant removal that exiles, or kills a Pest or Treasure token.",
     "play": "Use it on blockers before combat, or choose both modes to kill a creature and a token at once."
