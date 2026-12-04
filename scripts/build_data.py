@@ -160,6 +160,8 @@ for (did, f, short, built, _), part in ORDER:
             continue
         if did == 'dwarves' and part == 'main' and nm == 'The Misty Mountains Cold':
             k = ('HOB', 104, 'Foil'); pool[k] -= 1       # kept the foil 104 instead of the 321 promo
+        elif did == 'dwarves' and nm == 'Magnificent End':
+            k = take_listed(nm, s, n)                   # normal from Box 3; the foil stays in the Humans spares
         elif did == 'goblins' and nm == 'Tidings of War':
             k = take_listed(nm, s, n)                   # the new foil went to Box 2 (Tidings leaves once Smite is bought)
         elif did == 'wolves' and part == 'spares' and nm == 'Nighthowl Pursuer':

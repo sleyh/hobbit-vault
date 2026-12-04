@@ -26,7 +26,7 @@
     "qty": 1
    },
    {
-    "card": "HOB-23",
+    "card": "HOB-20",
     "printing": "Normal",
     "qty": 1
    },
@@ -66,9 +66,14 @@
     "qty": 1
    },
    {
-    "card": "HOB-107",
+    "card": "HOB-106",
     "printing": "Foil",
     "qty": 1
+   },
+   {
+    "card": "HOB-107",
+    "printing": "Foil",
+    "qty": 2
    },
    {
     "card": "HOB-110",
@@ -84,21 +89,6 @@
     "card": "HOB-172",
     "printing": "Foil",
     "qty": 2
-   },
-   {
-    "card": "HOB-175",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
-    "card": "HOB-176",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
-    "card": "HOB-179",
-    "printing": "Foil",
-    "qty": 1
    },
    {
     "card": "HOB-185",
@@ -129,6 +119,11 @@
     "card": "HOB-202",
     "printing": "Foil",
     "qty": 2
+   },
+   {
+    "card": "HOB-203",
+    "printing": "Foil",
+    "qty": 1
    },
    {
     "card": "HOB-207",
@@ -234,11 +229,6 @@
    },
    {
     "card": "HOB-101",
-    "printing": "Foil",
-    "qty": 1
-   },
-   {
-    "card": "HOB-106",
     "printing": "Foil",
     "qty": 1
    },
