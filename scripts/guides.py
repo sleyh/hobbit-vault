@@ -9,6 +9,8 @@ PLANS = {
     'goblins': "Removal and Amass. Kill everything that matters, keep feeding counters to one Goblin Army, and let The Great Goblin and Bolg turn those counters into damage.",
     'humans': "Tempo and card draw. Draw your second card every turn to grow Bard, the Apothecaries and the Flock, hold counterspells for board wipes and win in the air.",
     'elves': "Ramp and Landfall. Play extra lands every turn, let each land drop grow your Elves and make tokens, then finish with big Landfall turns.",
+    'rabbits': "Go wide. Flood the board with Rabbits and tokens, draw cards off every token with Caretaker's Talent, then pump the whole team and attack.",
+    'otters': "Spells and prowess. Cast cheap noncreature spells every turn so Bria, Tempest Angler and Kindlespark Duo grow and ping, burn their blockers and slip an unblockable attacker through.",
 }
 
 G = {
@@ -240,6 +242,50 @@ G = {
  },
 },
 }
+
+G['rabbits'] = {'main': {
+  "Banishing Light": ("Exiles any nonland permanent.", "Save it for their best creature or a nasty enchantment."),
+  "Caretaker's Talent": ("Draws a card whenever tokens enter.", "Play it before Hop to It or Carrot Cake; level 2 copies a token later."),
+  "Carrot Cake": ("Food that makes a Rabbit when it enters and when you eat it.", "Two Rabbits for two mana over time; turns on Druid of the Spade."),
+  "Harvestrite Host": ("3/3 that pumps an attacker and draws on the second Rabbit each turn.", "Play it after a Rabbit has entered this turn to draw."),
+  "Hop to It": ("Three 1/1 Rabbits.", "Best with Caretaker's Talent or Burrowguard Mentor out."),
+  "Intrepid Rabbit": ("3/2 that pumps a creature as it enters; offspring copy.", "Pay offspring when you have the mana; both triggers pump."),
+  "Pileated Provisioner": ("3/4 flyer that puts a counter on a ground creature.", "Put the counter on Druid of the Spade or a token."),
+  "Rabbit Response": ("+2/+1 to your whole team at instant speed.", "Cast after blocks for a big alpha strike."),
+  "Repel Calamity": ("Kills a creature with power or toughness 4+.", "Your answer to their big threats."),
+  "Seasoned Warrenguard": ("1-drop that hits for 3 when you have a token.", "Turn-1 play; attacks hard once a token is out."),
+  "Warren Elder": ("2/2 that pumps the whole team for 4.", "Mana sink in the late game: pump before blockers."),
+  "Druid of the Spade": ("4/3 trampler while you control a token.", "Play a token maker first."),
+  "Keen-Eyed Curator": ("3/3 for 2 that grows to 7/7 by exiling cards from graveyards.", "Exile one card a turn; aim for creature, land, instant and sorcery."),
+  "Pawpatch Recruit": ("1-drop trampler that protects your creatures.", "Holds off removal on your team; offspring later for two."),
+  "Treeguard Duo": ("3/4 that pumps a creature by your creature count.", "Play it before combat on a wide board."),
+  "Burrowguard Mentor": ("Grows with every creature you control; trample.", "Play it after your tokens: often a 5/5 or bigger."),
+  "Finneas, Ace Archer": ("Puts counters on every token and Rabbit when it attacks.", "Attack every turn to grow the whole team."),
+  "Byrke, Long Ear of the Law": ("4/4 vigilance that puts counters and doubles blockers' trouble.", "Your bomb: counters on two creatures, then attack."),
+  "Serra Redeemer": ("2/4 flyer that gives small creatures two counters.", "Play before your tokens so each gets +2/+2."),
+  "Rabid Bite": ("Your creature deals damage to theirs.", "Use with Druid of the Spade or Burrowguard Mentor."),
+}, 'spares': {}}
+G['otters'] = {'main': {
+  "Bria, Riptide Rogue": ("Gives your creatures prowess and makes one unblockable per spell.", "Your engine: protect it and cast a spell every turn."),
+  "Tempest Angler": ("Grows with every noncreature spell.", "Turn-2 play, then follow with cheap spells."),
+  "Kindlespark Duo": ("Pings the opponent and untaps on every noncreature spell.", "Tap it, cast a spell, tap it again."),
+  "Thieving Otter": ("Draws a card when it hits the opponent.", "Make it unblockable with Bria."),
+  "Pearl of Wisdom": ("Draw two, cheaper with an Otter out.", "Cast with an Otter out for 2 mana."),
+  "Flame Lash": ("4 damage to any target at instant speed.", "Kill a blocker or finish the opponent."),
+  "Charmed Sleep": ("Locks down their best creature.", "Use on something Flame Lash can't kill."),
+  "Spellgyre": ("Counterspell or draw two.", "Hold it for a board wipe or bomb; else draw at end of turn."),
+  "Mind Spring": ("Draw X cards.", "Late-game refuel."),
+  "Quaketusk Boar": ("5/5 haste, trample, reach for 5.", "Hits the turn it lands; also blocks flyers."),
+  "Junkblade Bruiser": ("4/5 trampler that grows when you spend 4 mana.", "Cast with red or green mana."),
+  "Alania, Divergent Storm": ("Copies your first instant, sorcery or Otter each turn.", "Copy Flame Lash or Pearl of Wisdom."),
+  "Splash Lasher": ("3/3 that taps and bounces a creature; offspring copy.", "Pay offspring to bounce two blockers."),
+  "Teapot Slinger": ("3/4 menace that pings for 2 when you spend 4 mana.", "Cast two spells in one turn for the damage."),
+  "Barkform Harvester": ("Changeling 2/3 reach blocker.", "Counts as an Otter for Pearl of Wisdom and Bria."),
+  "Three Tree Mascot": ("Changeling mana creature.", "Counts as an Otter; fixes your colors."),
+  "War Squeak": ("+1/+1 and haste; one blocker can't block.", "Cheap spell that triggers prowess."),
+  "Sword of Vengeance": ("+2/+0, first strike, vigilance, trample, haste.", "Best on an unblockable creature."),
+  "Patchwork Banner": ("+1/+1 to a creature type and mana.", "Name Otter."),
+}, 'spares': {}}
 
 out = {d: {'plan': PLANS[d], 'main': {k: {'role': r, 'play': p} for k, (r, p) in v['main'].items()}, 'spares': v['spares']} for d, v in G.items()}
 path = os.path.join(os.path.dirname(__file__), '..', 'src', 'data', 'guides.json')

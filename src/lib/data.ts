@@ -32,7 +32,9 @@ export const LOCATION_LABEL: Record<string, string> = {
   'goblins:main': 'Goblins deck', 'goblins:spares': 'Goblins spares',
   'humans:main': 'Humans deck', 'humans:spares': 'Humans spares',
   'elves:main': 'Elves deck', 'elves:spares': 'Elves spares',
-  box2: 'Box 2', box3: 'Box 3',
+  'rabbits:main': 'Rabbits deck', 'rabbits:spares': 'Rabbits spares',
+  'otters:main': 'Otters deck', 'otters:spares': 'Otters spares',
+  box2: 'Box 2', box3: 'Box 3', blb: 'Bloomburrow box',
 }
 export const COLOR_HEX: Record<Color, string> = { W: '#efe3bd', U: '#4f9ed6', B: '#8f7aa3', R: '#e2563a', G: '#5fae63' }
 export const RARITY_HEX: Record<string, string> = { common: '#cfc6b4', uncommon: '#a9c3d3', rare: '#e3b553', mythic: '#ef6a34', land: '#cfc6b4' }

@@ -4,10 +4,11 @@ import { byId, Card, Copy, copies, decks, getMoves, LOCATION_LABEL, moveCopy, Pr
 import { useVersion } from '../lib/useVersion'
 import { CardImg } from './CardImage'
 
-const PLACES = ['box2', 'box3', ...decks.flatMap((d) => [`${d.id}:main`, `${d.id}:spares`])]
+const PLACES = ['box2', 'box3', 'blb', ...decks.flatMap((d) => d.spares.length ? [`${d.id}:main`, `${d.id}:spares`] : [`${d.id}:main`])]
 const BLURB: Record<string, string> = {
   box2: 'One of every card number, plus every rare, mythic, foil and special version.',
   box3: 'Spare normal commons and uncommons.',
+  blb: 'Bloomburrow cards that are not in the Rabbits or Otters deck.',
 }
 const HOLD_MS = 320
 const COLORS: Record<string, string[]> = Object.fromEntries(decks.map((d) => [d.id, d.colors]))

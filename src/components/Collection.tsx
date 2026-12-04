@@ -6,7 +6,7 @@ import { useVersion } from '../lib/useVersion'
 
 const COLORS: Color[] = ['W', 'U', 'B', 'R', 'G']
 const PLACES = [
-  { id: 'any', label: 'Anywhere' }, { id: 'decks', label: 'In decks' }, { id: 'box2', label: 'Box 2' }, { id: 'box3', label: 'Box 3' },
+  { id: 'any', label: 'Anywhere' }, { id: 'decks', label: 'In decks' }, { id: 'box2', label: 'Box 2' }, { id: 'box3', label: 'Box 3' }, { id: 'blb', label: 'Bloomburrow' },
 ]
 const docs = cards.map((c) => ({ id: c.id, name: c.name, de: deName(c), types: c.types, text: c.text, adv: c.adventure?.name || '', num: String(c.num) }))
 const fuse = new Fuse(docs, { keys: [{ name: 'name', weight: 3 }, { name: 'de', weight: 3 }, { name: 'adv', weight: 2 }, { name: 'types', weight: 1.5 }, { name: 'text', weight: 0.6 }, { name: 'num', weight: 2 }], threshold: 0.32, ignoreLocation: true })
@@ -27,10 +27,10 @@ export function Collection({ onCard }: { onCard: (c: Card, p: Printing) => void 
       const vs = copies.filter((v) => v.card === id)
       if (!vs.length) { if (!mine && !fancy && place === 'any') rows.push({ card: c, printing: 'Normal', qty: 0 }); continue }
       for (const v of vs) {
-        if (fancy && v.printing === 'Normal' && c.num <= 188) continue
+        if (fancy && v.printing === 'Normal' && (c.set !== 'HOB' || c.num <= 188)) continue
         const locs = Object.keys(v.locations)
         if (place === 'decks' && !locs.some((l) => l.includes(':'))) continue
-        if ((place === 'box2' || place === 'box3') && !locs.includes(place)) continue
+        if ((place === 'box2' || place === 'box3' || place === 'blb') && !locs.includes(place)) continue
         rows.push({ card: c, printing: v.printing, qty: place === 'any' ? v.qty : locs.filter((l) => (place === 'decks' ? l.includes(':') : l === place)).reduce((a, l) => a + v.locations[l], 0) })
       }
     }

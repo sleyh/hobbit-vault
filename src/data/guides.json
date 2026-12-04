@@ -557,5 +557,173 @@
    "Woodland Weavemaster": "Swap in for Elf-only mana ramp.",
    "Thranduil, the Elvenking": "Needs black mana; only with a splash."
   }
+ },
+ "rabbits": {
+  "plan": "Go wide. Flood the board with Rabbits and tokens, draw cards off every token with Caretaker's Talent, then pump the whole team and attack.",
+  "main": {
+   "Banishing Light": {
+    "role": "Exiles any nonland permanent.",
+    "play": "Save it for their best creature or a nasty enchantment."
+   },
+   "Caretaker's Talent": {
+    "role": "Draws a card whenever tokens enter.",
+    "play": "Play it before Hop to It or Carrot Cake; level 2 copies a token later."
+   },
+   "Carrot Cake": {
+    "role": "Food that makes a Rabbit when it enters and when you eat it.",
+    "play": "Two Rabbits for two mana over time; turns on Druid of the Spade."
+   },
+   "Harvestrite Host": {
+    "role": "3/3 that pumps an attacker and draws on the second Rabbit each turn.",
+    "play": "Play it after a Rabbit has entered this turn to draw."
+   },
+   "Hop to It": {
+    "role": "Three 1/1 Rabbits.",
+    "play": "Best with Caretaker's Talent or Burrowguard Mentor out."
+   },
+   "Intrepid Rabbit": {
+    "role": "3/2 that pumps a creature as it enters; offspring copy.",
+    "play": "Pay offspring when you have the mana; both triggers pump."
+   },
+   "Pileated Provisioner": {
+    "role": "3/4 flyer that puts a counter on a ground creature.",
+    "play": "Put the counter on Druid of the Spade or a token."
+   },
+   "Rabbit Response": {
+    "role": "+2/+1 to your whole team at instant speed.",
+    "play": "Cast after blocks for a big alpha strike."
+   },
+   "Repel Calamity": {
+    "role": "Kills a creature with power or toughness 4+.",
+    "play": "Your answer to their big threats."
+   },
+   "Seasoned Warrenguard": {
+    "role": "1-drop that hits for 3 when you have a token.",
+    "play": "Turn-1 play; attacks hard once a token is out."
+   },
+   "Warren Elder": {
+    "role": "2/2 that pumps the whole team for 4.",
+    "play": "Mana sink in the late game: pump before blockers."
+   },
+   "Druid of the Spade": {
+    "role": "4/3 trampler while you control a token.",
+    "play": "Play a token maker first."
+   },
+   "Keen-Eyed Curator": {
+    "role": "3/3 for 2 that grows to 7/7 by exiling cards from graveyards.",
+    "play": "Exile one card a turn; aim for creature, land, instant and sorcery."
+   },
+   "Pawpatch Recruit": {
+    "role": "1-drop trampler that protects your creatures.",
+    "play": "Holds off removal on your team; offspring later for two."
+   },
+   "Treeguard Duo": {
+    "role": "3/4 that pumps a creature by your creature count.",
+    "play": "Play it before combat on a wide board."
+   },
+   "Burrowguard Mentor": {
+    "role": "Grows with every creature you control; trample.",
+    "play": "Play it after your tokens: often a 5/5 or bigger."
+   },
+   "Finneas, Ace Archer": {
+    "role": "Puts counters on every token and Rabbit when it attacks.",
+    "play": "Attack every turn to grow the whole team."
+   },
+   "Byrke, Long Ear of the Law": {
+    "role": "4/4 vigilance that puts counters and doubles blockers' trouble.",
+    "play": "Your bomb: counters on two creatures, then attack."
+   },
+   "Serra Redeemer": {
+    "role": "2/4 flyer that gives small creatures two counters.",
+    "play": "Play before your tokens so each gets +2/+2."
+   },
+   "Rabid Bite": {
+    "role": "Your creature deals damage to theirs.",
+    "play": "Use with Druid of the Spade or Burrowguard Mentor."
+   }
+  },
+  "spares": {}
+ },
+ "otters": {
+  "plan": "Spells and prowess. Cast cheap noncreature spells every turn so Bria, Tempest Angler and Kindlespark Duo grow and ping, burn their blockers and slip an unblockable attacker through.",
+  "main": {
+   "Bria, Riptide Rogue": {
+    "role": "Gives your creatures prowess and makes one unblockable per spell.",
+    "play": "Your engine: protect it and cast a spell every turn."
+   },
+   "Tempest Angler": {
+    "role": "Grows with every noncreature spell.",
+    "play": "Turn-2 play, then follow with cheap spells."
+   },
+   "Kindlespark Duo": {
+    "role": "Pings the opponent and untaps on every noncreature spell.",
+    "play": "Tap it, cast a spell, tap it again."
+   },
+   "Thieving Otter": {
+    "role": "Draws a card when it hits the opponent.",
+    "play": "Make it unblockable with Bria."
+   },
+   "Pearl of Wisdom": {
+    "role": "Draw two, cheaper with an Otter out.",
+    "play": "Cast with an Otter out for 2 mana."
+   },
+   "Flame Lash": {
+    "role": "4 damage to any target at instant speed.",
+    "play": "Kill a blocker or finish the opponent."
+   },
+   "Charmed Sleep": {
+    "role": "Locks down their best creature.",
+    "play": "Use on something Flame Lash can't kill."
+   },
+   "Spellgyre": {
+    "role": "Counterspell or draw two.",
+    "play": "Hold it for a board wipe or bomb; else draw at end of turn."
+   },
+   "Mind Spring": {
+    "role": "Draw X cards.",
+    "play": "Late-game refuel."
+   },
+   "Quaketusk Boar": {
+    "role": "5/5 haste, trample, reach for 5.",
+    "play": "Hits the turn it lands; also blocks flyers."
+   },
+   "Junkblade Bruiser": {
+    "role": "4/5 trampler that grows when you spend 4 mana.",
+    "play": "Cast with red or green mana."
+   },
+   "Alania, Divergent Storm": {
+    "role": "Copies your first instant, sorcery or Otter each turn.",
+    "play": "Copy Flame Lash or Pearl of Wisdom."
+   },
+   "Splash Lasher": {
+    "role": "3/3 that taps and bounces a creature; offspring copy.",
+    "play": "Pay offspring to bounce two blockers."
+   },
+   "Teapot Slinger": {
+    "role": "3/4 menace that pings for 2 when you spend 4 mana.",
+    "play": "Cast two spells in one turn for the damage."
+   },
+   "Barkform Harvester": {
+    "role": "Changeling 2/3 reach blocker.",
+    "play": "Counts as an Otter for Pearl of Wisdom and Bria."
+   },
+   "Three Tree Mascot": {
+    "role": "Changeling mana creature.",
+    "play": "Counts as an Otter; fixes your colors."
+   },
+   "War Squeak": {
+    "role": "+1/+1 and haste; one blocker can't block.",
+    "play": "Cheap spell that triggers prowess."
+   },
+   "Sword of Vengeance": {
+    "role": "+2/+0, first strike, vigilance, trample, haste.",
+    "play": "Best on an unblockable creature."
+   },
+   "Patchwork Banner": {
+    "role": "+1/+1 to a creature type and mana.",
+    "play": "Name Otter."
+   }
+  },
+  "spares": {}
  }
 }

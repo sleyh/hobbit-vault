@@ -114,7 +114,7 @@ export function DeckViewer({ deck, onBack, onCard }: { deck: Deck; onBack: () =>
           </AnimatePresence>
         </div>
         <div className="seg" role="tablist">
-          {(['main', 'spares'] as const).map((p) => (
+          {(['main', 'spares'] as const).filter((p) => p === 'main' || deck.spares.length > 0).map((p) => (
             <button key={p} role="tab" aria-selected={part === p} className={part === p ? 'on' : ''} onClick={() => setPart(p)}>
               {p === 'main' ? `Deck ${deckCount(deck, 'main')}` : `Spares ${deckCount(deck, 'spares')}`}
             </button>

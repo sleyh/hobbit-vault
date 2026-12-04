@@ -1324,5 +1324,281 @@
    "Forest": 6,
    "Island": 6
   }
+ },
+ {
+  "id": "rabbits",
+  "name": "Green-White Rabbits",
+  "short": "Rabbits",
+  "colors": [
+   "G",
+   "W"
+  ],
+  "built": true,
+  "sleeves": "Bloomburrow",
+  "main": [
+   {
+    "card": "BLB-1",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-6",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-7",
+    "printing": "Normal",
+    "qty": 4
+   },
+   {
+    "card": "BLB-15",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-16",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-17",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-25",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-26",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-27",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-30",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-37",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "BLB-170",
+    "printing": "Normal",
+    "qty": 4
+   },
+   {
+    "card": "BLB-181",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-187",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-200",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-206",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-212",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-380",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "BLB-387",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-394",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-396",
+    "printing": "Normal",
+    "qty": 4
+   }
+  ],
+  "spares": [],
+  "basics": {
+   "Plains": 10,
+   "Forest": 9
+  }
+ },
+ {
+  "id": "otters",
+  "name": "Blue-Red Otters",
+  "short": "Otters",
+  "colors": [
+   "U",
+   "R"
+  ],
+  "built": true,
+  "sleeves": "Bloomburrow",
+  "main": [
+   {
+    "card": "BLB-42",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-59",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-64",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "BLB-72",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-73",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-77",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-142",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-146",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "BLB-157",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-160",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-204",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-220",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-235",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-243",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "BLB-245",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-246",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-247",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-250",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-251",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-255",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-379",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "BLB-388",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-389",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-390",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "BLB-391",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "BLB-395",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-397",
+    "printing": "Normal",
+    "qty": 4
+   }
+  ],
+  "spares": [],
+  "basics": {
+   "Island": 10,
+   "Mountain": 9
+  }
  }
 ]

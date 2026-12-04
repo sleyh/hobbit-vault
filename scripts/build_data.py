@@ -74,7 +74,7 @@ print('no oracle for', sorted(set(missing)), file=sys.stderr)
 # ---------- inventory ----------
 inv = collections.Counter(); meta = {}
 for r in csv.DictReader(open(A, encoding='utf-8').readlines()[1:]):
-    if r['Set Code'] not in ('HOB', 'HOC'): continue
+    if r['Set Code'] not in ('HOB', 'HOC', 'BLB'): continue
     k = (r['Set Code'], int(r['Card Number']), r['Printing'])
     inv[k] += int(r['Quantity']); meta[k] = (key(r['Card Name']), r['Rarity'])
 # user corrections after the export (Nov 2026)
@@ -82,7 +82,7 @@ for r in csv.DictReader(open(A, encoding='utf-8').readlines()[1:]):
 inv = +inv
 for (s, n, pr), (nm, rar) in meta.items():
     cid = f'{s}-{n}'
-    if cid not in catalog:   # HOC cards
+    if cid not in catalog:   # HOC and Bloomburrow cards
         p = idx.get(nm); f0 = faces(open(p, encoding='utf-8').read())[0] if p else {}
         catalog[cid] = dict(id=cid, set=s, num=n, name=nm, rarity=rar, treatment='normal', artist='',
                             cost=f0.get('cost', ''), types=f0.get('types', ''), pt=f0.get('pt', ''), text=f0.get('text', ''),
@@ -93,7 +93,7 @@ def parse(p):
     out = []
     for l in open(p, encoding='utf-8'):
         l = l.strip()
-        m = re.match(r'(\d+)\s+(.+?)\s+\((HOB|HOC)\)\s+(\d+)', l)
+        m = re.match(r'(\d+)\s+(.+?)\s+\((HOB|HOC|BLB)\)\s+(\d+)', l)
         if m: out += [(m.group(2), m.group(3), int(m.group(4)))] * int(m.group(1)); continue
         m = re.match(r'(\d+)\s+(\w+)$', l)
         if m and m.group(2) in BASIC: out += [(m.group(2), None, None)] * int(m.group(1))
@@ -104,6 +104,8 @@ DECKS = [  # id, file, short, built, sleeves
     ('goblins', 'Black-Red Goblins', 'Goblins', True, 'Gandalf, Spark Starter'),
     ('humans', 'White-Blue Humans', 'Humans', True, 'Smaug'),
     ('elves', 'Green-Blue Elves', 'Elves', True, 'Elves'),
+    ('rabbits', 'Green-White Rabbits', 'Rabbits', True, 'Bloomburrow'),   # Bloomburrow decks (Dec 2026)
+    ('otters', 'Blue-Red Otters', 'Otters', True, 'Bloomburrow'),
 ]
 def score(k):
     s, n, pr = k
@@ -142,10 +144,11 @@ LANDPLAN = {
 }
 # Order matters: the decks pick the best copies in priority order. All four first decks
 # (main decks, then spare piles) got every foil and special version before the Elves were built (22 Nov 2026).
-ORDER = [(d, 'main') for d in DECKS[:4]] + [(d, 'spares') for d in DECKS[:4]] + [(DECKS[4], 'main'), (DECKS[4], 'spares')]
+ORDER = [(d, 'main') for d in DECKS[:4]] + [(d, 'spares') for d in DECKS[:4]] + [(DECKS[4], 'main'), (DECKS[4], 'spares')] + [(d, 'main') for d in DECKS[5:]]
 for (did, f, short, built, _), part in ORDER:
     path = V + f + '.txt' if part == 'main' else V + 'spares/' + f + ' - Spares.txt'
     target = loc if built else plan
+    if not os.path.exists(path): continue
     for nm, s, n in parse(path):
         if s is None:
             plan_l = LANDPLAN.get((did, nm)) if part == 'main' else None
@@ -173,6 +176,9 @@ for k, q in pool.items():
     if q > 0: bynum[k[:2]].append(k)
 for (s, n), ks in bynum.items():
     rar = meta[ks[0]][1]
+    if s == 'BLB':   # Bloomburrow cards not in a deck: their own box
+        for k in ks: loc['blb'][k] += pool[k]
+        continue
     if s == 'HOC' or n > 188 or rar in ('rare', 'mythic'):
         for k in ks: loc['box2'][k] += pool[k]
         continue
@@ -194,7 +200,7 @@ for k, q in sorted(inv.items(), key=lambda x: (x[0][0] != 'HOB', x[0][1], x[0][2
 def lst(c):
     return [dict(card=vid(k), printing=k[2], qty=q) for k, q in sorted(c.items(), key=lambda x: (x[0][1], x[0][2]))]
 decks = []
-COL = {'dwarves': 'RW', 'wolves': 'BG', 'goblins': 'BR', 'humans': 'WU', 'elves': 'GU'}
+COL = {'dwarves': 'RW', 'wolves': 'BG', 'goblins': 'BR', 'humans': 'WU', 'elves': 'GU', 'rabbits': 'GW', 'otters': 'UR'}
 for did, f, short, built, sleeve in DECKS:
     src = loc if built else plan
     decks.append(dict(id=did, name=f, short=short, colors=list(COL[did]), built=built, sleeves=sleeve,

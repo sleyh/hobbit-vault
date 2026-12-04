@@ -24,7 +24,7 @@ const pick = (c) => {
 }
 try {
   const out = {}
-  for (const set of ['hob', 'hoc']) {
+  for (const set of ['hob', 'hoc', 'blb']) {
     const en = await all(`set:${set} lang:en`)
     let de = []
     try { de = await all(`set:${set} lang:de`) } catch (e) { console.warn('no German printings for', set, e.message) }
