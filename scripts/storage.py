@@ -33,9 +33,47 @@ SWAPS = [
     ('dwarves', 'HOB-192', 'Foil', None, 'Mountain'), ('dwarves', 'HOB-197', 'Foil', None, 'Mountain'),
     ('dwarves', 'HOB-313', 'Foil', None, 'Plains'), ('dwarves', 'HOB-314', 'Foil', None, 'Plains'), ('dwarves', 'HOB-315', 'Foil', None, 'Plains'),
 ]
+# Swaps done on 9 Dec 2026 with the first bought LTR cards
+SWAPS += [
+    ('dwarves', 'HOB-7', 'Foil', 'HOC-14', 'Foil'),          # Celebrate the Mountain-king -> Flowering of the White Tree
+    ('dwarves', 'HOB-178', 'Normal', 'HOC-39', 'Normal'),    # Sting -> Andúril
+    ('dwarves', 'HOB-185', 'Foil', 'LTC-300', 'Normal'),     # 2 Iron Hills -> 2 Clifftop Retreat
+    ('dwarves', 'HOB-185', 'Foil', 'LTC-300', 'Normal'),
+    ('dwarves', 'HOB-27', 'Foil', 'LTC-178', 'Normal'),      # Stone by Sunlight -> Swords to Plowshares
+    ('humans', 'HOB-292', 'Foil', 'LTC-178', 'Normal'),      # Riddles in the Dark -> Swords to Plowshares
+    ('humans', 'HOB-57', 'Normal', 'LTC-174', 'Normal'),     # Uncover the Moon-Letters -> Palace Jailer
+    ('humans', 'HOB-59', 'Normal', 'LTC-172', 'Normal'),     # Wizard's Staff -> Marshal's Anthem
+]
+# Cards bought after the 1 Dec export (Sorted export of 9 Dec 2026): (tag, card fields, printing, qty)
+W = ['W']
+NEW_CARDS = [
+    ('2026-12-09/new/HOC-14', dict(id='HOC-14', set='HOC', num=14, name='Flowering of the White Tree', rarity='mythic', cost='W W', types='Legendary Enchantment', pt='', cmc=2, colors=W,
+        text='Legendary creatures you control get +2/+1 and have ward {1}.\nNonlegendary creatures you control get +1/+1.'), 'Foil', 1),
+    ('2026-12-09/new/HOC-39', dict(id='HOC-39', set='HOC', num=39, name='Andúril, Flame of the West', rarity='mythic', cost='3', types='Legendary Artifact Equipment', pt='', cmc=3, colors=[],
+        text='Equipped creature gets +3/+1.\nWhenever equipped creature attacks, create two tapped 1/1 white Spirit creature tokens with flying. If that creature is legendary, instead create two of those tokens that are tapped and attacking.\nEquip {2}'), 'Normal', 1),
+    ('2026-12-09/new/LTC-172', dict(id='LTC-172', set='LTC', num=172, name="Marshal's Anthem", rarity='rare', cost='2 W W', types='Enchantment', pt='', cmc=4, colors=W,
+        text="Multikicker {1}{W} (You may pay an additional {1}{W} any number of times as you cast this spell.)\nCreatures you control get +1/+1.\nWhen Marshal's Anthem enters, return up to X target creature cards from your graveyard to the battlefield, where X is the number of times Marshal's Anthem was kicked."), 'Normal', 1),
+    ('2026-12-09/new/LTC-174', dict(id='LTC-174', set='LTC', num=174, name='Palace Jailer', rarity='uncommon', cost='2 W W', types='Creature Human Soldier', pt='2/2', cmc=4, colors=W,
+        text='When Palace Jailer enters, you become the monarch.\nWhen Palace Jailer enters, exile target creature an opponent controls until an opponent becomes the monarch.'), 'Normal', 1),
+    ('2026-12-09/new/LTC-178', dict(id='LTC-178', set='LTC', num=178, name='Swords to Plowshares', rarity='uncommon', cost='W', types='Instant', pt='', cmc=1, colors=W,
+        text='Exile target creature. Its controller gains life equal to its power.'), 'Normal', 2),
+    ('2026-12-09/new/LTC-300', dict(id='LTC-300', set='LTC', num=300, name='Clifftop Retreat', rarity='rare', cost='', types='Land', pt='', cmc=0, colors=['R', 'W'],
+        text='Clifftop Retreat enters tapped unless you control a Mountain or a Plains.\n{T}: Add {R} or {W}.'), 'Normal', 2),
+]
 APPLIED = os.path.join(os.path.dirname(__file__), 'storage_applied.json')
 applied = set(json.load(open(APPLIED))) if os.path.exists(APPLIED) else set()
 
+catalog_changed = False
+for tag, card, pr, n in NEW_CARDS:
+    card = dict(card, treatment='normal', artist='')
+    if card['id'] not in cards: cards[card['id']] = card; catalog_changed = True
+    if tag in applied: continue
+    e = next((c for c in copies if c['card'] == card['id'] and c['printing'] == pr), None)
+    if e: e['qty'] += n
+    else: copies.append(dict(card=card['id'], printing=pr, qty=n, locations={}))
+    applied.add(tag)
+if catalog_changed:
+    json.dump(sorted(cards.values(), key=lambda c: (c['set'] != 'HOB', c['set'], c['num'])), open(f'{D}/cards.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 byid = {d['id']: d for d in decks}
 def add(lst, card, pr, n):
     e = next((e for e in lst if e['card'] == card and e['printing'] == pr), None)

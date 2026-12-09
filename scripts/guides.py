@@ -16,6 +16,10 @@ PLANS = {
 G = {
 'dwarves': {
  'main': {
+  'Flowering of the White Tree': ("Anthem: legends get +2/+1 and ward {1}, everything else +1/+1.", "Play it on turn 2 or 3 before your attackers; your legends become hard to target and every token hits harder."),
+  'Andúril, Flame of the West': ("+3/+1 equipment that makes two 1/1 flying Spirits every attack.", "Equip a legend: the Spirits come in attacking. Two attacks with it usually win a stalled board."),
+  'Clifftop Retreat': ("Red-white dual land that enters untapped with a Mountain or Plains.", "Play it from turn 2 on, once you have a basic out, so it comes in untapped."),
+  'Swords to Plowshares': ("1-mana instant: exile any creature.", "Save it for a real threat (a big Daemogoth or a token engine), not the first 2/2."),
   'Belladonna Took': ("Card engine for your tokens: Treasures, Axes, Dwarf tokens and Soldiers all count.", "Play her before a turn that makes two tokens (Dori plus a Blacksmith, or At the Door) so the second token draws you a card."),
   'Celebrate the Mountain-king': ("Removal that also filters your hand and can leave a Soldier token.", "Hold it for the opponent's best permanent, ideally a Pest engine like Dina or a big Daemogoth. Discard an extra land to the recruit."),
   'Dáin, Lord of the Iron Hills': ("Cheap legend for Storied that taxes the opponent's attacks.", "Turn-2 play. Once Storied is on, every attacker costs them 1 mana, which slows Pest swarms."),
@@ -156,6 +160,9 @@ G = {
 },
 'humans': {
  'main': {
+  'Swords to Plowshares': ("1-mana instant: exile any creature.", "Keep 1 white open; exile their best creature before blocks or after they pump it."),
+  'Palace Jailer': ("4-mana 2/2 that exiles a creature and makes you the monarch.", "Play it when you can keep the opponent from hitting you, so you keep the extra card each turn and the creature stays exiled."),
+  "Marshal's Anthem": ("+1/+1 to all your creatures, and late it brings creatures back.", "Early it is a 4-mana anthem for your Soldiers; late, kick it to return creatures after a board wipe."),
   'Lake-town Toymaker': ("4-toughness body that gives +3/+0 and first strike after you draw two.", "Draw your second card before combat (Plunder, Bilbo, recruit) so its trigger pumps your best attacker."),
   'The Queen of Dale': ("Recruits whenever the opponent casts a noncreature spell.", "Play early; she turns their removal into extra cards and Soldiers."),
   'Bilbo, Luckwearer': ("Unblockable 1/1 that loots on every hit.", "Turn-2 play. Every connect counts as a second draw for Bard and the Apothecary."),

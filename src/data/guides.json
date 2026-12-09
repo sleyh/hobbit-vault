@@ -2,6 +2,22 @@
  "dwarves": {
   "plan": "Aggro. Get three artifacts, legends or Sagas out by turn 3 to switch on Storied, suit up your Dwarves and attack every turn before the opponent's big creatures and board wipes arrive.",
   "main": {
+   "Flowering of the White Tree": {
+    "role": "Anthem: legends get +2/+1 and ward {1}, everything else +1/+1.",
+    "play": "Play it on turn 2 or 3 before your attackers; your legends become hard to target and every token hits harder."
+   },
+   "Andúril, Flame of the West": {
+    "role": "+3/+1 equipment that makes two 1/1 flying Spirits every attack.",
+    "play": "Equip a legend: the Spirits come in attacking. Two attacks with it usually win a stalled board."
+   },
+   "Clifftop Retreat": {
+    "role": "Red-white dual land that enters untapped with a Mountain or Plains.",
+    "play": "Play it from turn 2 on, once you have a basic out, so it comes in untapped."
+   },
+   "Swords to Plowshares": {
+    "role": "1-mana instant: exile any creature.",
+    "play": "Save it for a real threat (a big Daemogoth or a token engine), not the first 2/2."
+   },
    "Belladonna Took": {
     "role": "Card engine for your tokens: Treasures, Axes, Dwarf tokens and Soldiers all count.",
     "play": "Play her before a turn that makes two tokens (Dori plus a Blacksmith, or At the Door) so the second token draws you a card."
@@ -355,6 +371,18 @@
  "humans": {
   "plan": "Tempo and card draw. Draw your second card every turn to grow Bard, the Apothecaries and the Flock, hold counterspells for board wipes and win in the air.",
   "main": {
+   "Swords to Plowshares": {
+    "role": "1-mana instant: exile any creature.",
+    "play": "Keep 1 white open; exile their best creature before blocks or after they pump it."
+   },
+   "Palace Jailer": {
+    "role": "4-mana 2/2 that exiles a creature and makes you the monarch.",
+    "play": "Play it when you can keep the opponent from hitting you, so you keep the extra card each turn and the creature stays exiled."
+   },
+   "Marshal's Anthem": {
+    "role": "+1/+1 to all your creatures, and late it brings creatures back.",
+    "play": "Early it is a 4-mana anthem for your Soldiers; late, kick it to return creatures after a board wipe."
+   },
    "Lake-town Toymaker": {
     "role": "4-toughness body that gives +3/+0 and first strike after you draw two.",
     "play": "Draw your second card before combat (Plunder, Bilbo, recruit) so its trigger pumps your best attacker."
