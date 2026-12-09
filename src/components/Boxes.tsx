@@ -4,10 +4,11 @@ import { byId, Card, Copy, copies, decks, getMoves, LOCATION_LABEL, moveCopy, Pr
 import { useVersion } from '../lib/useVersion'
 import { CardImg } from './CardImage'
 
-const PLACES = ['box2', 'box3', 'blb', ...decks.flatMap((d) => d.spares.length ? [`${d.id}:main`, `${d.id}:spares`] : [`${d.id}:main`])]
+const PLACES = ['binder', 'rares', 'bulk', 'blb', ...decks.flatMap((d) => d.spares.length ? [`${d.id}:main`, `${d.id}:spares`] : [`${d.id}:main`])]
 const BLURB: Record<string, string> = {
-  box2: 'One of every card number, plus every rare, mythic, foil and special version.',
-  box3: 'Spare normal commons and uncommons.',
+  binder: 'One copy of every Hobbit card number, the best version first. Cards whose only copies are in a deck are missing here.',
+  rares: 'Duplicate rares, mythics, foils and special versions.',
+  bulk: 'Duplicate normal commons and uncommons.',
   blb: 'Bloomburrow cards that are not in the Rabbits or Otters deck.',
 }
 const HOLD_MS = 320
@@ -22,7 +23,7 @@ type Drag = { copy: Copy; from: string; x: number; y: number }
 
 export function Boxes({ onCard }: { onCard: (c: Card, p: Printing) => void }) {
   const v = useVersion()
-  const [place, setPlace] = useState('box2')
+  const [place, setPlace] = useState('binder')
   const [drag, setDrag] = useState<Drag | null>(null)
   const [over, setOver] = useState<string | null>(null)
   const [toast, setToast] = useState<string | null>(null)

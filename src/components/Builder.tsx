@@ -10,7 +10,7 @@ const load = (): MyDeck[] => { try { return JSON.parse(localStorage.getItem(KEY)
 const save = (d: MyDeck[]) => { try { localStorage.setItem(KEY, JSON.stringify(d)) } catch { /* private mode */ } }
 const fuse = new Fuse(cards.filter((c) => c.num <= 188 || c.set !== 'HOB'), { keys: ['name', 'types', 'adventure.name'], threshold: 0.3, ignoreLocation: true })
 const ownedByName = (name: string) => whereIs(name).reduce((a, v) => a + v.qty, 0)
-const freeByName = (name: string) => whereIs(name).reduce((a, v) => a + (v.locations.box2 || 0) + (v.locations.box3 || 0) + (v.locations.blb || 0), 0)
+const freeByName = (name: string) => whereIs(name).reduce((a, v) => a + (v.locations.binder || 0) + (v.locations.rares || 0) + (v.locations.bulk || 0) + (v.locations.blb || 0), 0)
 
 export function Builder({ onCard }: { onCard: (c: Card, p: Printing) => void }) {
   const [list, setList] = useState<MyDeck[]>(load)
