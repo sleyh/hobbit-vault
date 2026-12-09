@@ -1,7 +1,7 @@
 """Builds src/data/*.json from the Sorted export, the deck lists and the Forge card catalog.
 Run locally (needs the source files); the generated JSON is committed."""
-NOTE (9 Dec 2026): storage and the later deck swaps are now maintained by scripts/storage.py on the committed JSON.
-Re-running this script would bring back the old Box 2/Box 3/spares sorting and needs storage.py run afterwards.
+# NOTE (9 Dec 2026): storage and the later deck swaps are now maintained by scripts/storage.py on the committed JSON.
+# Re-running this script would bring back the old Box 2/Box 3/spares sorting and needs storage.py run afterwards.
 import csv, re, json, os, sys, collections, unicodedata
 A = '/mnt/user-data/attachments/fdd9ec3a-46fd-5b16-a741-07cae4c59b1f/3df18646-63caa22b-5061-4b27-b553-580b0bbb3b46.csv'  # export of 1 Dec 2026
 V = '/home/claude/out/decks/v15/'
