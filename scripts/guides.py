@@ -4,11 +4,11 @@ Run: python3 scripts/guides.py  ->  src/data/guides.json"""
 import json, os
 
 PLANS = {
-    'dwarves': "Aggro. Get three artifacts, legends or Sagas out by turn 3 to switch on Storied, suit up your Dwarves and attack every turn before the opponent's big creatures and board wipes arrive.",
-    'wolves': "Midrange. Trade early with deathtouch Wolves and cheap removal, then take over with creatures of power 4 or more. Ferocious triggers, Wolf tokens and card draw win the long game.",
-    'goblins': "Removal and Amass. Kill everything that matters, keep feeding counters to one Goblin Army, and let The Great Goblin and Bolg turn those counters into damage.",
-    'humans': "Tempo and card draw. Draw your second card every turn to grow Bard, the Apothecaries and the Flock, hold counterspells for board wipes and win in the air.",
-    'elves': "Ramp and Landfall. Play extra lands every turn, let each land drop grow your Elves and make tokens, then finish with big Landfall turns.",
+    'dwarves': "Aggro. Get three artifacts, legends or Sagas out by turn 3 to switch on Storied, suit up your Dwarves and attack every turn before the opponent's big creatures and board wipes arrive. Flowering of the White Tree and Andúril make your legends huge; Swords to Plowshares and You Cannot Pass! clear the one blocker that would stop them.",
+    'wolves': "Midrange. Trade early with deathtouch Wolves and cheap removal, then take over with creatures of power 4 or more. Ferocious triggers, Wolf tokens and card draw win the long game. Go for the Throat kills their best creature for 2, and Woodland Cemetery makes your mana smooth from turn 2.",
+    'goblins': "Removal and Amass. Kill everything that matters, keep feeding counters to one Goblin Army, and let The Great Goblin and Bolg turn those counters into damage. Go for the Throat and Smite the Deathless are your cheapest answers: save Smite for creatures that come back from the graveyard.",
+    'humans': "Tempo and card draw. Draw your second card every turn to grow Bard, the Apothecaries and the Flock, hold counterspells for board wipes and win in the air. Mentor of the Meek turns every small creature into a draw, which also counts toward your second card each turn; Swords, Path and Palace Jailer handle their threats.",
+    'elves': "Ramp and Landfall. Play extra lands every turn, let each land drop grow your Elves and make tokens, then finish with big Landfall turns. A turn-1 Elvish Mystic puts you a full turn ahead.",
     'rabbits': "Go wide. Flood the board with Rabbits and tokens, draw cards off every token with Caretaker's Talent, then pump the whole team and attack.",
     'otters': "Spells and prowess. Cast cheap noncreature spells every turn so Bria, Tempest Angler and Kindlespark Duo grow and ping, burn their blockers and slip an unblockable attacker through.",
 }
@@ -20,6 +20,7 @@ G = {
   'Andúril, Flame of the West': ("+3/+1 equipment that makes two 1/1 flying Spirits every attack.", "Equip a legend: the Spirits come in attacking. Two attacks with it usually win a stalled board."),
   'Clifftop Retreat': ("Red-white dual land that enters untapped with a Mountain or Plains.", "Play it from turn 2 on, once you have a basic out, so it comes in untapped."),
   'Swords to Plowshares': ("1-mana instant: exile any creature.", "Save it for a real threat (a big Daemogoth or a token engine), not the first 2/2."),
+  'You Cannot Pass!': ("1-mana instant: destroy a creature that blocked, or was blocked by, a legend this turn.", "Attack with Thorin, Dáin or another legend; when they block, kill the blocker after blocks so your other attackers get through. On their turn, block with a legend and kill the attacker. Keep 1 white open whenever you attack."),
   'Belladonna Took': ("Card engine for your tokens: Treasures, Axes, Dwarf tokens and Soldiers all count.", "Play her before a turn that makes two tokens (Dori plus a Blacksmith, or At the Door) so the second token draws you a card."),
   'Celebrate the Mountain-king': ("Removal that also filters your hand and can leave a Soldier token.", "Hold it for the opponent's best permanent, ideally a Pest engine like Dina or a big Daemogoth. Discard an extra land to the recruit."),
   'Dáin, Lord of the Iron Hills': ("Cheap legend for Storied that taxes the opponent's attacks.", "Turn-2 play. Once Storied is on, every attacker costs them 1 mana, which slows Pest swarms."),
@@ -84,6 +85,8 @@ G = {
   'Reverent Howl': ("Card draw, or a combat trick with lifelink.", "Draw two at the end of their turn when the board is quiet, or pump a blocker to win a fight."),
   'Bejeweled Warg': ("Trampling 2-drop that grows Wolves or makes Treasure.", "Attack when it can connect; take a Treasure early for ramp, counters later."),
   'Gigantic Big Bear': ("Hexproof haste 10/7 finisher.", "Cast it when they're tapped out or low on blockers. It can't be countered and dodges targeted removal."),
+  'Go for the Throat': ("2-mana instant: destroy any creature that isn't an artifact.", "Kill their best blocker before combat so your Wolves get through, or their biggest attacker at instant speed. It can't hit artifact creatures, so use Quarrel on those."),
+  'Woodland Cemetery': ("Black-green dual land that enters untapped with a Swamp or Forest.", "Play it from turn 2 on, after a basic. Your last foil Mirkwood is the land to sacrifice late for +2 power and Ferocious."),
   'Old Fat Spider': ("6/7 reach wall that draws when targeted.", "Turn-6 play that stops flyers and turns on Ferocious for every Wolf."),
   'Quarrel': ("Cheap one-sided fight removal.", "Point your biggest creature at their best one. After Duskwatch Hunter's counter, a 4-power Wolf kills most things."),
   'Wargling': ("2-drop that gives your whole team trample with Ferocious.", "Attack with it alongside a 4-power creature so every attacker tramples over chump blockers."),
@@ -124,6 +127,8 @@ G = {
   'Bothersome Noisemaker': ("Grows your Army with every noncreature spell.", "Play it early. Each removal spell afterwards also adds a counter to the Army."),
   'Goblin-town Flunkies': ("Haste 1/1 that starts or grows the Army.", "Turn-2 play. Later it's sacrifice food for Stir Up Trouble or Bolg."),
   'Misty Mountains Raider': ("4/4 that adds two Army counters every attack.", "Play before The Great Goblin is out; every attack then also pings them for 2."),
+  'Go for the Throat': ("2-mana instant: destroy any creature that isn't an artifact.", "Your best answer to a big threat. Use it on their turn so you can still spend your own turn growing the Army."),
+  'Smite the Deathless': ("2-mana instant: 3 damage to a creature, and it is exiled if it dies.", "Save it for creatures that come back from the graveyard (Bloodghast and other recursion in your friend's decks). It also kills a 3-toughness attacker before damage."),
   'Tidings of War': ("Cheap Army growth, again from the graveyard.", "Cast it early for 1 counter, then flash it back late for 3."),
   'Bolg of the North': ("5/5 removal: sacrifice a creature to deal its power in damage.", "Sacrifice your Army for big damage on their best creature; excess damage comes back as a new Army."),
   'Bolg\'s Company': ("Haste 2/2 that turns spare Goblins into mana.", "Sacrifice a Flunkies for two mana to cast Bolg or Smaug a turn early."),
@@ -161,6 +166,8 @@ G = {
 'humans': {
  'main': {
   'Swords to Plowshares': ("1-mana instant: exile any creature.", "Keep 1 white open; exile their best creature before blocks or after they pump it."),
+  'Path to Exile': ("1-mana instant: exile any creature; its owner may fetch a basic land.", "Use it on a real threat, not early: the extra land helps them less once the game is past turn 5. Cast it on their turn so your mana stays open for counterspells."),
+  'Mentor of the Meek': ("3-mana 2/2: pay 1 to draw whenever another creature with power 2 or less enters.", "Play it before your Soldier makers (Bard's Company, Sound the Trumpets) and Bilbo. Each paid draw also counts as your second card for Bard the Bowman, the Apothecaries and the Flock."),
   'Palace Jailer': ("4-mana 2/2 that exiles a creature and makes you the monarch.", "Play it when you can keep the opponent from hitting you, so you keep the extra card each turn and the creature stays exiled."),
   "Marshal's Anthem": ("+1/+1 to all your creatures, and late it brings creatures back.", "Early it is a 4-mana anthem for your Soldiers; late, kick it to return creatures after a board wipe."),
   'Lake-town Toymaker': ("4-toughness body that gives +3/+0 and first strike after you draw two.", "Draw your second card before combat (Plunder, Bilbo, recruit) so its trigger pumps your best attacker."),
@@ -219,6 +226,7 @@ G = {
   'Mirkwood Pathmaker': ("Grows with every land you control.", "Gets bigger every turn; best after extra land drops."),
   'Quarrel': ("Cheap one-sided fight removal.", "Point a Landfall-pumped creature at their threat after your land drop."),
   'Radagast of Rhosgobel': ("Makes your first creature each turn 2 cheaper and flash.", "Play him early; then cast creatures on their end step."),
+  'Elvish Mystic': ("1-mana Elf that taps for green.", "Play it on turn 1 so a 3-drop comes on turn 2. Later it chump-blocks or helps pay for big Landfall turns; keep your land drops for Landfall."),
   'Warg Tactics': ("Kills a flyer, or protects and pumps your creature.", "Hold it up for their removal or flying threats."),
   'Wood Elves': ("Puts a Forest onto the battlefield: ramp plus a Landfall trigger.", "Turn-3 play; every Landfall card on board triggers from its Forest."),
   'Mirkwood Nurturer': ("Bounces a land to replay it for another Landfall.", "Return a tapped land, then replay it as your land drop for a second trigger."),

@@ -1,6 +1,6 @@
 {
  "dwarves": {
-  "plan": "Aggro. Get three artifacts, legends or Sagas out by turn 3 to switch on Storied, suit up your Dwarves and attack every turn before the opponent's big creatures and board wipes arrive.",
+  "plan": "Aggro. Get three artifacts, legends or Sagas out by turn 3 to switch on Storied, suit up your Dwarves and attack every turn before the opponent's big creatures and board wipes arrive. Flowering of the White Tree and Andúril make your legends huge; Swords to Plowshares and You Cannot Pass! clear the one blocker that would stop them.",
   "main": {
    "Flowering of the White Tree": {
     "role": "Anthem: legends get +2/+1 and ward {1}, everything else +1/+1.",
@@ -17,6 +17,10 @@
    "Swords to Plowshares": {
     "role": "1-mana instant: exile any creature.",
     "play": "Save it for a real threat (a big Daemogoth or a token engine), not the first 2/2."
+   },
+   "You Cannot Pass!": {
+    "role": "1-mana instant: destroy a creature that blocked, or was blocked by, a legend this turn.",
+    "play": "Attack with Thorin, Dáin or another legend; when they block, kill the blocker after blocks so your other attackers get through. On their turn, block with a legend and kill the attacker. Keep 1 white open whenever you attack."
    },
    "Belladonna Took": {
     "role": "Card engine for your tokens: Treasures, Axes, Dwarf tokens and Soldiers all count.",
@@ -166,7 +170,7 @@
   }
  },
  "wolves": {
-  "plan": "Midrange. Trade early with deathtouch Wolves and cheap removal, then take over with creatures of power 4 or more. Ferocious triggers, Wolf tokens and card draw win the long game.",
+  "plan": "Midrange. Trade early with deathtouch Wolves and cheap removal, then take over with creatures of power 4 or more. Ferocious triggers, Wolf tokens and card draw win the long game. Go for the Throat kills their best creature for 2, and Woodland Cemetery makes your mana smooth from turn 2.",
   "main": {
    "Bilbo's Deadly Slice": {
     "role": "Unconditional instant removal.",
@@ -199,6 +203,14 @@
    "Gigantic Big Bear": {
     "role": "Hexproof haste 10/7 finisher.",
     "play": "Cast it when they're tapped out or low on blockers. It can't be countered and dodges targeted removal."
+   },
+   "Go for the Throat": {
+    "role": "2-mana instant: destroy any creature that isn't an artifact.",
+    "play": "Kill their best blocker before combat so your Wolves get through, or their biggest attacker at instant speed. It can't hit artifact creatures, so use Quarrel on those."
+   },
+   "Woodland Cemetery": {
+    "role": "Black-green dual land that enters untapped with a Swamp or Forest.",
+    "play": "Play it from turn 2 on, after a basic. Your last foil Mirkwood is the land to sacrifice late for +2 power and Ferocious."
    },
    "Old Fat Spider": {
     "role": "6/7 reach wall that draws when targeted.",
@@ -262,7 +274,7 @@
   }
  },
  "goblins": {
-  "plan": "Removal and Amass. Kill everything that matters, keep feeding counters to one Goblin Army, and let The Great Goblin and Bolg turn those counters into damage.",
+  "plan": "Removal and Amass. Kill everything that matters, keep feeding counters to one Goblin Army, and let The Great Goblin and Bolg turn those counters into damage. Go for the Throat and Smite the Deathless are your cheapest answers: save Smite for creatures that come back from the graveyard.",
   "main": {
    "Bilbo's Deadly Slice": {
     "role": "Unconditional instant removal.",
@@ -291,6 +303,14 @@
    "Misty Mountains Raider": {
     "role": "4/4 that adds two Army counters every attack.",
     "play": "Play before The Great Goblin is out; every attack then also pings them for 2."
+   },
+   "Go for the Throat": {
+    "role": "2-mana instant: destroy any creature that isn't an artifact.",
+    "play": "Your best answer to a big threat. Use it on their turn so you can still spend your own turn growing the Army."
+   },
+   "Smite the Deathless": {
+    "role": "2-mana instant: 3 damage to a creature, and it is exiled if it dies.",
+    "play": "Save it for creatures that come back from the graveyard (Bloodghast and other recursion in your friend's decks). It also kills a 3-toughness attacker before damage."
    },
    "Tidings of War": {
     "role": "Cheap Army growth, again from the graveyard.",
@@ -369,11 +389,19 @@
   }
  },
  "humans": {
-  "plan": "Tempo and card draw. Draw your second card every turn to grow Bard, the Apothecaries and the Flock, hold counterspells for board wipes and win in the air.",
+  "plan": "Tempo and card draw. Draw your second card every turn to grow Bard, the Apothecaries and the Flock, hold counterspells for board wipes and win in the air. Mentor of the Meek turns every small creature into a draw, which also counts toward your second card each turn; Swords, Path and Palace Jailer handle their threats.",
   "main": {
    "Swords to Plowshares": {
     "role": "1-mana instant: exile any creature.",
     "play": "Keep 1 white open; exile their best creature before blocks or after they pump it."
+   },
+   "Path to Exile": {
+    "role": "1-mana instant: exile any creature; its owner may fetch a basic land.",
+    "play": "Use it on a real threat, not early: the extra land helps them less once the game is past turn 5. Cast it on their turn so your mana stays open for counterspells."
+   },
+   "Mentor of the Meek": {
+    "role": "3-mana 2/2: pay 1 to draw whenever another creature with power 2 or less enters.",
+    "play": "Play it before your Soldier makers (Bard's Company, Sound the Trumpets) and Bilbo. Each paid draw also counts as your second card for Bard the Bowman, the Apothecaries and the Flock."
    },
    "Palace Jailer": {
     "role": "4-mana 2/2 that exiles a creature and makes you the monarch.",
@@ -486,7 +514,7 @@
   }
  },
  "elves": {
-  "plan": "Ramp and Landfall. Play extra lands every turn, let each land drop grow your Elves and make tokens, then finish with big Landfall turns.",
+  "plan": "Ramp and Landfall. Play extra lands every turn, let each land drop grow your Elves and make tokens, then finish with big Landfall turns. A turn-1 Elvish Mystic puts you a full turn ahead.",
   "main": {
    "Elven Raft-Steerer": {
     "role": "Taps a blocker or untaps your creature on every land drop.",
@@ -535,6 +563,10 @@
    "Radagast of Rhosgobel": {
     "role": "Makes your first creature each turn 2 cheaper and flash.",
     "play": "Play him early; then cast creatures on their end step."
+   },
+   "Elvish Mystic": {
+    "role": "1-mana Elf that taps for green.",
+    "play": "Play it on turn 1 so a 3-drop comes on turn 2. Later it chump-blocks or helps pay for big Landfall turns; keep your land drops for Landfall."
    },
    "Warg Tactics": {
     "role": "Kills a flyer, or protects and pumps your creature.",
