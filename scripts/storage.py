@@ -72,6 +72,9 @@ SWAPS += [
     ('humans', 'HOB-240', 'Foil', 'HOB-52', 'Normal'),      # The Lord of the Eagles #240 -> 3rd Ravenhill Flock
     ('dwarves', 'HOB-207', 'Foil', 'HOB-185', 'Normal'),    # The Lonely Mountain #207 -> Iron Hills
     ('goblins', 'HOB-72', 'Foil', 'LTR-125', 'Foil'),       # Gollum the Abandoned -> Fear, Fire, Foes!
+    ('dwarves', 'HOB-107', 'Foil', 'LTR-145', 'Normal'),    # 1 Pinecone Strike -> Rising of the Day
+    ('goblins', 'HOB-158', 'Normal', 'LTR-88', 'Normal'),   # 2nd The Great Goblin -> Gríma Wormtongue
+    ('goblins', 'HOB-148', 'Normal', 'LTR-116', 'Normal'),  # 3rd Bolg of the North -> Book of Mazarbul
 ]
 # Gift bundle foils that the binder gets later (11 Dec): until then the binder keeps the normal copy
 FOIL_LATER = {f'HOB-{n}' for n in (8, 10, 21, 22, 28, 34, 63, 64, 71, 105, 124, 135, 153, 160, 183)}
@@ -85,6 +88,12 @@ CATALOG = [
          text='Destroy target creature that blocked or was blocked by a legendary creature this turn.'),
     dict(id='LTR-125', set='LTR', num=125, name='Fear, Fire, Foes!', rarity='uncommon', cost='X R', types='Sorcery', pt='', cmc=1, colors=['R'],
          text="Damage can't be prevented this turn. Fear, Fire, Foes! deals X damage to target creature and 1 damage to each other creature with the same controller."),
+    dict(id='LTR-145', set='LTR', num=145, name='Rising of the Day', rarity='uncommon', cost='2 R', types='Enchantment', pt='', cmc=3, colors=['R'],
+         text='Creatures you control have haste.\nLegendary creatures you control get +1/+0.'),
+    dict(id='LTR-88', set='LTR', num=88, name='Gríma Wormtongue', rarity='uncommon', cost='2 B', types='Legendary Creature Human Advisor', pt='1/4', cmc=3, colors=['B'],
+         text="Your opponents can't gain life.\n{T}, Sacrifice another creature: Target player loses 1 life. If the sacrificed creature was legendary, amass Orcs 2."),
+    dict(id='LTR-116', set='LTR', num=116, name='Book of Mazarbul', rarity='uncommon', cost='2 R', types='Enchantment Saga', pt='', cmc=3, colors=['R'],
+         text='I — Amass Orcs 1.\nII — Amass Orcs 2.\nIII — Creatures you control get +1/+0 and gain menace until end of turn.'),
     dict(id='LTC-173', set='LTC', num=173, name='Mentor of the Meek', rarity='rare', cost='2 W', types='Creature Human Soldier', pt='2/2', cmc=3, colors=['W'],
          text='Whenever another creature with power 2 or less you control enters, you may pay {1}. If you do, draw a card.'),
     dict(id='LTC-175', set='LTC', num=175, name='Path to Exile', rarity='uncommon', cost='W', types='Instant', pt='', cmc=1, colors=['W'],

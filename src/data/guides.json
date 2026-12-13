@@ -74,6 +74,10 @@
     "role": "5 damage to a creature; costs 2 if it targets a tapped one.",
     "play": "Kill an attacker after it taps, or a creature tapped for mana."
    },
+   "Rising of the Day": {
+    "role": "3-mana enchantment: all your creatures have haste, your legends get +1/+0.",
+    "play": "Play it on turn 3 or before a big turn: every Dwarf you cast afterwards attacks right away, so Storied and your equipment hit before they can block or wipe the board."
+   },
    "Pinecone Strike": {
     "role": "Cheap instant removal that exiles, or kills a Pest or Treasure token.",
     "play": "Use it on blockers before combat, or choose both modes to kill a creature and a token at once."
@@ -319,6 +323,14 @@
    "Tidings of War": {
     "role": "Cheap Army growth, again from the graveyard.",
     "play": "Cast it early for 1 counter, then flash it back late for 3."
+   },
+   "Gríma Wormtongue": {
+    "role": "1/4 legend that stops their lifegain and turns spare creatures into damage.",
+    "play": "Keep him back as a blocker; sacrifice a creature that would die anyway (or a used-up token) to drain 1. Sacrificing a legend adds 2 counters to your Army."
+   },
+   "Book of Mazarbul": {
+    "role": "3-mana Saga: grows your Army by 1, then by 2, then gives your team +1/+0 and menace.",
+    "play": "Play it early on turn 3; chapter III comes two turns later, so plan your big Army attack for that turn when everything has menace."
    },
    "Bolg of the North": {
     "role": "5/5 removal: sacrifice a creature to deal its power in damage.",

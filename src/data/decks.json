@@ -73,7 +73,7 @@
    {
     "card": "HOB-107",
     "printing": "Foil",
-    "qty": 2
+    "qty": 1
    },
    {
     "card": "HOB-110",
@@ -172,6 +172,11 @@
    },
    {
     "card": "HOC-39",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "LTR-145",
     "printing": "Normal",
     "qty": 1
    },
@@ -414,7 +419,7 @@
    {
     "card": "HOB-148",
     "printing": "Normal",
-    "qty": 3
+    "qty": 2
    },
    {
     "card": "HOB-149",
@@ -434,7 +439,7 @@
    {
     "card": "HOB-158",
     "printing": "Normal",
-    "qty": 2
+    "qty": 1
    },
    {
     "card": "HOB-164",
@@ -484,6 +489,16 @@
    {
     "card": "HOC-9",
     "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "LTR-88",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "LTR-116",
+    "printing": "Normal",
     "qty": 1
    },
    {
