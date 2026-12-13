@@ -122,6 +122,7 @@ G = {
  'main': {
   'Bilbo\'s Deadly Slice': ("Unconditional instant removal.", "Kill their engine creature at the end of their turn, or a blocker before Bolg attacks."),
   'Gnashing of Teeth': ("Exile removal, or -1/-1 to sweep Pests.", "Use the sweeper mode when they have three or more 1/1 tokens; your Army survives."),
+  'Fear, Fire, Foes!': ("X damage to one creature plus 1 damage to each of their other creatures.", "Your answer to a wide board: on your main phase, aim X at their biggest creature and the 1 damage clears their 1/1 Pests and tokens at the same time. Late in the game it kills almost anything."),
   'Gollum the Abandoned': ("Graveyard hate, 2 life loss, and a reusable sac outlet.", "Play him when their graveyard has a Bloodghast or similar. Later return him by sacrificing a token."),
   'Stir Up Trouble': ("1-mana removal that sacrifices a token or creature.", "Sacrifice a Treasure, a Flunkies or a dying creature. It feeds The Great Goblin's card draw."),
   'Bothersome Noisemaker': ("Grows your Army with every noncreature spell.", "Play it early. Each removal spell afterwards also adds a counter to the Army."),

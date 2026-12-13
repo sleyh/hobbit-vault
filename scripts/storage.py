@@ -71,6 +71,7 @@ SWAPS += [
     ('elves', 'HOB-233', 'Normal', 'HOB-166', 'Normal'),    # Thranduil #233 -> normal #166
     ('humans', 'HOB-240', 'Foil', 'HOB-52', 'Normal'),      # The Lord of the Eagles #240 -> 3rd Ravenhill Flock
     ('dwarves', 'HOB-207', 'Foil', 'HOB-185', 'Normal'),    # The Lonely Mountain #207 -> Iron Hills
+    ('goblins', 'HOB-72', 'Foil', 'LTR-125', 'Foil'),       # Gollum the Abandoned -> Fear, Fire, Foes!
 ]
 # Gift bundle foils that the binder gets later (11 Dec): until then the binder keeps the normal copy
 FOIL_LATER = {f'HOB-{n}' for n in (8, 10, 21, 22, 28, 34, 63, 64, 71, 105, 124, 135, 153, 160, 183)}
@@ -82,6 +83,8 @@ CATALOG = [
          text='Smite the Deathless deals 3 damage to target creature. If that creature would die this turn, exile it instead.'),
     dict(id='LTR-38', set='LTR', num=38, name='You Cannot Pass!', rarity='uncommon', cost='W', types='Instant', pt='', cmc=1, colors=['W'],
          text='Destroy target creature that blocked or was blocked by a legendary creature this turn.'),
+    dict(id='LTR-125', set='LTR', num=125, name='Fear, Fire, Foes!', rarity='uncommon', cost='X R', types='Sorcery', pt='', cmc=1, colors=['R'],
+         text="Damage can't be prevented this turn. Fear, Fire, Foes! deals X damage to target creature and 1 damage to each other creature with the same controller."),
     dict(id='LTC-173', set='LTC', num=173, name='Mentor of the Meek', rarity='rare', cost='2 W', types='Creature Human Soldier', pt='2/2', cmc=3, colors=['W'],
          text='Whenever another creature with power 2 or less you control enters, you may pay {1}. If you do, draw a card.'),
     dict(id='LTC-175', set='LTC', num=175, name='Path to Exile', rarity='uncommon', cost='W', types='Instant', pt='', cmc=1, colors=['W'],

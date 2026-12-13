@@ -284,6 +284,10 @@
     "role": "Exile removal, or -1/-1 to sweep Pests.",
     "play": "Use the sweeper mode when they have three or more 1/1 tokens; your Army survives."
    },
+   "Fear, Fire, Foes!": {
+    "role": "X damage to one creature plus 1 damage to each of their other creatures.",
+    "play": "Your answer to a wide board: on your main phase, aim X at their biggest creature and the 1 damage clears their 1/1 Pests and tokens at the same time. Late in the game it kills almost anything."
+   },
    "Gollum the Abandoned": {
     "role": "Graveyard hate, 2 life loss, and a reusable sac outlet.",
     "play": "Play him when their graveyard has a Bloodghast or similar. Later return him by sacrificing a token."

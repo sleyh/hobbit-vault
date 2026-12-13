@@ -382,11 +382,6 @@
     "qty": 1
    },
    {
-    "card": "HOB-72",
-    "printing": "Foil",
-    "qty": 1
-   },
-   {
     "card": "HOB-84",
     "printing": "Foil",
     "qty": 1
@@ -488,6 +483,11 @@
    },
    {
     "card": "HOC-9",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "LTR-125",
     "printing": "Foil",
     "qty": 1
    },
