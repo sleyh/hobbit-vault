@@ -9,7 +9,12 @@ async function all(q) {
   let url = `https://api.scryfall.com/cards/search?q=${encodeURIComponent(q)}&unique=prints&include_extras=true&include_variations=true`
   const cards = []
   while (url) {
-    const res = await fetch(url, { headers: HEADERS })
+    let res
+    for (let attempt = 1; ; attempt++) {
+      res = await fetch(url, { headers: HEADERS })
+      if (res.status !== 429 || attempt >= 6) break
+      await sleep(1000 * attempt)   // rate limited: other builds fetch at the same time
+    }
     if (!res.ok) throw new Error(`${res.status} for ${url}`)
     const page = await res.json()
     cards.push(...page.data)
@@ -22,13 +27,16 @@ const pick = (c) => {
   const iu = c.image_uris || c.card_faces?.[0]?.image_uris || {}
   return { normal: iu.normal, large: iu.large, png: iu.png, art: iu.art_crop }
 }
+let old = {}
+try { old = JSON.parse(fs.readFileSync(OUT, 'utf8')) } catch { /* first run */ }
+const keepOld = (out, set) => { for (const [k, v] of Object.entries(old)) if (k.startsWith(set.toUpperCase() + '-')) out[k] = v }
 try {
   const out = {}
   // sets of cards that play in the Bloomburrow decks are optional: a failing one is skipped
   const OPTIONAL = new Set(['sos', 'fra', 'spg', 'tmt', 'tmc', 'ltc', 'ltr'])
   for (const set of ['hob', 'hoc', 'blb', 'sos', 'fra', 'spg', 'tmt', 'tmc', 'ltc', 'ltr']) {
     let en = []
-    try { en = await all(`set:${set} lang:en`) } catch (e) { if (!OPTIONAL.has(set)) throw e; console.warn('skipped set', set, e.message); continue }
+    try { en = await all(`set:${set} lang:en`) } catch (e) { if (!OPTIONAL.has(set)) throw e; console.warn('kept committed data for set', set, e.message); keepOld(out, set); continue }
     let de = []
     try { de = await all(`set:${set} lang:de`) } catch (e) { console.warn('no German printings for', set, e.message) }
     for (const c of en) {
