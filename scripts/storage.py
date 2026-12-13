@@ -4,7 +4,7 @@ Works on the committed src/data/copies.json and decks.json, so it needs no expor
 Storage rules:
   - decks: the main decks as listed in decks.json (the spare piles were dissolved)
   - binder: one copy of every Hobbit card number (HOB and HOC), the best version first (foil over normal)
-  - rares: every other copy of a rare, mythic, special version (HOB 189+, HOC) or foil
+  - binder also holds every other copy of a rare, mythic, special version (HOB 189+, HOC) or foil (since 13 Dec 2026)
   - bulk: every other normal common and uncommon
   - blb: Bloomburrow and other non-Hobbit cards that are not in a deck
 Run: python3 scripts/storage.py
@@ -209,7 +209,7 @@ for cid, ks in bynum.items():
     for k in ks:
         rest = free[k] - loc[k]['binder']
         if not rest: continue
-        loc[k]['rares' if special or k[1] != 'Normal' else 'bulk'] += rest
+        loc[k]['binder' if special or k[1] != 'Normal' else 'bulk'] += rest   # 13 Dec: the rares box went into the binder
 
 for c in copies:
     k = (c['card'], c['printing'])

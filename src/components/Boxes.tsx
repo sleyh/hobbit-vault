@@ -4,11 +4,10 @@ import { byId, Card, Copy, copies, decks, eur, getMoves, LOCATION_LABEL, missing
 import { useVersion } from '../lib/useVersion'
 import { CardImg } from './CardImage'
 
-const PLACES = ['missing', 'binder', 'rares', 'bulk', 'blb', ...decks.flatMap((d) => d.spares.length ? [`${d.id}:main`, `${d.id}:spares`] : [`${d.id}:main`])]
+const PLACES = ['missing', 'binder', 'bulk', 'blb', ...decks.flatMap((d) => d.spares.length ? [`${d.id}:main`, `${d.id}:spares`] : [`${d.id}:main`])]
 const BLURB: Record<string, string> = {
   missing: 'Every Hobbit and Hobbit Eternal card number you have no copy of, with the cheapest price.',
-  binder: 'One copy of every Hobbit card number, the best version first. Cards whose only copies are in a deck are missing here.',
-  rares: 'Duplicate rares, mythics, foils and special versions.',
+  binder: 'Every Hobbit card number, the best version first, plus all duplicate rares, mythics, foils and special versions. Cards whose only copies are in a deck are missing here.',
   bulk: 'Duplicate normal commons and uncommons.',
   blb: 'Bloomburrow cards that are not in the Rabbits or Otters deck.',
 }
