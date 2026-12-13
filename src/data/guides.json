@@ -274,7 +274,7 @@
   }
  },
  "goblins": {
-  "plan": "Removal and Amass. Kill everything that matters, keep feeding counters to one Goblin Army, and let The Great Goblin and Bolg turn those counters into damage. Go for the Throat and Smite the Deathless are your cheapest answers: save Smite for creatures that come back from the graveyard.",
+  "plan": "Removal and Amass. Kill everything that matters, keep feeding counters to one Goblin Army, and let The Great Goblin and Bolg turn those counters into damage. Go for the Throat and Gnashing of Teeth are your cheapest answers: Gnashing also sweeps a board of 1/1 tokens.",
   "main": {
    "Bilbo's Deadly Slice": {
     "role": "Unconditional instant removal.",

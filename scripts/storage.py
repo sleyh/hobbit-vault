@@ -62,6 +62,16 @@ SWAPS += [
     ('elves', 'HOB-139', 'Normal', 'LTC-238', 'Normal'),    # 2 Warg Tactics -> 2 Elvish Mystic
     ('elves', 'HOB-139', 'Normal', 'LTC-238', 'Normal'),
 ]
+# Swaps done on 13 Dec 2026: deck-only cards into the binder, replaced by box cards (tested with no loss)
+SWAPS += [
+    ('goblins', 'HOB-99', 'Normal', 'HOB-158', 'Normal'),   # Glóin -> 2nd The Great Goblin
+    ('goblins', 'HOB-222', 'Foil', 'HOB-148', 'Normal'),    # Azog #222 -> 3rd Bolg of the North
+    ('goblins', 'HOC-202', 'Normal', 'HOB-69', 'Normal'),   # Smite the Deathless -> Gnashing of Teeth
+    ('elves', 'HOB-136', 'Normal', 'HOB-129', 'Normal'),    # Radagast -> 2nd Mirkwood Pathmaker
+    ('elves', 'HOB-233', 'Normal', 'HOB-166', 'Normal'),    # Thranduil #233 -> normal #166
+    ('humans', 'HOB-240', 'Foil', 'HOB-52', 'Normal'),      # The Lord of the Eagles #240 -> 3rd Ravenhill Flock
+    ('dwarves', 'HOB-207', 'Foil', 'HOB-185', 'Normal'),    # The Lonely Mountain #207 -> Iron Hills
+]
 # Gift bundle foils that the binder gets later (11 Dec): until then the binder keeps the normal copy
 FOIL_LATER = {f'HOB-{n}' for n in (8, 10, 21, 22, 28, 34, 63, 64, 71, 105, 124, 135, 153, 160, 183)}
 # Card data for cards that came after 9 Dec
