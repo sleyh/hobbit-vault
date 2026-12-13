@@ -25,8 +25,8 @@ const pick = (c) => {
 try {
   const out = {}
   // sets of cards that play in the Bloomburrow decks are optional: a failing one is skipped
-  const OPTIONAL = new Set(['sos', 'fra', 'spg', 'tmt', 'tmc', 'ltc'])
-  for (const set of ['hob', 'hoc', 'blb', 'sos', 'fra', 'spg', 'tmt', 'tmc', 'ltc']) {
+  const OPTIONAL = new Set(['sos', 'fra', 'spg', 'tmt', 'tmc', 'ltc', 'ltr'])
+  for (const set of ['hob', 'hoc', 'blb', 'sos', 'fra', 'spg', 'tmt', 'tmc', 'ltc', 'ltr']) {
     let en = []
     try { en = await all(`set:${set} lang:en`) } catch (e) { if (!OPTIONAL.has(set)) throw e; console.warn('skipped set', set, e.message); continue }
     let de = []
