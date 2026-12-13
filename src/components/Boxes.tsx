@@ -119,7 +119,9 @@ export function Boxes({ onCard }: { onCard: (c: Card, p: Printing) => void }) {
           {missing.map((m) => (
             <li key={m.id}>
               <button className="row" onClick={() => m.card && onCard(m.card, 'Normal')} disabled={!m.card}>
-                {m.card ? <CardImg card={m.card} className="thumb" /> : m.img ? <img className="thumb" src={m.img} alt="" loading="lazy" /> : <span className="thumb" />}
+                {m.card ? <CardImg card={m.card} className="thumb" /> : m.img ? <img className="thumb" src={m.img} alt={m.name} loading="lazy"
+                  onLoad={(e) => e.currentTarget.classList.add('is-loaded')}
+                  onError={(e) => { if (m.imgEn && e.currentTarget.src !== m.imgEn) e.currentTarget.src = m.imgEn }} /> : <span className="thumb is-loaded" />}
                 <span className="code">{m.set}{String(m.num).padStart(3, '0')}</span>
                 <span className="row-name">{m.deName || m.name}<small>{[m.rarity && m.rarity[0].toUpperCase() + m.rarity.slice(1), m.card && m.card.treatment !== 'normal' ? m.card.treatment : '', m.haveOther ? 'you have another version' : ''].filter(Boolean).join(', ')}</small></span>
                 <span className="row-eur">{m.eur !== null ? eur(m.eur) : '–'}</span>

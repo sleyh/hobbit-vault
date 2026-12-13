@@ -74,7 +74,7 @@ export const eur = (n: number) => '€' + n.toLocaleString('de-DE', { minimumFra
 export const deckValue = (d: Deck) => d.main.reduce((a, e) => a + e.qty * value(byId[e.card], e.printing), 0)
 
 /** Every Hobbit (HOB) and Hobbit Eternal (HOC) card number with no copy in the collection. */
-export interface Missing { id: string; set: string; num: number; name: string; deName?: string; rarity?: string; eur: number | null; img?: string; card?: Card; haveOther: boolean }
+export interface Missing { id: string; set: string; num: number; name: string; deName?: string; rarity?: string; eur: number | null; img?: string; imgEn?: string; card?: Card; haveOther: boolean }
 const ownedNames = new Set(Object.keys(owned).map((id) => byId[id]?.name))
 const num = (v?: string | null) => (v ? parseFloat(v) : null)
 export const missing: Missing[] = Object.entries(scry)
@@ -84,7 +84,7 @@ export const missing: Missing[] = Object.entries(scry)
     const card = byId[id]
     const opts = [num(s.prices?.eur), num(s.prices?.eur_foil)].filter((x): x is number => x !== null)
     return { id, set, num: +n, card, name: card?.name || s.oracleName || id, deName: s.deName, rarity: card?.rarity || s.rarity,
-      eur: opts.length ? Math.min(...opts) : null, img: s.de?.normal || s.en?.normal, haveOther: ownedNames.has(card?.name || s.oracleName || id) }
+      eur: opts.length ? Math.min(...opts) : null, img: s.de?.normal || s.en?.normal, imgEn: s.en?.normal, haveOther: ownedNames.has(card?.name || s.oracleName || id) }
   })
   .sort((a, b) => a.set.localeCompare(b.set) || a.num - b.num)
 
