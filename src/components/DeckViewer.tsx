@@ -1,6 +1,6 @@
 import { AnimatePresence, motion, MotionValue, useTransform } from 'framer-motion'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { byId, Card, Deck, deckCount, deName, Entry, price, Printing, RARITY_HEX, versionLabel } from '../lib/data'
+import { byId, Card, Deck, deckCount, deckValue, deName, eur, Entry, price, Printing, RARITY_HEX, value, versionLabel } from '../lib/data'
 import { Mana } from '../lib/mana'
 import { useSwipe } from '../lib/useSwipe'
 import { useFit } from '../lib/useFit'
@@ -94,7 +94,7 @@ export function DeckViewer({ deck, onBack, onCard }: { deck: Deck; onBack: () =>
       <Ambient card={card} colors={card.colors.length ? card.colors : deck.colors} />
       <header className="topbar">
         <button className="back" onClick={onBack} aria-label="Back to decks"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M10 2 2 10l8 8" /></svg></button>
-        <span className="topbar-title">{deck.short}</span>
+        <span className="topbar-title">{deck.short}<small className="topbar-value">about {eur(deckValue(deck))}</small></span>
         <div className="sort">
           <button className="icon-btn" aria-label="Sort cards" aria-expanded={menu} onClick={() => setMenu(!menu)}>
             <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3v14M6 17l-3-3M6 17l3-3M14 17V3M14 3l-3 3M14 3l3 3" /></svg>
@@ -137,7 +137,7 @@ export function DeckViewer({ deck, onBack, onCard }: { deck: Deck; onBack: () =>
         <AnimatePresence mode="wait" initial={false}>
           <motion.div key={card.id + row.printing} className="info-meta" initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
             <span>{deName(card) !== card.name ? card.name + ' · ' : ''}{typeLine}{card.pt ? ` · ${card.pt}` : ''}</span>
-            <span className={`ver ${row.printing !== 'Normal' || card.num > 188 ? 'fancy' : ''}`}>{row.basic ? 'Basic land' : versionLabel(card, row.printing)}</span>
+            <span className={`ver ${row.printing !== 'Normal' || card.num > 188 ? 'fancy' : ''}`}>{row.basic ? 'Basic land' : `${versionLabel(card, row.printing)} · ${eur(value(card, row.printing))}`}</span>
           </motion.div>
         </AnimatePresence>
       </div>

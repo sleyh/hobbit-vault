@@ -18,7 +18,7 @@ export interface Deck {
   main: Entry[]; spares: Entry[]; basics: Record<string, number>
 }
 interface SfImg { normal?: string; large?: string; png?: string; art?: string }
-interface SfEntry { en?: SfImg; de?: SfImg; deName?: string; deType?: string; deText?: string; prices?: Record<string, string | null> }
+interface SfEntry { en?: SfImg; de?: SfImg; deName?: string; deType?: string; deText?: string; prices?: Record<string, string | null>; oracleName?: string; rarity?: string }
 
 export const cards = cardsRaw as unknown as Card[]
 export const byId: Record<string, Card> = Object.fromEntries(cards.map((c) => [c.id, c]))
@@ -34,7 +34,7 @@ export const LOCATION_LABEL: Record<string, string> = {
   'elves:main': 'Elves deck', 'elves:spares': 'Elves spares',
   'rabbits:main': 'Rabbits deck', 'rabbits:spares': 'Rabbits spares',
   'otters:main': 'Otters deck', 'otters:spares': 'Otters spares',
-  binder: 'Binder', rares: 'Rares and specials box', bulk: 'Commons and uncommons box', blb: 'Bloomburrow box',
+  missing: 'Missing cards', binder: 'Binder', rares: 'Rares and specials box', bulk: 'Commons and uncommons box', blb: 'Bloomburrow box',
 }
 export const COLOR_HEX: Record<Color, string> = { W: '#efe3bd', U: '#4f9ed6', B: '#8f7aa3', R: '#e2563a', G: '#5fae63' }
 export const RARITY_HEX: Record<string, string> = { common: '#cfc6b4', uncommon: '#a9c3d3', rare: '#e3b553', mythic: '#ef6a34', land: '#cfc6b4' }
@@ -66,6 +66,27 @@ export const price = (c: Card, p: Printing) => {
 
 export const owned: Record<string, number> = {}
 for (const cp of copies) owned[cp.card] = (owned[cp.card] || 0) + cp.qty
+
+/* ---------- estimated values (Scryfall / Cardmarket trend prices) ---------- */
+/** Price of this version, or of the other finish when Scryfall has none. */
+export const value = (c: Card, p: Printing) => price(c, p) ?? price(c, p === 'Normal' ? 'Foil' : 'Normal') ?? 0
+export const eur = (n: number) => '€' + n.toLocaleString('de-DE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+export const deckValue = (d: Deck) => d.main.reduce((a, e) => a + e.qty * value(byId[e.card], e.printing), 0)
+
+/** Every Hobbit (HOB) and Hobbit Eternal (HOC) card number with no copy in the collection. */
+export interface Missing { id: string; set: string; num: number; name: string; deName?: string; rarity?: string; eur: number | null; img?: string; card?: Card; haveOther: boolean }
+const ownedNames = new Set(Object.keys(owned).map((id) => byId[id]?.name))
+const num = (v?: string | null) => (v ? parseFloat(v) : null)
+export const missing: Missing[] = Object.entries(scry)
+  .filter(([id]) => /^(HOB|HOC)-\d+$/.test(id) && !owned[id])
+  .map(([id, s]) => {
+    const [set, n] = id.split('-')
+    const card = byId[id]
+    const opts = [num(s.prices?.eur), num(s.prices?.eur_foil)].filter((x): x is number => x !== null)
+    return { id, set, num: +n, card, name: card?.name || s.oracleName || id, deName: s.deName, rarity: card?.rarity || s.rarity,
+      eur: opts.length ? Math.min(...opts) : null, img: s.de?.normal || s.en?.normal, haveOther: ownedNames.has(card?.name || s.oracleName || id) }
+  })
+  .sort((a, b) => a.set.localeCompare(b.set) || a.num - b.num)
 
 /* ---------- moving copies between boxes and decks (saved on this device) ---------- */
 export interface Move { card: string; printing: Printing; from: string; to: string; at: number }

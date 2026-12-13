@@ -1,6 +1,6 @@
 import { motion, MotionValue, useTransform } from 'framer-motion'
 import { useEffect, useState } from 'react'
-import { byId, COLOR_HEX, Deck, deckCount, decks, isFancy, signature } from '../lib/data'
+import { byId, COLOR_HEX, Deck, deckCount, deckValue, decks, eur, isFancy, signature } from '../lib/data'
 import { useSwipe } from '../lib/useSwipe'
 import { useFit } from '../lib/useFit'
 import { Ambient } from './Ambient'
@@ -83,6 +83,7 @@ export function DeckCarousel({ onOpen, start }: { onOpen: (d: Deck) => void; sta
         <div className="deck-facts">
           {(ENGINES[deck.id] || []).map((e) => <span key={e} className="chip chip-engine">{e}</span>)}
           {!deck.built && <span className="chip chip-warn">Not built yet</span>}
+          <span className="chip">about {eur(deckValue(deck))}</span>
           <span className="chip">{deck.main.filter((e) => isFancy(byId[e.card], e.printing)).reduce((a, e) => a + e.qty, 0)} foils and specials</span>
         </div>
         <button className="cta" onClick={() => onOpen(deck)} style={{ ['--glow' as any]: COLOR_HEX[deck.colors[0]] }}>Open deck</button>

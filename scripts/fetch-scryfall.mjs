@@ -34,7 +34,7 @@ try {
     for (const c of en) {
       const id = `${set.toUpperCase()}-${parseInt(c.collector_number, 10)}`
       if (!/^\d+$/.test(c.collector_number)) continue
-      out[id] = { en: pick(c), prices: c.prices, oracleName: c.name }
+      out[id] = { en: pick(c), prices: c.prices, oracleName: c.name, rarity: c.rarity }
     }
     for (const c of de) {
       const id = `${set.toUpperCase()}-${parseInt(c.collector_number, 10)}`

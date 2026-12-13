@@ -1,11 +1,12 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { byId, Card, Copy, copies, decks, getMoves, LOCATION_LABEL, moveCopy, Printing, resetMoves, undoMove, versionLabel } from '../lib/data'
+import { byId, Card, Copy, copies, decks, eur, getMoves, LOCATION_LABEL, missing, moveCopy, Printing, resetMoves, undoMove, value, versionLabel } from '../lib/data'
 import { useVersion } from '../lib/useVersion'
 import { CardImg } from './CardImage'
 
-const PLACES = ['binder', 'rares', 'bulk', 'blb', ...decks.flatMap((d) => d.spares.length ? [`${d.id}:main`, `${d.id}:spares`] : [`${d.id}:main`])]
+const PLACES = ['missing', 'binder', 'rares', 'bulk', 'blb', ...decks.flatMap((d) => d.spares.length ? [`${d.id}:main`, `${d.id}:spares`] : [`${d.id}:main`])]
 const BLURB: Record<string, string> = {
+  missing: 'Every Hobbit and Hobbit Eternal card number you have no copy of, with the cheapest price.',
   binder: 'One copy of every Hobbit card number, the best version first. Cards whose only copies are in a deck are missing here.',
   rares: 'Duplicate rares, mythics, foils and special versions.',
   bulk: 'Duplicate normal commons and uncommons.',
@@ -35,7 +36,9 @@ export function Boxes({ onCard }: { onCard: (c: Card, p: Printing) => void }) {
   const rows = useMemo(() => copies.filter((c) => c.locations[place]).map((c) => ({ ...c, n: c.locations[place] }))
     .sort((a, b) => byId[a.card].set.localeCompare(byId[b.card].set) || byId[a.card].num - byId[b.card].num), [place, v])
   const total = rows.reduce((a, r) => a + r.n, 0)
-  const sizes = useMemo(() => Object.fromEntries(PLACES.map((p) => [p, copies.reduce((a, c) => a + (c.locations[p] || 0), 0)])), [v])
+  const worth = place === 'missing' ? missing.reduce((a, m) => a + (m.eur || 0), 0) : rows.reduce((a, r) => a + r.n * value(byId[r.card], r.printing), 0)
+  const sizes = useMemo(() => Object.fromEntries(PLACES.map((p) => [p, p === 'missing' ? missing.length : copies.reduce((a, c) => a + (c.locations[p] || 0), 0)])), [v])
+  const targets = PLACES.filter((p) => p !== 'missing')
   const max = Math.max(...Object.values(sizes))
   const moved = getMoves().length
 
@@ -108,11 +111,25 @@ export function Boxes({ onCard }: { onCard: (c: Card, p: Printing) => void }) {
             </button>
           ))}
         </div>
-        <p className="muted">{BLURB[place] || 'Deck box contents, basic lands not counted.'} {total} cards on {rows.length} lines.</p>
+        <p className="muted">{BLURB[place] || 'Deck box contents, basic lands not counted.'} {place === 'missing' ? `${missing.length} card numbers, ${missing.filter((m) => !m.haveOther).length} of them cards you have in no version at all; about ${eur(worth)} to buy them all.` : `${total} cards on ${rows.length} lines, estimated value ${eur(worth)}.`}</p>
         <p className="hint">Touch and hold a card to move one copy to another box or deck.{moved > 0 && <> {moved} {moved === 1 ? 'move' : 'moves'} saved on this device. <button className="link" onClick={() => { resetMoves(); setToast('Moves reset to your Sorted export') }}>Reset</button></>}</p>
       </header>
+      {place === 'missing' && (
+        <ul className="rows">
+          {missing.map((m) => (
+            <li key={m.id}>
+              <button className="row" onClick={() => m.card && onCard(m.card, 'Normal')} disabled={!m.card}>
+                {m.card ? <CardImg card={m.card} className="thumb" /> : m.img ? <img className="thumb" src={m.img} alt="" loading="lazy" /> : <span className="thumb" />}
+                <span className="code">{m.set}{String(m.num).padStart(3, '0')}</span>
+                <span className="row-name">{m.deName || m.name}<small>{[m.rarity && m.rarity[0].toUpperCase() + m.rarity.slice(1), m.card && m.card.treatment !== 'normal' ? m.card.treatment : '', m.haveOther ? 'you have another version' : ''].filter(Boolean).join(', ')}</small></span>
+                <span className="row-eur">{m.eur !== null ? eur(m.eur) : '–'}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
       <ul className="rows">
-        {rows.map((r) => {
+        {place !== 'missing' && rows.map((r) => {
           const c = byId[r.card]
           const lifted = drag?.copy.card === r.card && drag.copy.printing === r.printing
           return (
@@ -124,6 +141,7 @@ export function Boxes({ onCard }: { onCard: (c: Card, p: Printing) => void }) {
                 <CardImg card={c} className="thumb" />
                 <span className="code">{c.set}{String(c.num).padStart(3, '0')}</span>
                 <span className="row-name">{c.name}<small>{versionLabel(c, r.printing)}</small></span>
+                <span className="row-eur">{eur(value(c, r.printing))}</span>
                 <span className="row-n">{r.n}×</span>
               </button>
             </li>
@@ -141,7 +159,7 @@ export function Boxes({ onCard }: { onCard: (c: Card, p: Printing) => void }) {
             <motion.div key="dock" className="drop-dock" initial={{ y: '110%' }} animate={{ y: 0 }} exit={{ y: '110%' }} transition={{ type: 'spring', stiffness: 380, damping: 36 }}>
               <p className="dock-title">Move one {byId[drag.copy.card].name} to…</p>
               <div className="dock-grid">
-                {PLACES.map((p) => (
+                {targets.map((p) => (
                   <div key={p} data-drop={p} className={`dock-tile ${over === p ? 'over' : ''} ${p === drag.from ? 'here' : ''}`}>
                     <span className="dock-name"><Pips place={p} size={13} />{LOCATION_LABEL[p]}</span><small>{p === drag.from ? 'Here now' : `${sizes[p]} cards`}</small>
                   </div>

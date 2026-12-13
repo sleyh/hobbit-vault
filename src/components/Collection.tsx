@@ -1,6 +1,6 @@
 import Fuse from 'fuse.js'
 import { useMemo, useState } from 'react'
-import { byId, Card, cards, Color, copies, deName, owned, Printing, totalOwned } from '../lib/data'
+import { byId, Card, cards, Color, copies, deName, eur, owned, Printing, totalOwned, value } from '../lib/data'
 import { CardImg } from './CardImage'
 import { useVersion } from '../lib/useVersion'
 
@@ -42,7 +42,7 @@ export function Collection({ onCard }: { onCard: (c: Card, p: Printing) => void 
       <div className="ambient flat" aria-hidden><div className="grain" /></div>
       <header className="col-head">
         <h1 className="page-title">Your cards</h1>
-        <p className="muted">{totalOwned} cards in {Object.keys(owned).length} printings</p>
+        <p className="muted">{totalOwned} cards in {Object.keys(owned).length} printings, estimated value {eur(copies.reduce((a, c) => a + c.qty * value(byId[c.card], c.printing), 0))}</p>
         <input className="search" type="search" placeholder="Search names, types or rules — German or English" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search cards" />
         <div className="filters">
           {COLORS.map((c) => (
@@ -63,6 +63,7 @@ export function Collection({ onCard }: { onCard: (c: Card, p: Printing) => void 
             <CardImg card={r.card} />
             {r.qty > 0 && <span className="qty-badge sm">{r.qty}</span>}
             {r.printing !== 'Normal' && <span className="foil-badge">{r.printing === 'Surge Foil' ? 'Surge' : 'Foil'}</span>}
+            {value(r.card, r.printing) > 0 && <span className="eur-badge">{eur(value(r.card, r.printing))}</span>}
           </button>
         ))}
         {!list.length && <p className="empty">Nothing matches. Clear a filter or try the English name.</p>}
