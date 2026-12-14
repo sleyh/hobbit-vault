@@ -6,7 +6,7 @@ import { CardImg } from './CardImage'
 
 const PLACES = ['missing', 'binder', 'bulk', 'blb', ...decks.flatMap((d) => d.spares.length ? [`${d.id}:main`, `${d.id}:spares`] : [`${d.id}:main`])]
 const BLURB: Record<string, string> = {
-  missing: 'Every Hobbit and Hobbit Eternal card number you have no copy of, with the cheapest price.',
+  missing: 'Every Hobbit and Hobbit Eternal card number that is not in the binder: cards you do not own and cards that are only in decks, with the cheapest price.',
   binder: 'Every Hobbit card number, the best version first, plus all duplicate rares, mythics, foils and special versions. Cards whose only copies are in a deck are missing here.',
   bulk: 'Duplicate normal commons and uncommons.',
   blb: 'Bloomburrow cards that are not in the Rabbits or Otters deck.',
@@ -110,7 +110,7 @@ export function Boxes({ onCard }: { onCard: (c: Card, p: Printing) => void }) {
             </button>
           ))}
         </div>
-        <p className="muted">{BLURB[place] || 'Deck box contents, basic lands not counted.'} {place === 'missing' ? `${missing.length} card numbers, ${missing.filter((m) => !m.haveOther).length} of them cards you have in no version at all; about ${eur(worth)} to buy them all.` : `${total} cards on ${rows.length} lines, estimated value ${eur(worth)}.`}</p>
+        <p className="muted">{BLURB[place] || 'Deck box contents, basic lands not counted.'} {place === 'missing' ? `${missing.length} card numbers, ${missing.filter((m) => m.inDecks).length} of them only in decks and ${missing.filter((m) => !m.haveOther).length} cards you have in no version at all; about ${eur(worth)} to buy them all.` : `${total} cards on ${rows.length} lines, estimated value ${eur(worth)}.`}</p>
         <p className="hint">Touch and hold a card to move one copy to another box or deck.{moved > 0 && <> {moved} {moved === 1 ? 'move' : 'moves'} saved on this device. <button className="link" onClick={() => { resetMoves(); setToast('Moves reset to your Sorted export') }}>Reset</button></>}</p>
       </header>
       {place === 'missing' && (
@@ -122,7 +122,7 @@ export function Boxes({ onCard }: { onCard: (c: Card, p: Printing) => void }) {
                   onLoad={(e) => e.currentTarget.classList.add('is-loaded')}
                   onError={(e) => { if (m.imgEn && e.currentTarget.src !== m.imgEn) e.currentTarget.src = m.imgEn }} /> : <span className="thumb is-loaded" />}
                 <span className="code">{m.set}{String(m.num).padStart(3, '0')}</span>
-                <span className="row-name">{m.deName || m.name}<small>{[m.rarity && m.rarity[0].toUpperCase() + m.rarity.slice(1), m.card && m.card.treatment !== 'normal' ? m.card.treatment : '', m.haveOther ? 'you have another version' : ''].filter(Boolean).join(', ')}</small></span>
+                <span className="row-name">{m.deName || m.name}<small>{[m.rarity && m.rarity[0].toUpperCase() + m.rarity.slice(1), m.card && m.card.treatment !== 'normal' ? m.card.treatment : '', m.inDecks ? 'only in deck: ' + m.inDecks.join(', ') : m.haveOther ? 'you have another version' : ''].filter(Boolean).join(', ')}</small></span>
                 <span className="row-eur">{m.eur !== null ? eur(m.eur) : '–'}</span>
               </button>
             </li>

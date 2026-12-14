@@ -74,17 +74,20 @@ export const eur = (n: number) => '€' + n.toLocaleString('de-DE', { minimumFra
 export const deckValue = (d: Deck) => d.main.reduce((a, e) => a + e.qty * value(byId[e.card], e.printing), 0)
 
 /** Every Hobbit (HOB) and Hobbit Eternal (HOC) card number with no copy in the collection. */
-export interface Missing { id: string; set: string; num: number; name: string; deName?: string; rarity?: string; eur: number | null; img?: string; imgEn?: string; card?: Card; haveOther: boolean }
+export interface Missing { id: string; set: string; num: number; name: string; deName?: string; rarity?: string; eur: number | null; img?: string; imgEn?: string; card?: Card; haveOther: boolean; inDecks?: string[] }
+const inBinder = new Set(copies.filter((c) => c.locations.binder).map((c) => c.card))
+const deckShort = (loc: string) => decks.find((d) => d.id === loc.split(':')[0])?.short || loc
 const ownedNames = new Set(Object.keys(owned).map((id) => byId[id]?.name))
 const num = (v?: string | null) => (v ? parseFloat(v) : null)
 export const missing: Missing[] = Object.entries(scry)
-  .filter(([id]) => /^(HOB|HOC)-\d+$/.test(id) && !owned[id])
+  .filter(([id]) => /^(HOB|HOC)-\d+$/.test(id) && !inBinder.has(id))
   .map(([id, s]) => {
     const [set, n] = id.split('-')
     const card = byId[id]
     const opts = [num(s.prices?.eur), num(s.prices?.eur_foil)].filter((x): x is number => x !== null)
     return { id, set, num: +n, card, name: card?.name || s.oracleName || id, deName: s.deName, rarity: card?.rarity || s.rarity,
-      eur: opts.length ? Math.min(...opts) : null, img: s.de?.normal || s.en?.normal, imgEn: s.en?.normal, haveOther: ownedNames.has(card?.name || s.oracleName || id) }
+      eur: opts.length ? Math.min(...opts) : null, img: s.de?.normal || s.en?.normal, imgEn: s.en?.normal, haveOther: ownedNames.has(card?.name || s.oracleName || id),
+      inDecks: owned[id] ? [...new Set(copies.filter((c) => c.card === id).flatMap((c) => Object.keys(c.locations)).filter((l) => l.endsWith(':main')).map(deckShort))] : undefined }
   })
   .sort((a, b) => a.set.localeCompare(b.set) || a.num - b.num)
 
