@@ -530,14 +530,14 @@
   "sleeves": "Smaug",
   "main": [
    {
+    "card": "HOB-11",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
     "card": "HOB-19",
     "printing": "Normal",
     "qty": 2
-   },
-   {
-    "card": "HOB-24",
-    "printing": "Normal",
-    "qty": 1
    },
    {
     "card": "HOB-32",
@@ -783,14 +783,14 @@
     "qty": 4
    },
    {
+    "card": "HOB-143",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
     "card": "HOB-160",
     "printing": "Normal",
     "qty": 2
-   },
-   {
-    "card": "HOB-163",
-    "printing": "Normal",
-    "qty": 1
    },
    {
     "card": "HOB-166",

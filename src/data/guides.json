@@ -463,6 +463,10 @@
     "role": "Instant draw, flashback for two more.",
     "play": "Cast it on their turn for your second draw; flash it back later for two cards."
    },
+   "Eagle of the Great Shelf": {
+    "role": "5-mana 2/5 flyer that gets +1/+1 per other creature when it attacks.",
+    "play": "Play it after your Soldier tokens are out: with three tokens it attacks as a 5/8 flyer, and its 5 toughness blocks most of their attackers."
+   },
    "Ravenhill Flock": {
     "role": "Flyer that grows with every card you draw.",
     "play": "Play it before a draw-heavy turn; it quickly outgrows their blockers in the air."
@@ -567,6 +571,10 @@
    "Guardian of the Halls": {
     "role": "Cheap trampler with a late-game mana sink.",
     "play": "Turn-2 play; later pump it with spare mana."
+   },
+   "Woodland Weavemaster": {
+    "role": "2-mana Elf that grows when other Elves enter and taps for that much mana for Elves.",
+    "play": "Play it on turn 2; every Elf you cast afterwards makes it bigger for the turn, so it pays for Galion, Thranduil and Thranduil's Company early."
    },
    "Mirkwood Pathmaker": {
     "role": "Grows with every land you control.",

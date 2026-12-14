@@ -75,6 +75,8 @@ SWAPS += [
     ('dwarves', 'HOB-107', 'Foil', 'LTR-145', 'Normal'),    # 1 Pinecone Strike -> Rising of the Day
     ('goblins', 'HOB-158', 'Normal', 'LTR-88', 'Normal'),   # 2nd The Great Goblin -> Gríma Wormtongue
     ('goblins', 'HOB-148', 'Normal', 'LTR-116', 'Normal'),  # 3rd Bolg of the North -> Book of Mazarbul
+    ('humans', 'HOB-24', 'Normal', 'HOB-11', 'Normal'),     # 14 Dec: The Queen of Dale -> Eagle of the Great Shelf (binder gets #24)
+    ('elves', 'HOB-163', 'Normal', 'HOB-143', 'Normal'),    # 14 Dec: Silvan Reveler -> Woodland Weavemaster (binder gets #163)
 ]
 # Gift bundle foils that the binder gets later (11 Dec): until then the binder keeps the normal copy
 FOIL_LATER = {f'HOB-{n}' for n in (8, 10, 21, 22, 28, 34, 63, 64, 71, 105, 124, 135, 153, 160, 183)}
