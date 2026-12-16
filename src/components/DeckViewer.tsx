@@ -34,7 +34,7 @@ function order(d: Deck, part: 'main' | 'spares', sort: SortKey): Row[] {
   return rows
 }
 
-function Slot({ row, i, pos, active, onOpen }: { row: Row; i: number; pos: MotionValue<number>; active: boolean; onOpen: () => void }) {
+function Slot({ row, i, pos, active, ghost, onOpen }: { row: Row; i: number; pos: MotionValue<number>; active: boolean; ghost?: boolean; onOpen: () => void }) {
   const off = useTransform(pos, (p) => i - p)
   const x = useTransform(off, (o) => `${Math.sign(o) * Math.min(Math.abs(o), 3) * 58 + (Math.abs(o) > 1 ? Math.sign(o) * (Math.abs(o) - 1) * -18 : 0)}%`)
   const rotateY = useTransform(off, (o) => Math.max(-62, Math.min(62, o * -42)))
@@ -45,7 +45,7 @@ function Slot({ row, i, pos, active, onOpen }: { row: Row; i: number; pos: Motio
   const brightness = useTransform(off, (o) => `brightness(${1 - Math.min(Math.abs(o), 2) * 0.28})`)
   const card = byId[row.card]
   return (
-    <motion.div className="slot" style={{ x, rotateY, scale, z, opacity, zIndex, filter: brightness }}>
+    <motion.div className={`slot ${ghost ? 'ghost' : ''}`} style={{ x, rotateY, scale, z, opacity, zIndex, filter: brightness }}>
       <button className="slot-hit" onClick={onOpen} tabIndex={active ? 0 : -1} aria-label={`${card.name}, details`}>
         <HoloCard card={card} printing={row.printing} interactive={active} eager={Math.abs(i) < 3} />
       </button>
@@ -62,7 +62,7 @@ function CurveScrubber({ rows, index, go }: { rows: Row[]; index: number; go: (i
     go(Math.round(((clientX - r.left) / r.width) * (rows.length - 1)))
   }
   return (
-    <div className="scrubber" ref={ref} role="slider" aria-valuemin={1} aria-valuemax={rows.length} aria-valuenow={index + 1} aria-label="Card position"
+    <div className={`scrubber ${rows.length > 70 ? 'dense' : ''}`} ref={ref} role="slider" aria-valuemin={1} aria-valuemax={rows.length} aria-valuenow={index + 1} aria-label="Card position"
       onPointerDown={(e) => { e.stopPropagation(); (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId); pick(e.clientX) }}
       onPointerMove={(e) => e.buttons && pick(e.clientX)}>
       {rows.map((r, i) => {
@@ -74,7 +74,9 @@ function CurveScrubber({ rows, index, go }: { rows: Row[]; index: number; go: (i
   )
 }
 
-export function DeckViewer({ deck, onBack, onCard }: { deck: Deck; onBack: () => void; onCard: (c: Card, p: Printing) => void }) {
+/** Shows a deck, or a set (a deck-shaped view where main = owned cards and spares = cards not owned yet). */
+export function DeckViewer({ deck, onBack, onCard, total }: { deck: Deck; onBack: () => void; onCard: (c: Card, p: Printing) => void; total?: number }) {
+  const isSet = deck.id.startsWith('set-')
   const [part, setPart] = useState<'main' | 'spares'>('main')
   const [sort, setSort] = useState<SortKey>('number')
   const [menu, setMenu] = useState(false)
@@ -93,8 +95,8 @@ export function DeckViewer({ deck, onBack, onCard }: { deck: Deck; onBack: () =>
     <motion.section className="screen viewer" onPan={onPan} onPanEnd={onPanEnd}>
       <Ambient card={card} colors={card.colors.length ? card.colors : deck.colors} />
       <header className="topbar">
-        <button className="back" onClick={onBack} aria-label="Back to decks"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M10 2 2 10l8 8" /></svg></button>
-        <span className="topbar-title">{deck.short}<small className="topbar-value">about {eur(deckValue(deck))}</small></span>
+        <button className="back" onClick={onBack} aria-label={isSet ? 'Back to sets' : 'Back to decks'}><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M10 2 2 10l8 8" /></svg></button>
+        <span className="topbar-title">{deck.short}<small className="topbar-value">about {eur(total ?? deckValue(deck))}</small></span>
         <div className="sort">
           <button className="icon-btn" aria-label="Sort cards" aria-expanded={menu} onClick={() => setMenu(!menu)}>
             <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3v14M6 17l-3-3M6 17l3-3M14 17V3M14 3l-3 3M14 3l3 3" /></svg>
@@ -116,7 +118,7 @@ export function DeckViewer({ deck, onBack, onCard }: { deck: Deck; onBack: () =>
         <div className="seg" role="tablist">
           {(['main', 'spares'] as const).filter((p) => p === 'main' || deck.spares.length > 0).map((p) => (
             <button key={p} role="tab" aria-selected={part === p} className={part === p ? 'on' : ''} onClick={() => setPart(p)}>
-              {p === 'main' ? `Deck ${deckCount(deck, 'main')}` : `Spares ${deckCount(deck, 'spares')}`}
+              {isSet ? (p === 'main' ? `Owned ${deck.main.length}` : `Missing ${deck.spares.length}`) : p === 'main' ? `Deck ${deckCount(deck, 'main')}` : `Spares ${deckCount(deck, 'spares')}`}
             </button>
           ))}
         </div>
@@ -124,20 +126,20 @@ export function DeckViewer({ deck, onBack, onCard }: { deck: Deck; onBack: () =>
 
       <div className="stage" ref={fit.ref} style={fit.style}>
         {rows.map((r, i) => Math.abs(i - index) <= 4 && (
-          <Slot key={part + i} row={r} i={i} pos={pos} active={i === index} onOpen={() => (i === index ? onCard(byId[r.card], r.printing) : go(i))} />
+          <Slot key={part + i} row={r} i={i} pos={pos} active={i === index} ghost={isSet && part === 'spares'} onOpen={() => (i === index ? onCard(byId[r.card], r.printing) : go(i))} />
         ))}
       </div>
 
       <div className="info">
         <div className="info-row">
-          <span className="count">{index + 1} <small>of {rows.length}</small></span>
+          <span className="count">{isSet && <span className="count-num">#{card.num}</span>}{index + 1} <small>of {rows.length}</small></span>
           <Mana cost={card.cost} size={18} />
         </div>
         <KineticTitle text={deName(card)} className="card-title" dir={dir} />
         <AnimatePresence mode="wait" initial={false}>
           <motion.div key={card.id + row.printing} className="info-meta" initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
-            <span>{deName(card) !== card.name ? card.name + ' · ' : ''}{typeLine}{card.pt ? ` · ${card.pt}` : ''}</span>
-            <span className={`ver ${row.printing !== 'Normal' || card.num > 188 ? 'fancy' : ''}`}>{row.basic ? 'Basic land' : `${versionLabel(card, row.printing)} · ${eur(value(card, row.printing))}`}</span>
+            <span>{deName(card) !== card.name ? card.name + (typeLine ? ' · ' : '') : ''}{typeLine}{card.pt ? ` · ${card.pt}` : ''}</span>
+            <span className={`ver ${row.printing !== 'Normal' || card.num > 188 ? 'fancy' : ''}`}>{row.basic ? 'Basic land' : isSet && part === 'spares' ? `Not owned yet · ${eur(value(card, row.printing))}` : `${versionLabel(card, row.printing)} · ${eur(value(card, row.printing))}${isSet && row.qty > 1 ? ` · ×${row.qty}` : ''}`}</span>
           </motion.div>
         </AnimatePresence>
       </div>

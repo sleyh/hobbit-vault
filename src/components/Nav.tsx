@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
-export type Tab = 'decks' | 'cards' | 'boxes' | 'build'
-const TABS: { id: Tab; label: string }[] = [{ id: 'decks', label: 'Decks' }, { id: 'cards', label: 'Cards' }, { id: 'boxes', label: 'Boxes' }, { id: 'build', label: 'Build' }]
+export type Tab = 'decks' | 'sets' | 'cards' | 'boxes' | 'build'
+const TABS: { id: Tab; label: string }[] = [{ id: 'decks', label: 'Decks' }, { id: 'sets', label: 'Sets' }, { id: 'cards', label: 'Cards' }, { id: 'boxes', label: 'Boxes' }, { id: 'build', label: 'Build' }]
 export function Nav({ tab, setTab }: { tab: Tab; setTab: (t: Tab) => void }) {
   return (
     <nav className="nav" aria-label="Sections">

@@ -278,3 +278,19 @@ select.chip-btn { appearance: none; color: var(--accent); }
 .eur-badge { position: absolute; right: 6px; bottom: 6px; font-size: 11px; font-weight: 600; padding: 2px 6px; border-radius: 6px; background: rgba(0,0,0,.72); color: #fff; font-variant-numeric: tabular-nums; }
 .topbar-title small.topbar-value { display: block; font-size: 11px; font-weight: 500; color: var(--label2); letter-spacing: 0; }
 .row[disabled] { opacity: 1; cursor: default; }
+
+/* Sets tab */
+.set-badge { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 6px; padding: 6px 14px 6px 10px; border-radius: 999px; background: var(--material); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: var(--label2); }
+.set-symbol { display: block; flex: none; filter: drop-shadow(0 1px 2px rgba(0,0,0,.45)); }
+.chip .set-symbol { margin-left: -2px; }
+.set-code { font-weight: 700; font-size: 13px; }
+.set-title { font-size: clamp(40px, 11.5vw, 72px); }
+.set-progress { display: flex; gap: 2px; height: 6px; width: min(78%, 320px); margin: -4px auto 16px; border-radius: 99px; overflow: hidden; background: rgba(255,255,255,.12); }
+.set-progress-seg { display: block; height: 100%; }
+.slot.ghost .slot-hit { filter: grayscale(0.9) brightness(0.55); }
+.slot.ghost .slot-hit::after { content: 'Not owned'; position: absolute; left: 50%; top: 50%; translate: -50% -50%; padding: 6px 12px; border-radius: 999px; background: rgba(0,0,0,.62); color: #fff; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.slot-hit { position: relative; }
+.count-num { margin-right: 10px; padding: 2px 8px; border-radius: 6px; background: rgba(255,255,255,.14); font-size: 13px; font-weight: 600; vertical-align: middle; }
+.nav button { padding: 10px 14px; }
+.scrubber.dense { gap: 0; overflow: hidden; }
+.scrubber.dense .bar { min-width: 0; border-radius: 1px; box-shadow: 0.5px 0 0 rgba(0,0,0,.35); }
