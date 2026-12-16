@@ -12,14 +12,14 @@ async function all(q) {
     let res
     for (let attempt = 1; ; attempt++) {
       res = await fetch(url, { headers: HEADERS })
-      if (res.status !== 429 || attempt >= 6) break
-      await sleep(1000 * attempt)   // rate limited: other builds fetch at the same time
+      if (res.status !== 429 || attempt >= 8) break
+      await sleep(Number(res.headers.get('retry-after')) * 1000 || 3000 * attempt)   // rate limited: wait as long as Scryfall asks
     }
     if (!res.ok) throw new Error(`${res.status} for ${url}`)
     const page = await res.json()
     cards.push(...page.data)
     url = page.has_more ? page.next_page : null
-    await sleep(120)
+    await sleep(600)   // Scryfall limits searches to a few a second
   }
   return cards
 }
