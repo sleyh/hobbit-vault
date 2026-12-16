@@ -98,13 +98,13 @@ export function SetCarousel({ onOpen, start }: { onOpen: (s: CardSet, i: number)
         </motion.div>
         <KineticTitle text={set.short} className="deck-title set-title" dir={dir} />
         <p className="deck-sub">
-          {set.complete ? `${set.unique} of ${set.total} cards` : `${set.unique} ${set.unique === 1 ? 'card' : 'cards'} in your decks`}, {set.copies} {set.copies === 1 ? 'copy' : 'copies'}
+          {set.complete ? `${set.unique} of ${set.total} cards` : `${set.unique} ${set.unique === 1 ? 'card' : 'cards'}`}, {set.copies} {set.copies === 1 ? 'copy' : 'copies'}
         </p>
         {set.complete && <Completion set={set} />}
         <div className="deck-facts">
           {done !== null && <span className="chip chip-engine">{done}% complete</span>}
           <span className="chip">about {eur(set.value)}</span>
-          {set.foils > 0 && <span className="chip">{set.foils} foils</span>}
+          {set.foils > 0 && <span className="chip">{set.foils} {set.foils === 1 ? 'foil' : 'foils'}</span>}
           {(['mythic', 'rare'] as const).filter((r) => set.rarity[r]).map((r) => (
             <span key={r} className="chip"><SetSymbol set={set} color={RARITY_HEX[r]} size={14} />{set.rarity[r]} {r === 'mythic' ? 'mythic' : 'rare'}{set.rarity[r] === 1 ? '' : 's'}</span>
           ))}

@@ -137,19 +137,21 @@ for tag, card, pr, n in NEW_CARDS:
     applied.add(tag)
 if catalog_changed:
     json.dump(sorted(cards.values(), key=lambda c: (c['set'] != 'HOB', c['set'], c['num'])), open(f'{D}/cards.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# Every other Magic card in the collection (Sorted export of 16 Dec 2026), built from Forge's card data
+CATALOG += json.load(open(os.path.join(os.path.dirname(__file__), 'extra_cards.json'), encoding='utf-8'))
 for card in CATALOG:
     if card['id'] not in cards: cards[card['id']] = dict(card, treatment='normal', artist=''); catalog_changed = True
 if catalog_changed:
     json.dump(sorted(cards.values(), key=lambda c: (c['set'] != 'HOB', c['set'], c['num'])), open(f'{D}/cards.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 # Optional: a Sorted export sets the count of every card the app knows (python3 scripts/storage.py export.csv)
-import csv, sys
+import csv, re, sys
 if len(sys.argv) > 1:
     f = open(sys.argv[1], encoding='utf-8-sig'); f.readline()
     tot = collections.Counter()
     for r in csv.DictReader(f):
-        num = ''.join(ch for ch in r['Card Number'].split('/')[0] if ch.isdigit())
-        cid = f"{r['Set Code']}-{int(num)}" if num else None
+        num = (re.match(r'\d+', r['Card Number']) or [''])[0]
+        cid = f"{r['Set Code']}-{int(num)}" if num and r.get('Collection', 'mtg') == 'mtg' else None
         if cid in cards: tot[(cid, r['Printing'])] += int(r['Quantity'])
     have = {(c['card'], c['printing']): c for c in copies}
     for k, n in tot.items():
@@ -202,7 +204,7 @@ for k, n in free.items():
 rank = {'Normal': 0, 'Foil': 1, 'Surge Foil': 2}
 for cid, ks in bynum.items():
     c = cards[cid]
-    if c['set'] not in ('HOB', 'HOC'):
+    if c['set'] not in ('HOB', 'HOC'):   # Bloomburrow and every other set
         for k in ks: loc[k]['blb'] += free[k]
         continue
     ks.sort(key=lambda k: -rank[k[1]] if cid not in FOIL_LATER else rank[k[1]])

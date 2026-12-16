@@ -15,6 +15,13 @@ const META: Record<string, { short: string; full: string; complete?: boolean }> 
   TMT: { short: 'Turtles', full: 'Teenage Mutant Ninja Turtles' },
   TMC: { short: 'Turtles Eternal', full: 'Teenage Mutant Ninja Turtles Eternal' },
   SPG: { short: 'Special Guests', full: 'Special Guests' },
+  ECL: { short: 'Lorwyn Eclipsed', full: 'Lorwyn Eclipsed' },
+  SOA: { short: 'Mystical Archive', full: 'Secrets of Strixhaven Mystical Archive' },
+  PSOS: { short: 'Strixhaven Promos', full: 'Secrets of Strixhaven Promos' },
+  PLTR: { short: 'LotR Promos', full: 'Tales of Middle-earth Promos' },
+  PZA: { short: 'Turtles Source Material', full: 'Teenage Mutant Ninja Turtles Source Material' },
+  TRK: { short: 'Star Trek', full: 'Star Trek' },
+  THOB: { short: 'Hobbit Tokens', full: 'The Hobbit Tokens' },
 }
 const ORDER = ['HOB', 'HOC', 'LTR', 'LTC', 'BLB']
 const BEST: Printing[] = ['Surge Foil', 'Foil', 'Normal']
