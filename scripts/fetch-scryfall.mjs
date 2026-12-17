@@ -33,7 +33,7 @@ const keepOld = (out, set) => { for (const [k, v] of Object.entries(old)) if (k.
 try {
   const out = {}
   // every set the collection has cards from; all but the Hobbit ones are optional: a failing one is skipped
-  const SETS = ['hob', 'hoc', 'blb', 'sos', 'fra', 'spg', 'tmt', 'tmc', 'ltc', 'ltr', 'ecl', 'soa', 'trk', 'pltr', 'pza', 'psos', 'thob']
+  const SETS = ['hob', 'hoc', 'blb', 'sos', 'fra', 'spg', 'tmt', 'tmc', 'ltc', 'ltr', 'ecl', 'soa', 'trk', 'pltr', 'pza', 'psos', 'thob', 'tla', 'tle']
   const OPTIONAL = new Set(SETS.slice(3))
   // promo sets number their cards like 191s or 30p: the app keys them by the number alone
   const okNum = (set, n) => /^\d+$/.test(n) || (set.startsWith('p') && /^\d+[a-z]$/.test(n))

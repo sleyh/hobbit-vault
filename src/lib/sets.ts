@@ -22,8 +22,10 @@ const META: Record<string, { short: string; full: string; complete?: boolean }> 
   PZA: { short: 'Turtles Source Material', full: 'Teenage Mutant Ninja Turtles Source Material' },
   TRK: { short: 'Star Trek', full: 'Star Trek' },
   THOB: { short: 'Hobbit Tokens', full: 'The Hobbit Tokens' },
+  TLA: { short: 'Avatar', full: 'Avatar: The Last Airbender' },
+  TLE: { short: 'Avatar Eternal', full: 'Avatar: The Last Airbender Eternal' },
 }
-const ORDER = ['HOB', 'HOC', 'LTR', 'LTC', 'BLB']
+const ORDER = ['HOB', 'HOC', 'LTR', 'LTC', 'BLB', 'TLA']
 const BEST: Printing[] = ['Surge Foil', 'Foil', 'Normal']
 
 export interface CardSet {

@@ -4192,5 +4192,3947 @@
 "U",
 "G"
 ]
+},
+{
+"id": "TLA-1",
+"set": "TLA",
+"num": 1,
+"name": "Aang's Journey",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "Kicker {2} (You may pay an additional {2} as you cast this spell.)\nSearch your library for a basic land card. If this spell was kicked, instead search your library for a basic land card and a Shrine card. Reveal those cards, put them into your hand, then shuffle.\nYou gain 2 life.",
+"cmc": 2,
+"colors": []
+},
+{
+"id": "TLA-100",
+"set": "TLA",
+"num": 100,
+"name": "Fire Navy Trebuchet",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Artifact Creature Wall",
+"pt": "0/4",
+"text": "Defender, reach\nWhenever you attack, create a 2/1 colorless Construct artifact creature token with flying named Ballistic Boulder that's tapped and attacking. Sacrifice that token at the beginning of the next end step.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-101",
+"set": "TLA",
+"num": 101,
+"name": "Foggy Swamp Hunters",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Creature Human Ranger Ally",
+"pt": "3/4",
+"text": "As long as you've drawn two or more cards this turn, this creature has lifelink and menace. (It can't be blocked except by two or more creatures.)",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-103",
+"set": "TLA",
+"num": 103,
+"name": "Heartless Act",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Instant",
+"pt": "",
+"text": "Choose one —\n• Destroy target creature with no counters on it.\n• Remove up to three counters from target creature.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-104",
+"set": "TLA",
+"num": 104,
+"name": "Hog-Monkey",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Creature Boar Monkey",
+"pt": "3/2",
+"text": "At the beginning of combat on your turn, target creature you control with a +1/+1 counter on it gains menace until end of turn. (It can't be blocked except by two or more creatures.)\nExhaust — {5}: Put two +1/+1 counters on this creature. (Activate each exhaust ability only once.)",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-105",
+"set": "TLA",
+"num": 105,
+"name": "Joo Dee, One of Many",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Human Advisor",
+"pt": "2/2",
+"text": "{B}, {T}: Surveil 1. Create a token that's a copy of this creature, then sacrifice an artifact or creature. Activate only as a sorcery.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-106",
+"set": "TLA",
+"num": 106,
+"name": "June, Bounty Hunter",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Legendary Creature Human Mercenary",
+"pt": "2/2",
+"text": "June can't be blocked as long as you've drawn two or more cards this turn.\n{1}, Sacrifice another creature: Create a Clue token. Activate only during your turn. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-108",
+"set": "TLA",
+"num": 108,
+"name": "Lo and Li, Twin Tutors",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 B",
+"types": "Legendary Creature Human Advisor",
+"pt": "2/2",
+"text": "When Lo and Li enter, search your library for a Lesson or Noble card, reveal it, put it into your hand, then shuffle.\nNoble creatures you control and Lesson spells you control have lifelink.",
+"cmc": 5,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-109",
+"set": "TLA",
+"num": 109,
+"name": "Mai, Scornful Striker",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Legendary Creature Human Noble Ally",
+"pt": "2/2",
+"text": "First strike\nWhenever a player casts a noncreature spell, they lose 2 life.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-11",
+"set": "TLA",
+"num": 11,
+"name": "Avatar Enthusiasts",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Creature Human Peasant Ally",
+"pt": "2/2",
+"text": "Whenever another Ally you control enters, put a +1/+1 counter on this creature.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-110",
+"set": "TLA",
+"num": 110,
+"name": "Merchant of Many Hats",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Human Peasant Ally",
+"pt": "2/2",
+"text": "{2}{B}: Return this card from your graveyard to your hand.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-111",
+"set": "TLA",
+"num": 111,
+"name": "Northern Air Temple",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Legendary Enchantment Shrine",
+"pt": "",
+"text": "When Northern Air Temple enters, each opponent loses X life and you gain X life, where X is the number of Shrines you control.\nWhenever another Shrine you control enters, each opponent loses 1 life and you gain 1 life.",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-112",
+"set": "TLA",
+"num": 112,
+"name": "Obsessive Pursuit",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Enchantment",
+"pt": "",
+"text": "When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nWhenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-113",
+"set": "TLA",
+"num": 113,
+"name": "Ozai's Cruelty",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "Ozai's Cruelty deals 2 damage to target player. That player discards two cards.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-115",
+"set": "TLA",
+"num": 115,
+"name": "Pirate Peddlers",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Creature Human Pirate",
+"pt": "2/2",
+"text": "Deathtouch\nWhenever you sacrifice another permanent, put a +1/+1 counter on this creature.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-116",
+"set": "TLA",
+"num": 116,
+"name": "Raven Eagle",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Creature Bird Assassin",
+"pt": "2/3",
+"text": "Flying\nWhenever this creature enters or attacks, exile up to one target card from a graveyard. If a creature card is exiled this way, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nWhenever you draw your second card each turn, each opponent loses 1 life and you gain 1 life.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-118",
+"set": "TLA",
+"num": 118,
+"name": "Ruinous Waterbending",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B B",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "As an additional cost to cast this spell, you may waterbend {4}. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)\nAll creatures get -2/-2 until end of turn. If this spell's additional cost was paid, whenever a creature dies this turn, you gain 1 life.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-119",
+"set": "TLA",
+"num": 119,
+"name": "Sold Out",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Instant",
+"pt": "",
+"text": "Exile target creature. If it was dealt damage this turn, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-120",
+"set": "TLA",
+"num": 120,
+"name": "Swampsnare Trap",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Enchantment Aura",
+"pt": "",
+"text": "This spell costs {1} less to cast if it targets a creature with flying.\nEnchant creature\nEnchanted creature gets -5/-3.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-121",
+"set": "TLA",
+"num": 121,
+"name": "Tundra Tank",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Artifact Vehicle",
+"pt": "4/4",
+"text": "Firebending 1 (Whenever this creature attacks, add {R}. This mana lasts until end of combat.)\nWhen this Vehicle enters, target creature you control gains indestructible until end of turn.\nCrew 1 (Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-122",
+"set": "TLA",
+"num": 122,
+"name": "Wolfbat",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Creature Wolf Bat",
+"pt": "2/2",
+"text": "Flying\nWhenever you draw your second card each turn, you may pay {B}. If you do, return this card from your graveyard to the battlefield with a finality counter on it. (If a creature with a finality counter on it would die, exile it instead.)",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-123",
+"set": "TLA",
+"num": 123,
+"name": "Zuko's Conviction",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Instant",
+"pt": "",
+"text": "Kicker {4} (You may pay an additional {4} as you cast this spell.)\nReturn target creature card from your graveyard to your hand. If this spell was kicked, instead put that card onto the battlefield tapped.",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-124",
+"set": "TLA",
+"num": 124,
+"name": "Boar-q-pine",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Creature Boar Porcupine",
+"pt": "2/2",
+"text": "Whenever you cast a noncreature spell, put a +1/+1 counter on this creature.",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-125",
+"set": "TLA",
+"num": 125,
+"name": "Bumi Bash",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose one —\n• Bumi Bash deals damage equal to the number of lands you control to target creature.\n• Destroy target land creature or nonbasic land.",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-126",
+"set": "TLA",
+"num": 126,
+"name": "The Cave of Two Lovers",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Enchantment Saga",
+"pt": "",
+"text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Create two 1/1 white Ally creature tokens.\nII — Search your library for a Mountain or Cave card, reveal it, put it into your hand, then shuffle.\nIII — Earthbend 3. (Target land you control becomes a 0/0 creature with haste that's still a land. Put three +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-127",
+"set": "TLA",
+"num": 127,
+"name": "Combustion Man",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R R",
+"types": "Legendary Creature Human Assassin",
+"pt": "4/6",
+"text": "Whenever Combustion Man attacks, destroy target permanent unless its controller has Combustion Man deal damage to them equal to his power.",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-128",
+"set": "TLA",
+"num": 128,
+"name": "Combustion Technique",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Combustion Technique deals damage equal to 2 plus the number of Lesson cards in your graveyard to target creature. If that creature would die this turn, exile it instead.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-129",
+"set": "TLA",
+"num": 129,
+"name": "Crescent Island Temple",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Legendary Enchantment Shrine",
+"pt": "",
+"text": "When Crescent Island Temple enters, for each Shrine you control, create a 1/1 red Monk creature token with prowess. (Whenever you cast a noncreature spell, it gets +1/+1 until end of turn.)\nWhenever another Shrine you control enters, create a 1/1 red Monk creature token with prowess.",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-13",
+"set": "TLA",
+"num": 13,
+"name": "Compassionate Healer",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Creature Human Cleric Ally",
+"pt": "2/2",
+"text": "Whenever this creature becomes tapped, you gain 1 life and scry 1. (Look at the top card of your library. You may put it on the bottom.)",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-130",
+"set": "TLA",
+"num": 130,
+"name": "Cunning Maneuver",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Instant",
+"pt": "",
+"text": "Target creature gets +3/+1 until end of turn.\nCreate a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-131",
+"set": "TLA",
+"num": 131,
+"name": "Deserter's Disciple",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Human Rebel Ally",
+"pt": "2/2",
+"text": "{T}: Another target creature you control with power 2 or less can't be blocked this turn.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-133",
+"set": "TLA",
+"num": 133,
+"name": "Fire Nation Attacks",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 R",
+"types": "Instant",
+"pt": "",
+"text": "Create two 2/2 red Soldier creature tokens with firebending 1. (Whenever a creature with firebending 1 attacks, add {R}. This mana lasts until end of combat.)\nFlashback {8}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-134",
+"set": "TLA",
+"num": 134,
+"name": "Fire Nation Cadets",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "R",
+"types": "Creature Human Soldier",
+"pt": "1/2",
+"text": "This creature has firebending 2 as long as there's a Lesson card in your graveyard. (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)\n{2}: This creature gets +1/+0 until end of turn.",
+"cmc": 1,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-135",
+"set": "TLA",
+"num": 135,
+"name": "Fire Nation Raider",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Creature Human Soldier",
+"pt": "4/2",
+"text": "Raid — When this creature enters, if you attacked this turn, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-136",
+"set": "TLA",
+"num": 136,
+"name": "Fire Sages",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Human Cleric",
+"pt": "2/2",
+"text": "Firebending 1 (Whenever this creature attacks, add {R}. This mana lasts until end of combat.)\n{1}{R}{R}: Put a +1/+1 counter on this creature.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-137",
+"set": "TLA",
+"num": 137,
+"name": "Firebender Ascension",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Enchantment",
+"pt": "",
+"text": "When this enchantment enters, create a 2/2 red Soldier creature token with firebending 1.\nWhenever a creature you control attacking causes a triggered ability of that creature to trigger, put a quest counter on this enchantment. Then if it has four or more quest counters on it, you may copy that ability. You may choose new targets for the copy.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-138",
+"set": "TLA",
+"num": 138,
+"name": "Firebending Lesson",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "R",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Kicker {4} (You may pay an additional {4} as you cast this spell.)\nFirebending Lesson deals 2 damage to target creature. If this spell was kicked, it deals 5 damage to that creature instead.",
+"cmc": 1,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-139",
+"set": "TLA",
+"num": 139,
+"name": "Firebending Student",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Human Monk",
+"pt": "1/2",
+"text": "Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nFirebending X, where X is this creature's power. (Whenever this creature attacks, add X {R}. This mana lasts until end of combat.)",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-14",
+"set": "TLA",
+"num": 14,
+"name": "Curious Farm Animals",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Creature Boar Elk Bird Ox",
+"pt": "1/1",
+"text": "When this creature dies, you gain 3 life.\n{2}, Sacrifice this creature: Destroy up to one target artifact or enchantment.",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-140",
+"set": "TLA",
+"num": 140,
+"name": "How to Start a Riot",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Target creature gains menace until end of turn. (It can't be blocked except by two or more creatures.)\nCreatures target player controls get +2/+0 until end of turn.",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-141",
+"set": "TLA",
+"num": 141,
+"name": "Iroh's Demonstration",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "Choose one —\n• Iroh's Demonstration deals 1 damage to each creature your opponents control.\n• Iroh's Demonstration deals 4 damage to target creature.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-142",
+"set": "TLA",
+"num": 142,
+"name": "Jeong Jeong, the Deserter",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Legendary Creature Human Rebel Ally",
+"pt": "2/3",
+"text": "Firebending 1 (Whenever this creature attacks, add {R}. This mana lasts until end of combat.)\nExhaust — {3}: Put a +1/+1 counter on Jeong Jeong. When you next cast a Lesson spell this turn, copy it and you may choose new targets for the copy. (Activate each exhaust ability only once.)",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-143",
+"set": "TLA",
+"num": 143,
+"name": "Jet's Brainwashing",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "R",
+"types": "Sorcery",
+"pt": "",
+"text": "Kicker {3} (You may pay an additional {3} as you cast this spell.)\nTarget creature can't block this turn. If this spell was kicked, gain control of that creature until end of turn, untap it, and it gains haste until end of turn.\nCreate a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 1,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-146",
+"set": "TLA",
+"num": 146,
+"name": "Lightning Strike",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Instant",
+"pt": "",
+"text": "Lightning Strike deals 3 damage to any target.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-148",
+"set": "TLA",
+"num": 148,
+"name": "Mongoose Lizard",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 R R",
+"types": "Creature Mongoose Lizard",
+"pt": "5/6",
+"text": "Menace (This creature can't be blocked except by two or more creatures.)\nWhen this creature enters, it deals 1 damage to any target.\nMountaincycling {2} ({2}, Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle.)",
+"cmc": 6,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-149",
+"set": "TLA",
+"num": 149,
+"name": "Price of Freedom",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "Destroy target artifact or land an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.\nDraw a card.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-15",
+"set": "TLA",
+"num": 15,
+"name": "Destined Confrontation",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W W",
+"types": "Sorcery",
+"pt": "",
+"text": "Each player chooses any number of creatures they control with total power 4 or less, then sacrifices all other creatures they control.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-152",
+"set": "TLA",
+"num": 152,
+"name": "Rough Rhino Cavalry",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 R",
+"types": "Creature Human Mercenary",
+"pt": "5/5",
+"text": "Firebending 2 (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)\nExhaust — {8}: Put two +1/+1 counters on this creature. It gains trample until end of turn. (Activate each exhaust ability only once.)",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-153",
+"set": "TLA",
+"num": 153,
+"name": "Solstice Revelations",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Exile cards from the top of your library until you exile a nonland card. You may cast that card without paying its mana cost if the spell's mana value is less than the number of Mountains you control. If you don't cast that card this way, put it into your hand.\nFlashback {6}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-155",
+"set": "TLA",
+"num": 155,
+"name": "Tiger-Dillo",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Cat Armadillo",
+"pt": "4/3",
+"text": "This creature can't attack or block unless you control another creature with power 4 or greater.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-156",
+"set": "TLA",
+"num": 156,
+"name": "Treetop Freedom Fighters",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Creature Human Rebel Ally",
+"pt": "2/1",
+"text": "Haste\nWhen this creature enters, create a 1/1 white Ally creature token.",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-157",
+"set": "TLA",
+"num": 157,
+"name": "Twin Blades",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "Flash\nWhen this Equipment enters, attach it to target creature you control. That creature gains double strike until end of turn.\nEquipped creature gets +1/+1.\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-158",
+"set": "TLA",
+"num": 158,
+"name": "Ty Lee, Artful Acrobat",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Legendary Creature Human Performer",
+"pt": "3/2",
+"text": "Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nWhenever Ty Lee attacks, you may pay {1}. When you do, target creature can't block this turn.",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-159",
+"set": "TLA",
+"num": 159,
+"name": "War Balloon",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Artifact Vehicle",
+"pt": "4/3",
+"text": "Flying\n{1}: Put a fire counter on this Vehicle.\nAs long as this Vehicle has three or more fire counters on it, it's an artifact creature.\nCrew 3 (Tap any number of creatures you control with total power 3 or more: This Vehicle becomes an artifact creature until end of turn.)",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-160",
+"set": "TLA",
+"num": 160,
+"name": "Wartime Protestors",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Creature Human Rebel Ally",
+"pt": "4/4",
+"text": "Haste\nWhenever another Ally you control enters, put a +1/+1 counter on that creature and it gains haste until end of turn.",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-161",
+"set": "TLA",
+"num": 161,
+"name": "Yuyan Archers",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Human Archer",
+"pt": "3/1",
+"text": "Reach\nWhen this creature enters, you may discard a card. If you do, draw a card.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-162",
+"set": "TLA",
+"num": 162,
+"name": "Zhao, the Moon Slayer",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Legendary Creature Human Soldier",
+"pt": "2/2",
+"text": "Menace\nNonbasic lands enter tapped.\n{7}: Put a conqueror counter on Zhao.\nAs long as Zhao has a conqueror counter on him, nonbasic lands are Mountains. (They lose all other land types and abilities and have \"{T}: Add {R}.\")",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-163",
+"set": "TLA",
+"num": 163,
+"name": "Zuko, Exiled Prince",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Legendary Creature Human Noble",
+"pt": "4/3",
+"text": "Firebending 3 (Whenever this creature attacks, add {R}{R}{R}. This mana lasts until end of combat.)\n{3}: Exile the top card of your library. You may play that card this turn.",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-164",
+"set": "TLA",
+"num": 164,
+"name": "Allies at Last",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Instant",
+"pt": "",
+"text": "Affinity for Allies (This spell costs {1} less to cast for each Ally you control.)\nUp to two target creatures you control each deal damage equal to their power to target creature an opponent controls.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-166",
+"set": "TLA",
+"num": 166,
+"name": "Badgermole",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 G",
+"types": "Creature Badger Mole",
+"pt": "4/4",
+"text": "When this creature enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)\nCreatures you control with +1/+1 counters on them have trample.",
+"cmc": 5,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-168",
+"set": "TLA",
+"num": 168,
+"name": "The Boulder, Ready to Rumble",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Legendary Creature Human Warrior Performer",
+"pt": "4/4",
+"text": "Whenever The Boulder attacks, earthbend X, where X is the number of creatures you control with power 4 or greater. (Target land you control becomes a 0/0 creature with haste that's still a land. Put X +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-169",
+"set": "TLA",
+"num": 169,
+"name": "Bumi, King of Three Trials",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "5 G",
+"types": "Legendary Creature Human Noble Ally",
+"pt": "4/4",
+"text": "When Bumi enters, choose up to X, where X is the number of Lesson cards in your graveyard —\n• Put three +1/+1 counters on Bumi.\n• Target player scries 3.\n• Earthbend 3. (Target land you control becomes a 0/0 creature with haste that's still a land. Put three +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"cmc": 6,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-17",
+"set": "TLA",
+"num": 17,
+"name": "Earth Kingdom Protectors",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Creature Human Soldier Ally",
+"pt": "1/1",
+"text": "Vigilance\nSacrifice this creature: Another target Ally you control gains indestructible until end of turn. (Damage and effects that say \"destroy\" don't destroy it.)",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-170",
+"set": "TLA",
+"num": 170,
+"name": "Cycle of Renewal",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Sacrifice a land. Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-172",
+"set": "TLA",
+"num": 172,
+"name": "The Earth King",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Legendary Creature Human Noble Ally",
+"pt": "2/2",
+"text": "When The Earth King enters, create a 4/4 green Bear creature token.\nWhenever one or more creatures you control with power 4 or greater attack, search your library for up to that many basic land cards, put them onto the battlefield tapped, then shuffle.",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-173",
+"set": "TLA",
+"num": 173,
+"name": "Earth Kingdom General",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Creature Human Soldier Ally",
+"pt": "2/2",
+"text": "When this creature enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you put one or more +1/+1 counters on a creature, you may gain that much life. Do this only once each turn.",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-174",
+"set": "TLA",
+"num": 174,
+"name": "Earth Rumble",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Sorcery",
+"pt": "",
+"text": "Earthbend 2. When you do, up to one target creature you control fights target creature an opponent controls. (To earthbend 2, target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped. Creatures that fight each deal damage equal to their power to the other.)",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-176",
+"set": "TLA",
+"num": 176,
+"name": "Earthbending Lesson",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "Earthbend 4. (Target land you control becomes a 0/0 creature with haste that's still a land. Put four +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-177",
+"set": "TLA",
+"num": 177,
+"name": "Earthen Ally",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "G",
+"types": "Creature Human Soldier Ally",
+"pt": "0/2",
+"text": "This creature gets +1/+0 for each color among Allies you control.\n{2}{W}{U}{B}{R}{G}: Earthbend 5. (Target land you control becomes a 0/0 creature with haste that's still a land. Put five +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"cmc": 1,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-179",
+"set": "TLA",
+"num": 179,
+"name": "Flopsie, Bumi's Buddy",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 G G",
+"types": "Legendary Creature Ape Goat",
+"pt": "4/4",
+"text": "When Flopsie enters, put a +1/+1 counter on each creature you control.\nEach creature you control with power 4 or greater can't be blocked by more than one creature.",
+"cmc": 6,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-18",
+"set": "TLA",
+"num": 18,
+"name": "Enter the Avatar State",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Until end of turn, target creature you control becomes an Avatar in addition to its other types and gains flying, first strike, lifelink, and hexproof. (A creature with hexproof can't be the target of spells or abilities your opponents control.)",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-180",
+"set": "TLA",
+"num": 180,
+"name": "Foggy Swamp Vinebender",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Creature Human Plant Ally",
+"pt": "4/3",
+"text": "This creature can't be blocked by creatures with power 2 or less.\nWaterbend {5}: Put a +1/+1 counter on this creature. Activate only during your turn. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-182",
+"set": "TLA",
+"num": 182,
+"name": "Haru, Hidden Talent",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Legendary Creature Human Peasant Ally",
+"pt": "1/1",
+"text": "Whenever another Ally you control enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-184",
+"set": "TLA",
+"num": 184,
+"name": "Kyoshi Island Plaza",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Legendary Enchantment Shrine",
+"pt": "",
+"text": "When Kyoshi Island Plaza enters, search your library for up to X basic land cards, where X is the number of Shrines you control. Put those cards onto the battlefield tapped, then shuffle.\nWhenever another Shrine you control enters, search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-185",
+"set": "TLA",
+"num": 185,
+"name": "Leaves from the Vine",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Enchantment Saga",
+"pt": "",
+"text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Mill three cards, then create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\nII — Put a +1/+1 counter on each of up to two target creatures you control.\nIII — Draw a card if there's a creature or Lesson card in your graveyard.",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-187",
+"set": "TLA",
+"num": 187,
+"name": "Origin of Metalbending",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Choose one —\n• Destroy target artifact or enchantment.\n• Put a +1/+1 counter on target creature you control. It gains indestructible until end of turn. (Damage and effects that say \"destroy\" don't destroy it.)",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-188",
+"set": "TLA",
+"num": 188,
+"name": "Ostrich-Horse",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Creature Bird Horse",
+"pt": "3/1",
+"text": "When this creature enters, mill three cards. You may put a land card from among them into your hand. If you don't, put a +1/+1 counter on this creature. (To mill three cards, put the top three cards of your library into your graveyard.)",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-189",
+"set": "TLA",
+"num": 189,
+"name": "Pillar Launch",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "G",
+"types": "Instant",
+"pt": "",
+"text": "Target creature gets +2/+2 and gains reach until end of turn. Untap it.",
+"cmc": 1,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-19",
+"set": "TLA",
+"num": 19,
+"name": "Fancy Footwork",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Untap one or two target creatures. They each get +2/+2 until end of turn.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-190",
+"set": "TLA",
+"num": 190,
+"name": "Raucous Audience",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Creature Human Citizen",
+"pt": "2/1",
+"text": "{T}: Add {G}. If you control a creature with power 4 or greater, add {G}{G} instead.",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-191",
+"set": "TLA",
+"num": 191,
+"name": "Rebellious Captives",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Creature Human Peasant Ally",
+"pt": "2/2",
+"text": "Exhaust — {6}: Put two +1/+1 counters on this creature, then earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped. Activate each exhaust ability only once.)",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-193",
+"set": "TLA",
+"num": 193,
+"name": "Rocky Rebuke",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Instant",
+"pt": "",
+"text": "Target creature you control deals damage equal to its power to target creature an opponent controls.",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-194",
+"set": "TLA",
+"num": 194,
+"name": "Saber-Tooth Moose-Lion",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 G G",
+"types": "Creature Elk Cat",
+"pt": "7/7",
+"text": "Reach\nForestcycling {2} ({2}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)",
+"cmc": 6,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-195",
+"set": "TLA",
+"num": 195,
+"name": "Seismic Sense",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "G",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "Look at the top X cards of your library, where X is the number of lands you control. You may reveal a creature or land card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+"cmc": 1,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-198",
+"set": "TLA",
+"num": 198,
+"name": "Toph, the Blind Bandit",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Legendary Creature Human Warrior Ally",
+"pt": "*/3",
+"text": "When Toph enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)\nToph's power is equal to the number of +1/+1 counters on lands you control.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-199",
+"set": "TLA",
+"num": 199,
+"name": "True Ancestry",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "Return up to one target permanent card from your graveyard to your hand.\nCreate a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-2",
+"set": "TLA",
+"num": 2,
+"name": "Energybending",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Lands you control gain all basic land types until end of turn.\nDraw a card.",
+"cmc": 2,
+"colors": []
+},
+{
+"id": "TLA-20",
+"set": "TLA",
+"num": 20,
+"name": "Gather the White Lotus",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 W",
+"types": "Sorcery",
+"pt": "",
+"text": "Create a 1/1 white Ally creature token for each Plains you control. Scry 2. (Look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)",
+"cmc": 5,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-200",
+"set": "TLA",
+"num": 200,
+"name": "Turtle-Duck",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "G",
+"types": "Creature Turtle Bird",
+"pt": "0/4",
+"text": "{3}: Until end of turn, this creature has base power 4 and gains trample.",
+"cmc": 1,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-202",
+"set": "TLA",
+"num": 202,
+"name": "Walltop Sentries",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Creature Human Soldier Ally",
+"pt": "2/3",
+"text": "Reach, deathtouch\nWhen this creature dies, if there's a Lesson card in your graveyard, you gain 2 life.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TLA-203",
+"set": "TLA",
+"num": 203,
+"name": "Aang, at the Crossroads",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G W U",
+"types": "Legendary Creature Human Avatar Ally",
+"pt": "3/3",
+"text": "Flying\nWhen Aang enters, look at the top five cards of your library. You may put a creature card with mana value 4 or less from among them onto the battlefield. Put the rest on the bottom of your library in a random order.\nWhen another creature you control leaves the battlefield, transform Aang at the beginning of the next upkeep.",
+"cmc": 5,
+"colors": [
+"W",
+"U",
+"G"
+]
+},
+{
+"id": "TLA-205",
+"set": "TLA",
+"num": 205,
+"name": "Abandon Attachments",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 UR",
+"types": "Instant Lesson",
+"pt": "",
+"text": "You may discard a card. If you do, draw two cards.",
+"cmc": 2,
+"colors": [
+"U",
+"R"
+]
+},
+{
+"id": "TLA-206",
+"set": "TLA",
+"num": 206,
+"name": "Air Nomad Legacy",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "W U",
+"types": "Enchantment",
+"pt": "",
+"text": "When this enchantment enters, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nCreatures you control with flying get +1/+1.",
+"cmc": 2,
+"colors": [
+"W",
+"U"
+]
+},
+{
+"id": "TLA-21",
+"set": "TLA",
+"num": 21,
+"name": "Glider Kids",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Creature Human Pilot Ally",
+"pt": "2/3",
+"text": "Flying\nWhen this creature enters, scry 1. (Look at the top card of your library. You may put it on the bottom.)",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-210",
+"set": "TLA",
+"num": 210,
+"name": "Bitter Work",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R G",
+"types": "Enchantment",
+"pt": "",
+"text": "Whenever you attack a player with one or more creatures with power 4 or greater, draw a card.\nExhaust — {4}: Earthbend 4. Activate only during your turn. (Target land you control becomes a 0/0 creature with haste that's still a land. Put four +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped. Activate each exhaust ability only once.)",
+"cmc": 3,
+"colors": [
+"R",
+"G"
+]
+},
+{
+"id": "TLA-212",
+"set": "TLA",
+"num": 212,
+"name": "Cat-Owl",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 WU",
+"types": "Creature Cat Bird",
+"pt": "3/3",
+"text": "Flying\nWhenever this creature attacks, untap target artifact or creature.",
+"cmc": 4,
+"colors": [
+"W",
+"U"
+]
+},
+{
+"id": "TLA-213",
+"set": "TLA",
+"num": 213,
+"name": "Cruel Administrator",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B R",
+"types": "Creature Human Soldier",
+"pt": "5/4",
+"text": "Raid — This creature enters with a +1/+1 counter on it if you attacked this turn.\nWhenever this creature attacks, create a 2/2 red Soldier creature token with firebending 1. (Whenever it attacks, add {R}. This mana lasts until end of combat.)",
+"cmc": 5,
+"colors": [
+"B",
+"R"
+]
+},
+{
+"id": "TLA-214",
+"set": "TLA",
+"num": 214,
+"name": "Dai Li Agents",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B G",
+"types": "Creature Human Soldier",
+"pt": "3/4",
+"text": "When this creature enters, earthbend 1, then earthbend 1. (To earthbend 1, target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever this creature attacks, each opponent loses X life and you gain X life, where X is the number of creatures you control with +1/+1 counters on them.",
+"cmc": 5,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "TLA-215",
+"set": "TLA",
+"num": 215,
+"name": "Dragonfly Swarm",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U R",
+"types": "Creature Dragon Insect",
+"pt": "*/3",
+"text": "Flying, ward {1} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)\nThis creature's power is equal to the number of noncreature, nonland cards in your graveyard.\nWhen this creature dies, if there's a Lesson card in your graveyard, draw a card.",
+"cmc": 3,
+"colors": [
+"U",
+"R"
+]
+},
+{
+"id": "TLA-216",
+"set": "TLA",
+"num": 216,
+"name": "Earth Kingdom Soldier",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 GW",
+"types": "Creature Human Soldier",
+"pt": "3/4",
+"text": "Vigilance\nWhen this creature enters, put a +1/+1 counter on each of up to two target creatures you control.",
+"cmc": 5,
+"colors": [
+"W",
+"G"
+]
+},
+{
+"id": "TLA-217",
+"set": "TLA",
+"num": 217,
+"name": "Earth King's Lieutenant",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "G W",
+"types": "Creature Human Soldier Ally",
+"pt": "1/1",
+"text": "Trample\nWhen this creature enters, put a +1/+1 counter on each other Ally creature you control.\nWhenever another Ally you control enters, put a +1/+1 counter on this creature.",
+"cmc": 2,
+"colors": [
+"W",
+"G"
+]
+},
+{
+"id": "TLA-218",
+"set": "TLA",
+"num": 218,
+"name": "Earth Rumble Wrestlers",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 RG",
+"types": "Creature Human Warrior Performer",
+"pt": "3/4",
+"text": "Reach\nThis creature gets +1/+0 and has trample as long as you control a land creature or a land entered the battlefield under your control this turn.",
+"cmc": 4,
+"colors": [
+"R",
+"G"
+]
+},
+{
+"id": "TLA-219",
+"set": "TLA",
+"num": 219,
+"name": "Earth Village Ruffians",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 BG",
+"types": "Creature Human Soldier Rogue",
+"pt": "3/1",
+"text": "When this creature dies, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"cmc": 3,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "TLA-22",
+"set": "TLA",
+"num": 22,
+"name": "Glider Staff",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "When this Equipment enters, airbend up to one target creature. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)\nEquipped creature gets +1/+1 and has flying.\nEquip {2}",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-220",
+"set": "TLA",
+"num": 220,
+"name": "Fire Lord Azula",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U B R",
+"types": "Legendary Creature Human Noble",
+"pt": "4/4",
+"text": "Firebending 2 (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)\nWhenever you cast a spell while Fire Lord Azula is attacking, copy that spell. You may choose new targets for the copy. (A copy of a permanent spell becomes a token.)",
+"cmc": 4,
+"colors": [
+"U",
+"B",
+"R"
+]
+},
+{
+"id": "TLA-222",
+"set": "TLA",
+"num": 222,
+"name": "Foggy Swamp Spirit Keeper",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U B",
+"types": "Creature Human Druid Ally",
+"pt": "2/4",
+"text": "Lifelink\nWhenever you draw your second card each turn, create a 1/1 colorless Spirit creature token with \"This token can't block or be blocked by non-Spirit creatures.\"",
+"cmc": 3,
+"colors": [
+"U",
+"B"
+]
+},
+{
+"id": "TLA-223",
+"set": "TLA",
+"num": 223,
+"name": "Guru Pathik",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 GU GU",
+"types": "Legendary Creature Human Monk Ally",
+"pt": "2/4",
+"text": "When Guru Pathik enters, look at the top five cards of your library. You may reveal a Lesson, Saga, or Shrine card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.\nWhenever you cast a Lesson, Saga, or Shrine spell, put a +1/+1 counter on another target creature you control.",
+"cmc": 4,
+"colors": [
+"U",
+"G"
+]
+},
+{
+"id": "TLA-226",
+"set": "TLA",
+"num": 226,
+"name": "Hermitic Herbalist",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "G U",
+"types": "Creature Human Druid Ally",
+"pt": "2/3",
+"text": "{T}: Add one mana of any color.\n{T}: Add two mana in any combination of colors. Spend this mana only to cast Lesson spells.",
+"cmc": 2,
+"colors": [
+"U",
+"G"
+]
+},
+{
+"id": "TLA-228",
+"set": "TLA",
+"num": 228,
+"name": "Iroh, Tea Master",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R W",
+"types": "Legendary Creature Human Citizen Ally",
+"pt": "2/2",
+"text": "When Iroh enters, create a Food token.\nAt the beginning of combat on your turn, you may have target opponent gain control of target permanent you control. When you do, create a 1/1 white Ally creature token. Put a +1/+1 counter on that token for each permanent you own that your opponents control.",
+"cmc": 3,
+"colors": [
+"W",
+"R"
+]
+},
+{
+"id": "TLA-229",
+"set": "TLA",
+"num": 229,
+"name": "Jet, Freedom Fighter",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 RW RW RW",
+"types": "Legendary Creature Human Rebel Ally",
+"pt": "3/1",
+"text": "When Jet enters, he deals damage equal to the number of creatures you control to target creature an opponent controls.\nWhen Jet dies, put a +1/+1 counter on each of up to two target creatures.",
+"cmc": 5,
+"colors": [
+"W",
+"R"
+]
+},
+{
+"id": "TLA-23",
+"set": "TLA",
+"num": 23,
+"name": "Hakoda, Selfless Commander",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Legendary Creature Human Warrior Ally",
+"pt": "3/5",
+"text": "Vigilance\nYou may look at the top of your library any time.\nYou may cast Ally spells from the top of your library.\nSacrifice Hakoda: Creatures you control get +0/+5 and gain indestructible until end of turn.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-230",
+"set": "TLA",
+"num": 230,
+"name": "Katara, the Fearless",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "G W U",
+"types": "Legendary Creature Human Warrior Ally",
+"pt": "3/3",
+"text": "If a triggered ability of an Ally you control triggers, that ability triggers an additional time.",
+"cmc": 3,
+"colors": [
+"W",
+"U",
+"G"
+]
+},
+{
+"id": "TLA-232",
+"set": "TLA",
+"num": 232,
+"name": "The Lion-Turtle",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G U",
+"types": "Legendary Creature Elder Cat Turtle",
+"pt": "3/6",
+"text": "Vigilance, reach\nWhen The Lion-Turtle enters, you gain 3 life.\nThe Lion-Turtle can't attack or block unless there are three or more Lesson cards in your graveyard.\n{T}: Add one mana of any color.",
+"cmc": 3,
+"colors": [
+"U",
+"G"
+]
+},
+{
+"id": "TLA-233",
+"set": "TLA",
+"num": 233,
+"name": "Long Feng, Grand Secretariat",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 BG BG",
+"types": "Legendary Creature Human Advisor",
+"pt": "2/3",
+"text": "Whenever another creature you control or a land you control is put into a graveyard from the battlefield, put a +1/+1 counter on target creature you control.",
+"cmc": 3,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "TLA-234",
+"set": "TLA",
+"num": 234,
+"name": "Messenger Hawk",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 UB",
+"types": "Creature Bird Scout",
+"pt": "1/2",
+"text": "Flying\nWhen this creature enters, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nThis creature gets +2/+0 as long as you've drawn two or more cards this turn.",
+"cmc": 3,
+"colors": [
+"U",
+"B"
+]
+},
+{
+"id": "TLA-235",
+"set": "TLA",
+"num": 235,
+"name": "Ozai, the Phoenix King",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B B R R",
+"types": "Legendary Creature Human Noble",
+"pt": "7/7",
+"text": "Trample, firebending 4, haste\nIf you would lose unspent mana, that mana becomes red instead.\nOzai has flying and indestructible as long as you have six or more unspent mana.",
+"cmc": 6,
+"colors": [
+"B",
+"R"
+]
+},
+{
+"id": "TLA-236",
+"set": "TLA",
+"num": 236,
+"name": "Platypus-Bear",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 GU",
+"types": "Creature Platypus Bear",
+"pt": "2/3",
+"text": "Defender\nWhen this creature enters, mill two cards. (Put the top two cards of your library into your graveyard.)\nAs long as there is a Lesson card in your graveyard, this creature can attack as though it didn't have defender.",
+"cmc": 2,
+"colors": [
+"U",
+"G"
+]
+},
+{
+"id": "TLA-237",
+"set": "TLA",
+"num": 237,
+"name": "Pretending Poxbearers",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 WB",
+"types": "Creature Human Citizen Ally",
+"pt": "2/1",
+"text": "When this creature dies, create a 1/1 white Ally creature token.",
+"cmc": 2,
+"colors": [
+"W",
+"B"
+]
+},
+{
+"id": "TLA-238",
+"set": "TLA",
+"num": 238,
+"name": "Professor Zei, Anthropologist",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "UR UR",
+"types": "Legendary Creature Human Advisor Ally",
+"pt": "0/3",
+"text": "{T}, Discard a card: Draw a card.\n{1}, {T}, Sacrifice Professor Zei: Return target instant or sorcery card from your graveyard to your hand. Activate only during your turn.",
+"cmc": 2,
+"colors": [
+"U",
+"R"
+]
+},
+{
+"id": "TLA-24",
+"set": "TLA",
+"num": 24,
+"name": "Invasion Reinforcements",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Creature Human Warrior Ally",
+"pt": "1/1",
+"text": "Flash\nWhen this creature enters, create a 1/1 white Ally creature token.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-240",
+"set": "TLA",
+"num": 240,
+"name": "Sokka, Bold Boomeranger",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "U R",
+"types": "Legendary Creature Human Warrior Ally",
+"pt": "1/1",
+"text": "When Sokka enters, discard up to two cards, then draw that many cards.\nWhenever you cast an artifact or Lesson spell, put a +1/+1 counter on Sokka.",
+"cmc": 2,
+"colors": [
+"U",
+"R"
+]
+},
+{
+"id": "TLA-241",
+"set": "TLA",
+"num": 241,
+"name": "Sokka, Lateral Strategist",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 WU WU",
+"types": "Legendary Creature Human Warrior Ally",
+"pt": "2/4",
+"text": "Vigilance\nWhenever Sokka and at least one other creature attack, draw a card.",
+"cmc": 3,
+"colors": [
+"W",
+"U"
+]
+},
+{
+"id": "TLA-242",
+"set": "TLA",
+"num": 242,
+"name": "Sokka, Tenacious Tactician",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U R W",
+"types": "Legendary Creature Human Warrior Ally",
+"pt": "3/3",
+"text": "Menace, prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nOther Allies you control have menace and prowess.\nWhenever you cast a noncreature spell, create a 1/1 white Ally creature token.",
+"cmc": 4,
+"colors": [
+"W",
+"U",
+"R"
+]
+},
+{
+"id": "TLA-243",
+"set": "TLA",
+"num": 243,
+"name": "Suki, Kyoshi Warrior",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 GW GW",
+"types": "Legendary Creature Human Warrior Ally",
+"pt": "*/4",
+"text": "Suki's power is equal to the number of creatures you control.\nWhenever Suki attacks, create a 1/1 white Ally creature token that's tapped and attacking.",
+"cmc": 4,
+"colors": [
+"W",
+"G"
+]
+},
+{
+"id": "TLA-244",
+"set": "TLA",
+"num": 244,
+"name": "Sun Warriors",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R W",
+"types": "Creature Human Warrior Ally",
+"pt": "3/5",
+"text": "Firebending X, where X is the number of creatures you control. (Whenever this creature attacks, add X {R}. This mana lasts until end of combat.)\n{5}: Create a 1/1 white Ally creature token.",
+"cmc": 4,
+"colors": [
+"W",
+"R"
+]
+},
+{
+"id": "TLA-246",
+"set": "TLA",
+"num": 246,
+"name": "Toph, Hardheaded Teacher",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R G",
+"types": "Legendary Creature Human Warrior Ally",
+"pt": "3/4",
+"text": "When Toph enters, you may discard a card. If you do, return target instant or sorcery card from your graveyard to your hand.\nWhenever you cast a spell, earthbend 1. If that spell is a Lesson, put an additional +1/+1 counter on that land. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"cmc": 4,
+"colors": [
+"R",
+"G"
+]
+},
+{
+"id": "TLA-248",
+"set": "TLA",
+"num": 248,
+"name": "Uncle Iroh",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 RG RG",
+"types": "Legendary Creature Human Noble Ally",
+"pt": "4/2",
+"text": "Firebending 1 (Whenever this creature attacks, add {R}. This mana lasts until end of combat.)\nLesson spells you cast cost {1} less to cast.",
+"cmc": 3,
+"colors": [
+"R",
+"G"
+]
+},
+{
+"id": "TLA-249",
+"set": "TLA",
+"num": 249,
+"name": "Vindictive Warden",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 BR",
+"types": "Creature Human Soldier",
+"pt": "2/3",
+"text": "Menace (This creature can't be blocked except by two or more creatures.)\nFirebending 1 (Whenever this creature attacks, add {R}. This mana lasts until end of combat.)\n{3}: This creature deals 1 damage to each opponent.",
+"cmc": 3,
+"colors": [
+"B",
+"R"
+]
+},
+{
+"id": "TLA-25",
+"set": "TLA",
+"num": 25,
+"name": "Jeong Jeong's Deserters",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Creature Human Rebel Ally",
+"pt": "1/2",
+"text": "When this creature enters, put a +1/+1 counter on target creature.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-250",
+"set": "TLA",
+"num": 250,
+"name": "Wandering Musicians",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 RW",
+"types": "Creature Human Bard Ally",
+"pt": "2/5",
+"text": "Whenever this creature attacks, creatures you control get +1/+0 until end of turn.",
+"cmc": 4,
+"colors": [
+"W",
+"R"
+]
+},
+{
+"id": "TLA-251",
+"set": "TLA",
+"num": 251,
+"name": "White Lotus Reinforcements",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G W",
+"types": "Creature Human Soldier Ally",
+"pt": "2/3",
+"text": "Vigilance\nOther Allies you control get +1/+1.",
+"cmc": 3,
+"colors": [
+"W",
+"G"
+]
+},
+{
+"id": "TLA-252",
+"set": "TLA",
+"num": 252,
+"name": "Zhao, Ruthless Admiral",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 BR BR",
+"types": "Legendary Creature Human Soldier",
+"pt": "3/4",
+"text": "Firebending 2 (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)\nWhenever you sacrifice another permanent, creatures you control get +1/+0 until end of turn.",
+"cmc": 4,
+"colors": [
+"B",
+"R"
+]
+},
+{
+"id": "TLA-254",
+"set": "TLA",
+"num": 254,
+"name": "Barrels of Blasting Jelly",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1",
+"types": "Artifact",
+"pt": "",
+"text": "{1}: Add one mana of any color. Activate only once each turn.\n{5}, {T}, Sacrifice this artifact: It deals 5 damage to target creature.",
+"cmc": 1,
+"colors": []
+},
+{
+"id": "TLA-255",
+"set": "TLA",
+"num": 255,
+"name": "Bender's Waterskin",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3",
+"types": "Artifact",
+"pt": "",
+"text": "Untap this artifact during each other player's untap step.\n{T}: Add one mana of any color.",
+"cmc": 3,
+"colors": []
+},
+{
+"id": "TLA-256",
+"set": "TLA",
+"num": 256,
+"name": "Fire Nation Warship",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3",
+"types": "Artifact Vehicle",
+"pt": "4/4",
+"text": "Reach\nWhen this Vehicle dies, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nCrew 2 (Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)",
+"cmc": 3,
+"colors": []
+},
+{
+"id": "TLA-257",
+"set": "TLA",
+"num": 257,
+"name": "Kyoshi Battle Fan",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "When this Equipment enters, create a 1/1 white Ally creature token, then attach this Equipment to it.\nEquipped creature gets +1/+0.\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+"cmc": 2,
+"colors": []
+},
+{
+"id": "TLA-258",
+"set": "TLA",
+"num": 258,
+"name": "Meteor Sword",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "7",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "When this Equipment enters, destroy target permanent.\nEquipped creature gets +3/+3.\nEquip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)",
+"cmc": 7,
+"colors": []
+},
+{
+"id": "TLA-26",
+"set": "TLA",
+"num": 26,
+"name": "Kyoshi Warriors",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Creature Human Warrior Ally",
+"pt": "3/3",
+"text": "When this creature enters, create a 1/1 white Ally creature token.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-260",
+"set": "TLA",
+"num": 260,
+"name": "Trusty Boomerang",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "Equipped creature has \"{1}, {T}: Tap target creature. Return Trusty Boomerang to its owner's hand.\"\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+"cmc": 1,
+"colors": []
+},
+{
+"id": "TLA-264",
+"set": "TLA",
+"num": 264,
+"name": "Agna Qel'a",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped unless you control a basic land.\n{T}: Add {U}.\n{2}{U}, {T}: Draw a card, then discard a card.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-265",
+"set": "TLA",
+"num": 265,
+"name": "Airship Engine Room",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\n{T}: Add {U} or {R}.\n{4}, {T}, Sacrifice this land: Draw a card.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-267",
+"set": "TLA",
+"num": 267,
+"name": "Boiling Rock Prison",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\n{T}: Add {B} or {R}.\n{4}, {T}, Sacrifice this land: Draw a card.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-268",
+"set": "TLA",
+"num": 268,
+"name": "Fire Nation Palace",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped unless you control a basic land.\n{T}: Add {R}.\n{1}{R}, {T}: Target creature you control gains firebending 4 until end of turn. (Whenever it attacks, add {R}{R}{R}{R}. This mana lasts until end of combat.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-269",
+"set": "TLA",
+"num": 269,
+"name": "Foggy Bottom Swamp",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\n{T}: Add {B} or {G}.\n{4}, {T}, Sacrifice this land: Draw a card.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-271",
+"set": "TLA",
+"num": 271,
+"name": "Kyoshi Village",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\n{T}: Add {G} or {W}.\n{4}, {T}, Sacrifice this land: Draw a card.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-272",
+"set": "TLA",
+"num": 272,
+"name": "Meditation Pools",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\n{T}: Add {G} or {U}.\n{4}, {T}, Sacrifice this land: Draw a card.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-273",
+"set": "TLA",
+"num": 273,
+"name": "Misty Palms Oasis",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\n{T}: Add {W} or {B}.\n{4}, {T}, Sacrifice this land: Draw a card.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-274",
+"set": "TLA",
+"num": 274,
+"name": "North Pole Gates",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\n{T}: Add {W} or {U}.\n{4}, {T}, Sacrifice this land: Draw a card.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-275",
+"set": "TLA",
+"num": 275,
+"name": "Omashu City",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\n{T}: Add {R} or {G}.\n{4}, {T}, Sacrifice this land: Draw a card.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-276",
+"set": "TLA",
+"num": 276,
+"name": "Realm of Koh",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped unless you control a basic land.\n{T}: Add {B}.\n{3}{B}, {T}: Create a 1/1 colorless Spirit creature token with \"This token can't block or be blocked by non-Spirit creatures.\"",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-277",
+"set": "TLA",
+"num": 277,
+"name": "Rumble Arena",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "Vigilance\nWhen this land enters, scry 1. (Look at the top card of your library. You may put it on the bottom.)\n{T}: Add {C}.\n{1}, {T}: Add one mana of any color.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-279",
+"set": "TLA",
+"num": 279,
+"name": "Serpent's Pass",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\n{T}: Add {U} or {B}.\n{4}, {T}, Sacrifice this land: Draw a card.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-28",
+"set": "TLA",
+"num": 28,
+"name": "Master Piandao",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 W",
+"types": "Legendary Creature Human Warrior Ally",
+"pt": "4/4",
+"text": "First strike\nWhenever Master Piandao attacks, look at the top four cards of your library. You may reveal an Ally, Equipment, or Lesson card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+"cmc": 5,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-280",
+"set": "TLA",
+"num": 280,
+"name": "Sun-Blessed Peak",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\n{T}: Add {R} or {W}.\n{4}, {T}, Sacrifice this land: Draw a card.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-281",
+"set": "TLA",
+"num": 281,
+"name": "White Lotus Hideout",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a Lesson or Shrine spell.\n{1}, {T}: Add one mana of any color.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-286",
+"set": "TLA",
+"num": 286,
+"name": "Forest",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Forest",
+"pt": "",
+"text": "({T}: Add {G}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-288",
+"set": "TLA",
+"num": 288,
+"name": "Island",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Island",
+"pt": "",
+"text": "({T}: Add {U}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-289",
+"set": "TLA",
+"num": 289,
+"name": "Swamp",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Swamp",
+"pt": "",
+"text": "({T}: Add {B}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-290",
+"set": "TLA",
+"num": 290,
+"name": "Mountain",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Mountain",
+"pt": "",
+"text": "({T}: Add {R}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-291",
+"set": "TLA",
+"num": 291,
+"name": "Forest",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Forest",
+"pt": "",
+"text": "({T}: Add {G}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-293",
+"set": "TLA",
+"num": 293,
+"name": "Island",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Island",
+"pt": "",
+"text": "({T}: Add {U}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-296",
+"set": "TLA",
+"num": 296,
+"name": "Forest",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Forest",
+"pt": "",
+"text": "({T}: Add {G}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TLA-3",
+"set": "TLA",
+"num": 3,
+"name": "Zuko's Exile",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "5",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Exile target artifact, creature, or enchantment. Its controller creates a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 5,
+"colors": []
+},
+{
+"id": "TLA-30",
+"set": "TLA",
+"num": 30,
+"name": "Momo, Playful Pet",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Legendary Creature Lemur Bat Ally",
+"pt": "1/1",
+"text": "Flying, vigilance\nWhen Momo leaves the battlefield, choose one —\n• Create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\n• Put a +1/+1 counter on target creature you control.\n• Scry 2.",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-31",
+"set": "TLA",
+"num": 31,
+"name": "Path to Redemption",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Enchantment Aura",
+"pt": "",
+"text": "Enchant creature\nEnchanted creature can't attack or block.\n{5}, Sacrifice this Aura: Exile enchanted creature. Create a 1/1 white Ally creature token. Activate only during your turn.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-310",
+"set": "TLA",
+"num": 310,
+"name": "Waterbender Ascension",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Enchantment",
+"pt": "",
+"text": "Whenever a creature you control deals combat damage to a player, put a quest counter on this enchantment. Then if it has four or more quest counters on it, draw a card.\nWaterbend {4}: Target creature can't be blocked this turn. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-313",
+"set": "TLA",
+"num": 313,
+"name": "Fire Lord Azula",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U B R",
+"types": "Legendary Creature Human Noble",
+"pt": "4/4",
+"text": "Firebending 2 (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)\nWhenever you cast a spell while Fire Lord Azula is attacking, copy that spell. You may choose new targets for the copy. (A copy of a permanent spell becomes a token.)",
+"cmc": 4,
+"colors": [
+"U",
+"B",
+"R"
+]
+},
+{
+"id": "TLA-32",
+"set": "TLA",
+"num": 32,
+"name": "Rabaroo Troop",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W W",
+"types": "Creature Rabbit Kangaroo",
+"pt": "3/5",
+"text": "Landfall — Whenever a land you control enters, this creature gains flying until end of turn and you gain 1 life.\nPlainscycling {2} ({2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)",
+"cmc": 5,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-320",
+"set": "TLA",
+"num": 320,
+"name": "Wan Shi Tong, Librarian",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "X U U",
+"types": "Legendary Creature Bird Spirit",
+"pt": "1/1",
+"text": "Flash\nFlying, vigilance\nWhen Wan Shi Tong enters, put X +1/+1 counters on him. Then draw half X cards, rounded down.\nWhenever an opponent searches their library, put a +1/+1 counter on Wan Shi Tong and draw a card.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-33",
+"set": "TLA",
+"num": 33,
+"name": "Razor Rings",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Instant",
+"pt": "",
+"text": "Razor Rings deals 4 damage to target attacking or blocking creature. You gain life equal to the excess damage dealt this way.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-34",
+"set": "TLA",
+"num": 34,
+"name": "Sandbenders' Storm",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Instant",
+"pt": "",
+"text": "Choose one —\n• Destroy target creature with power 4 or greater.\n• Earthbend 3. (Target land you control becomes a 0/0 creature with haste that's still a land. Put three +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-343",
+"set": "TLA",
+"num": 343,
+"name": "Redirect Lightning",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "R",
+"types": "Instant Lesson",
+"pt": "",
+"text": "As an additional cost to cast this spell, pay 5 life or pay {2}.\nChange the target of target spell or ability with a single target.",
+"cmc": 1,
+"colors": [
+"R"
+]
+},
+{
+"id": "TLA-36",
+"set": "TLA",
+"num": 36,
+"name": "Southern Air Temple",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Legendary Enchantment Shrine",
+"pt": "",
+"text": "When Southern Air Temple enters, put X +1/+1 counters on each creature you control, where X is the number of Shrines you control.\nWhenever another Shrine you control enters, put a +1/+1 counter on each creature you control.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-37",
+"set": "TLA",
+"num": 37,
+"name": "Suki, Courageous Rescuer",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W W",
+"types": "Legendary Creature Human Warrior Ally",
+"pt": "2/4",
+"text": "Other creatures you control get +1/+0.\nWhenever another permanent you control leaves the battlefield during your turn, create a 1/1 white Ally creature token. This ability triggers only once each turn.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-38",
+"set": "TLA",
+"num": 38,
+"name": "Team Avatar",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Enchantment",
+"pt": "",
+"text": "Whenever a creature you control attacks alone, it gets +X/+X until end of turn, where X is the number of creatures you control.\n{2}{W}, Discard this card: It deals damage equal to the number of creatures you control to target creature.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-39",
+"set": "TLA",
+"num": 39,
+"name": "United Front",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "X W W",
+"types": "Sorcery",
+"pt": "",
+"text": "Create X 1/1 white Ally creature tokens, then put a +1/+1 counter on each creature you control.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-40",
+"set": "TLA",
+"num": 40,
+"name": "Vengeful Villagers",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Creature Human Citizen",
+"pt": "3/3",
+"text": "Whenever this creature attacks, choose target creature an opponent controls. Tap it, then you may sacrifice an artifact or creature. If you do, put a stun counter on the chosen creature. (If a permanent with a stun counter would become untapped, remove one from it instead.)",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-41",
+"set": "TLA",
+"num": 41,
+"name": "Water Tribe Captain",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Creature Human Soldier Ally",
+"pt": "3/3",
+"text": "{5}: Creatures you control get +1/+1 until end of turn.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-42",
+"set": "TLA",
+"num": 42,
+"name": "Water Tribe Rallier",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Creature Human Soldier Ally",
+"pt": "2/2",
+"text": "Waterbend {5}: Look at the top four cards of your library. You may reveal a creature card with power 3 or less from among them and put it into your hand. Put the rest on the bottom of your library in a random order. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-43",
+"set": "TLA",
+"num": 43,
+"name": "Yip Yip!",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Target creature you control gets +2/+2 until end of turn. If that creature is an Ally, it also gains flying until end of turn.",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-44",
+"set": "TLA",
+"num": 44,
+"name": "Accumulate Wisdom",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Look at the top three cards of your library. Put one of those cards into your hand and the rest on the bottom of your library in any order. Put each of those cards into your hand instead if there are three or more Lesson cards in your graveyard.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-45",
+"set": "TLA",
+"num": 45,
+"name": "Benevolent River Spirit",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "U U",
+"types": "Creature Spirit",
+"pt": "4/5",
+"text": "As an additional cost to cast this spell, waterbend {5}. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)\nFlying, ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)\nWhen this creature enters, scry 2.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-46",
+"set": "TLA",
+"num": 46,
+"name": "Boomerang Basics",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "U",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "Return target nonland permanent to its owner's hand. If you controlled that permanent, draw a card.",
+"cmc": 1,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-47",
+"set": "TLA",
+"num": 47,
+"name": "Crashing Wave",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "U U",
+"types": "Sorcery",
+"pt": "",
+"text": "As an additional cost to cast this spell, waterbend {X}. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)\nTap up to X target creatures, then distribute three stun counters among tapped creatures your opponents control. (If a permanent with a stun counter would become untapped, remove one from it instead.)",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-48",
+"set": "TLA",
+"num": 48,
+"name": "Ember Island Production",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U U",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose one —\n• Create a token that's a copy of target creature you control, except it's not legendary and it's a 4/4 Hero in addition to its other types.\n• Create a token that's a copy of target creature an opponent controls, except it's not legendary and it's a 2/2 Coward in addition to its other types.",
+"cmc": 5,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-49",
+"set": "TLA",
+"num": 49,
+"name": "First-Time Flyer",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Creature Human Pilot Ally",
+"pt": "1/2",
+"text": "Flying\nThis creature gets +1/+1 as long as there's a Lesson card in your graveyard.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-50",
+"set": "TLA",
+"num": 50,
+"name": "Flexible Waterbender",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Creature Human Warrior Ally",
+"pt": "2/5",
+"text": "Vigilance\nWaterbend {3}: This creature has base power and toughness 5/2 until end of turn. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-51",
+"set": "TLA",
+"num": 51,
+"name": "Forecasting Fortune Teller",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Creature Human Advisor Ally",
+"pt": "1/3",
+"text": "When this creature enters, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-52",
+"set": "TLA",
+"num": 52,
+"name": "Geyser Leaper",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 U",
+"types": "Creature Human Warrior Ally",
+"pt": "4/3",
+"text": "Flying\nWaterbend {4}: Draw a card, then discard a card.",
+"cmc": 5,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-53",
+"set": "TLA",
+"num": 53,
+"name": "Giant Koi",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 U U",
+"types": "Creature Fish",
+"pt": "5/7",
+"text": "Waterbend {3}: This creature can't be blocked this turn. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)\nIslandcycling {2} ({2}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)",
+"cmc": 6,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-54",
+"set": "TLA",
+"num": 54,
+"name": "Gran-Gran",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "U",
+"types": "Legendary Creature Human Peasant Ally",
+"pt": "1/2",
+"text": "Whenever Gran-Gran becomes tapped, draw a card, then discard a card.\nNoncreature spells you cast cost {1} less to cast as long as there are three or more Lesson cards in your graveyard.",
+"cmc": 1,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-55",
+"set": "TLA",
+"num": 55,
+"name": "Honest Work",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "U",
+"types": "Enchantment Aura",
+"pt": "",
+"text": "Enchant creature an opponent controls\nWhen this Aura enters, tap enchanted creature and remove all counters from it.\nEnchanted creature loses all abilities and is a Citizen with base power and toughness 1/1 and \"{T}: Add {C}\" named Humble Merchant. (It loses all other creature types and names.)",
+"cmc": 1,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-56",
+"set": "TLA",
+"num": 56,
+"name": "Iguana Parrot",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Creature Lizard Bird Pirate",
+"pt": "2/2",
+"text": "Flying, vigilance\nProwess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-57",
+"set": "TLA",
+"num": 57,
+"name": "Invasion Submersible",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Artifact Vehicle",
+"pt": "0/0",
+"text": "When this Vehicle enters, return up to one other target nonland permanent to its owner's hand.\nExhaust — Waterbend {3}: This Vehicle becomes an artifact creature. Put three +1/+1 counters on it. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}. Activate each exhaust ability only once.)",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-58",
+"set": "TLA",
+"num": 58,
+"name": "It'll Quench Ya!",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Counter target spell unless its controller pays {2}.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-6",
+"set": "TLA",
+"num": 6,
+"name": "Airbender Ascension",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Enchantment",
+"pt": "",
+"text": "When this enchantment enters, airbend up to one target creature.\nWhenever a creature you control enters, put a quest counter on this enchantment.\nAt the beginning of your end step, if this enchantment has four or more quest counters on it, exile up to one target creature you control, then return it to the battlefield under its owner's control.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-60",
+"set": "TLA",
+"num": 60,
+"name": "Knowledge Seeker",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Creature Fox Spirit",
+"pt": "2/1",
+"text": "Vigilance\nWhenever you draw your second card each turn, put a +1/+1 counter on this creature.\nWhen this creature dies, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-61",
+"set": "TLA",
+"num": 61,
+"name": "The Legend of Kuruk",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U U",
+"types": "Enchantment Saga",
+"pt": "",
+"text": "(As this Saga enters and after your draw step, add a lore counter.)\nI, II — Scry 2, then draw a card.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-62",
+"set": "TLA",
+"num": 62,
+"name": "Lost Days",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 U",
+"types": "Instant Lesson",
+"pt": "",
+"text": "The owner of target creature or enchantment puts it into their library second from the top or on the bottom. You create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 5,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-63",
+"set": "TLA",
+"num": 63,
+"name": "Master Pakku",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Legendary Creature Human Advisor Ally",
+"pt": "1/3",
+"text": "Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nWhenever Master Pakku becomes tapped, target player mills X cards, where X is the number of Lesson cards in your graveyard. (They put the top X cards of their library into their graveyard.)",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-64",
+"set": "TLA",
+"num": 64,
+"name": "The Mechanist, Aerial Artisan",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Legendary Creature Human Artificer Ally",
+"pt": "1/3",
+"text": "Whenever you cast a noncreature spell, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\n{T}: Until end of turn, target artifact token you control becomes a 3/1 Construct artifact creature with flying.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-65",
+"set": "TLA",
+"num": 65,
+"name": "North Pole Patrol",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Creature Human Soldier Ally",
+"pt": "2/3",
+"text": "{T}: Untap another target permanent you control.\nWaterbend {3}, {T}: Tap target creature an opponent controls. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-66",
+"set": "TLA",
+"num": 66,
+"name": "Octopus Form",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "U",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Target creature you control gets +1/+1 and gains hexproof until end of turn. Untap it. (It can't be the target of spells or abilities your opponents control.)",
+"cmc": 1,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-67",
+"set": "TLA",
+"num": 67,
+"name": "Otter-Penguin",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Creature Otter Bird",
+"pt": "2/1",
+"text": "Whenever you draw your second card each turn, this creature gets +1/+2 until end of turn and can't be blocked this turn.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-68",
+"set": "TLA",
+"num": 68,
+"name": "Rowdy Snowballers",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Creature Human Peasant Ally",
+"pt": "2/2",
+"text": "When this creature enters, tap target creature an opponent controls and put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-69",
+"set": "TLA",
+"num": 69,
+"name": "Secret of Bloodbending",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "U U U U",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "As an additional cost to cast this spell, you may waterbend {10}.\nYou control target opponent during their next combat phase. If this spell's additional cost was paid, you control that player during their next turn instead. (You see all cards that player could see and make all decisions for them.)\nExile Secret of Bloodbending.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-7",
+"set": "TLA",
+"num": 7,
+"name": "Airbender's Reversal",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Choose one —\n• Destroy target attacking creature.\n• Airbend target creature you control. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-70",
+"set": "TLA",
+"num": 70,
+"name": "Serpent of the Pass",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "5 U U",
+"types": "Creature Serpent",
+"pt": "6/5",
+"text": "If there are three or more Lesson cards in your graveyard, you may cast this spell as though it had flash.\nThis spell costs {1} less to cast for each noncreature, nonland card in your graveyard.",
+"cmc": 7,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-71",
+"set": "TLA",
+"num": 71,
+"name": "Sokka's Haiku",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U U",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Counter target spell.\nDraw a card, then mill three cards.\nUntap target land.",
+"cmc": 5,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-72",
+"set": "TLA",
+"num": 72,
+"name": "The Spirit Oasis",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Legendary Enchantment Shrine",
+"pt": "",
+"text": "When The Spirit Oasis enters, draw a card for each Shrine you control.\nWhenever another Shrine you control enters, draw a card.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-74",
+"set": "TLA",
+"num": 74,
+"name": "Teo, Spirited Glider",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Legendary Creature Human Pilot Ally",
+"pt": "1/4",
+"text": "Flying\nWhenever one or more creatures you control with flying attack, draw a card, then discard a card. When you discard a nonland card this way, put a +1/+1 counter on target creature you control.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-76",
+"set": "TLA",
+"num": 76,
+"name": "Ty Lee, Chi Blocker",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Legendary Creature Human Performer Ally",
+"pt": "2/1",
+"text": "Flash\nProwess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nWhen Ty Lee enters, tap up to one target creature. It doesn't untap during its controller's untap step for as long as you control Ty Lee.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-79",
+"set": "TLA",
+"num": 79,
+"name": "Waterbender Ascension",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Enchantment",
+"pt": "",
+"text": "Whenever a creature you control deals combat damage to a player, put a quest counter on this enchantment. Then if it has four or more quest counters on it, draw a card.\nWaterbend {4}: Target creature can't be blocked this turn. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-8",
+"set": "TLA",
+"num": 8,
+"name": "Airbending Lesson",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Airbend target nonland permanent. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)\nDraw a card.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-80",
+"set": "TLA",
+"num": 80,
+"name": "Waterbending Lesson",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "Draw three cards. Then discard a card unless you waterbend {2}. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-81",
+"set": "TLA",
+"num": 81,
+"name": "Waterbending Scroll",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Artifact",
+"pt": "",
+"text": "{6}, {T}: Draw a card. This ability costs {1} less to activate for each Island you control.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-82",
+"set": "TLA",
+"num": 82,
+"name": "Watery Grasp",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "U",
+"types": "Enchantment Aura",
+"pt": "",
+"text": "Enchant creature\nEnchanted creature doesn't untap during its controller's untap step.\nWaterbend {5}: Enchanted creature's owner shuffles it into their library. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",
+"cmc": 1,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-83",
+"set": "TLA",
+"num": 83,
+"name": "Yue, the Moon Spirit",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Legendary Creature Spirit Ally",
+"pt": "3/3",
+"text": "Flying, vigilance\nWaterbend {5}, {T}: You may cast a noncreature spell from your hand without paying its mana cost.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TLA-84",
+"set": "TLA",
+"num": 84,
+"name": "Azula Always Lies",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Choose one or both —\n• Target creature gets -1/-1 until end of turn.\n• Put a +1/+1 counter on target creature.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-85",
+"set": "TLA",
+"num": 85,
+"name": "Azula, On the Hunt",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Legendary Creature Human Noble",
+"pt": "4/3",
+"text": "Firebending 2 (Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.)\nWhenever Azula attacks, you lose 1 life and create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-86",
+"set": "TLA",
+"num": 86,
+"name": "Beetle-Headed Merchants",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 B",
+"types": "Creature Human Citizen",
+"pt": "5/4",
+"text": "Whenever this creature attacks, you may sacrifice another creature or artifact. If you do, draw a card and put a +1/+1 counter on this creature.",
+"cmc": 5,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-88",
+"set": "TLA",
+"num": 88,
+"name": "Buzzard-Wasp Colony",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Creature Bird Insect",
+"pt": "2/2",
+"text": "Flying\nWhen this creature enters, you may sacrifice an artifact or creature. If you do, draw a card.\nWhenever another creature you control dies, if it had counters on it, put its counters on this creature.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-89",
+"set": "TLA",
+"num": 89,
+"name": "Callous Inspector",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Creature Human Soldier",
+"pt": "1/1",
+"text": "Menace (This creature can't be blocked except by two or more creatures.)\nWhen this creature dies, it deals 1 damage to you. Create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-9",
+"set": "TLA",
+"num": 9,
+"name": "Appa, Loyal Sky Bison",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 W W",
+"types": "Legendary Creature Bison Ally",
+"pt": "4/4",
+"text": "Flying\nWhenever Appa enters or attacks, choose one —\n• Target creature you control gains flying until end of turn.\n• Airbend another target nonland permanent you control. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)",
+"cmc": 6,
+"colors": [
+"W"
+]
+},
+{
+"id": "TLA-90",
+"set": "TLA",
+"num": 90,
+"name": "Canyon Crawler",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 B B",
+"types": "Creature Spider Beast",
+"pt": "6/6",
+"text": "Deathtouch\nWhen this creature enters, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\nSwampcycling {2} ({2}, Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.)",
+"cmc": 6,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-92",
+"set": "TLA",
+"num": 92,
+"name": "Corrupt Court Official",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Human Advisor",
+"pt": "1/1",
+"text": "When Corrupt Court Official enters, target opponent discards a card.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-93",
+"set": "TLA",
+"num": 93,
+"name": "Dai Li Indoctrination",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Sorcery Lesson",
+"pt": "",
+"text": "Choose one —\n• Target opponent reveals their hand. You choose a nonland permanent card from it. That player discards that card.\n• Earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-95",
+"set": "TLA",
+"num": 95,
+"name": "Deadly Precision",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Sorcery",
+"pt": "",
+"text": "As an additional cost to cast this spell, pay {4} or sacrifice an artifact or creature.\nDestroy target creature.",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-96",
+"set": "TLA",
+"num": 96,
+"name": "Epic Downfall",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Sorcery",
+"pt": "",
+"text": "Exile target creature with mana value 3 or greater.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-97",
+"set": "TLA",
+"num": 97,
+"name": "Fatal Fissure",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Instant",
+"pt": "",
+"text": "Choose target creature. When that creature dies this turn, you earthbend 4. (Target land you control becomes a 0/0 creature with haste that's still a land. Put four +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-98",
+"set": "TLA",
+"num": 98,
+"name": "The Fire Nation Drill",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B B",
+"types": "Legendary Artifact Vehicle",
+"pt": "6/3",
+"text": "Trample\nWhen The Fire Nation Drill enters, you may tap it. When you do, destroy target creature with power 4 or less.\n{1}: Permanents your opponents control lose hexproof and indestructible until end of turn.\nCrew 2",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLA-99",
+"set": "TLA",
+"num": 99,
+"name": "Fire Nation Engineer",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Creature Human Artificer",
+"pt": "2/3",
+"text": "Raid — At the beginning of your end step, if you attacked this turn, put a +1/+1 counter on another target creature or Vehicle you control.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLE-27",
+"set": "TLE",
+"num": 27,
+"name": "Diaochan, Artful Beauty",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Legendary Creature Human Advisor",
+"pt": "1/1",
+"text": "{T}: Destroy target creature of your choice, then destroy target creature of an opponent's choice. Activate only during your turn, before attackers are declared.",
+"cmc": 4,
+"colors": [
+"R"
+]
 }
 ]
