@@ -8134,5 +8134,22 @@
 "colors": [
 "R"
 ]
+},
+{
+"id": "TLA-301",
+"set": "TLA",
+"num": 301,
+"name": "Combustion Technique",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Instant Lesson",
+"pt": "",
+"text": "Combustion Technique deals damage equal to 2 plus the number of Lesson cards in your graveyard to target creature. If that creature would die this turn, exile it instead.",
+"cmc": 2,
+"colors": [
+"R"
+]
 }
 ]
