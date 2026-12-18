@@ -10,6 +10,7 @@ PLANS = {
     'humans': "Tempo and card draw. Draw your second card every turn to grow Bard, the Apothecaries and the Flock, hold counterspells for board wipes and win in the air. Mentor of the Meek turns every small creature into a draw, which also counts toward your second card each turn; Swords, Path and Palace Jailer handle their threats.",
     'elves': "Ramp and Landfall. Play extra lands every turn, let each land drop grow your Elves and make tokens, then finish with big Landfall turns. A turn-1 Elvish Mystic puts you a full turn ahead.",
     'rabbits': "Go wide. Flood the board with Rabbits and tokens, draw cards off every token with Caretaker's Talent, then pump the whole team and attack.",
+    'allies': "Go wide with Allies. Almost every creature is an Ally, and each new one triggers the others: Haru turns a land into an attacker, Avatar Enthusiasts and Earth King's Lieutenant grow, White Lotus Reinforcements and Suki pump the team. Flood the board by turn 4, then attack together; Rocky Rebuke, Path to Redemption and Razor Rings clear the one blocker in the way.",
     'otters': "Spells and prowess. Cast cheap noncreature spells every turn so Bria, Tempest Angler and Kindlespark Duo grow and ping, burn their blockers and slip an unblockable attacker through.",
 }
 
@@ -322,6 +323,32 @@ G['otters'] = {'main': {
   "Slash, Reptile Rampager": ("5-mana 7/5 that pings the opponent for 2 per creature you add.", "Your finisher; play creatures after it."),
   "Visionary's Dance": ("Two 3/3 flyers, or cycle it early.", "Cycle it for 2 if you need a land; cast it late."),
   "Heated Argument": ("6 damage to a creature.", "Your answer to their biggest creature."),
+}, 'spares': {}}
+
+G['allies'] = {'main': {
+  "Momo, Playful Pet": ("1-mana 1/1 flyer with vigilance; leaves a Food, a +1/+1 counter or scry 2 behind.", "Turn-1 play. When it dies, put the counter on your best attacker."),
+  "Earth Kingdom Protectors": ("1-mana Ally that sacrifices itself to make another Ally indestructible.", "Play early for the Ally triggers; keep it back to save Suki or Haru from removal or a bad block."),
+  "Haru, Hidden Talent": ("Every other Ally you play turns a land into a 1/1 haste attacker with a counter (earthbend 1).", "Your engine: play him on turn 2, then every Ally afterwards adds another body. Earthbend the same land again to grow it."),
+  "Rebellious Captives": ("2-mana 2/2 Ally with a one-time 6-mana boost: two counters plus earthbend 2.", "Early Ally trigger; in the late game spend 6 mana to make it and a land big threats."),
+  "Jeong Jeong's Deserters": ("2-mana 1/2 Ally that puts a +1/+1 counter on a creature as it enters.", "Put the counter on Momo, a flyer or Suki, Kyoshi Warrior to hit harder."),
+  "Earth King's Lieutenant": ("2-mana trampler: a counter on each other Ally as it enters, and it grows with every Ally after.", "Play it once two or three Allies are out; the more you have, the bigger the swing."),
+  "Invasion Reinforcements": ("Flash 1/1 Ally that brings a second 1/1 Ally token.", "Cast it at the end of their turn or as a surprise blocker: two Ally triggers for 2 mana."),
+  "Avatar Enthusiasts": ("3-mana 2/2 Ally that gets a +1/+1 counter whenever another Ally enters.", "Play it before your token makers (Kyoshi Warriors, Invasion Reinforcements) so it grows twice per card."),
+  "Glider Kids": ("3-mana 2/3 flying Ally that scries 1.", "Evasion for when the ground is clogged; scry for your next Ally."),
+  "White Lotus Reinforcements": ("3-mana 2/3 vigilance: your other Allies get +1/+1.", "Play it on a wide board right before attacking; protect it, since the whole team shrinks if it dies."),
+  "Suki, Courageous Rescuer": ("Other creatures get +1/+0, and she makes a 1/1 Ally when one of your permanents leaves on your turn.", "Play before you attack with many small creatures; trades in combat refill your board."),
+  "Kyoshi Warriors": ("4-mana 3/3 Ally plus a 1/1 Ally token.", "Two Ally triggers in one card: best with Haru or Avatar Enthusiasts out."),
+  "Suki, Kyoshi Warrior": ("Power equals your creature count; makes a 1/1 attacking Ally each attack.", "Play her on a wide board: often a 6/4 or bigger that adds a body every turn."),
+  "Earth Kingdom General": ("4-mana 2/2 Ally: earthbend 2, and life gain whenever you add counters.", "Turn a land into a 2/2 haste attacker; with Haru and Avatar Enthusiasts the life gain triggers every turn."),
+  "The Earth King": ("4-mana 2/2 legend that brings a 4/4 Bear and ramps when big creatures attack.", "Attack with the Bear for extra lands, then cast two spells a turn."),
+  "Hakoda, Selfless Commander": ("4-mana 3/5: play Allies straight from the top of your library.", "Check the top card every turn and cast Allies from there. Sacrifice him to save your whole team from a board wipe or a bad combat."),
+  "Master Piandao": ("5-mana 4/4 first striker that digs for an Ally or Lesson when he attacks.", "Attack every turn; first strike makes him hard to block profitably."),
+  "Appa, Loyal Sky Bison": ("6-mana 4/4 flyer that gives a creature flying, or replays one of your permanents for 2.", "Give Suki, Kyoshi Warrior flying for a big hit, or airbend Kyoshi Warriors to replay them for another token."),
+  "Rocky Rebuke": ("2-mana instant: your creature deals damage equal to its power to theirs.", "Use Suki, Kyoshi Warrior or a pumped creature; one-sided, so you lose nothing."),
+  "Path to Redemption": ("2-mana Aura: the creature can't attack or block; later 5 mana to exile it.", "Put it on their best blocker or attacker; exile it later only if they could get it back."),
+  "Razor Rings": ("2-mana instant: 4 damage to an attacking or blocking creature.", "Hold it for combat: kill the blocker in front of your Suki or a big attacker."),
+  "Allies at Last": ("Instant: two of your creatures deal damage to theirs; 1 cheaper per Ally.", "With four Allies out it costs 1 or less; kill their biggest creature."),
+  "United Front": ("X 1/1 Ally tokens, then a counter on every creature you control.", "Late-game finisher: with 6 mana that's four Allies and +1/+1 for the team; every token triggers Haru."),
 }, 'spares': {}}
 
 out = {d: {'plan': PLANS[d], 'main': {k: {'role': r, 'play': p} for k, (r, p) in v['main'].items()}, 'spares': v['spares']} for d, v in G.items()}

@@ -33,6 +33,7 @@ export const LOCATION_LABEL: Record<string, string> = {
   'humans:main': 'Humans deck', 'humans:spares': 'Humans spares',
   'elves:main': 'Elves deck', 'elves:spares': 'Elves spares',
   'rabbits:main': 'Rabbits deck', 'rabbits:spares': 'Rabbits spares',
+  'allies:main': 'Allies deck', 'allies:spares': 'Allies spares',
   'otters:main': 'Otters deck', 'otters:spares': 'Otters spares',
   missing: 'Missing cards', binder: 'Binder', bulk: 'Commons and uncommons box', blb: 'Bloomburrow box',
 }

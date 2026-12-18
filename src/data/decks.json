@@ -1139,5 +1139,143 @@
    "Island": 10,
    "Mountain": 9
   }
+ },
+ {
+  "id": "allies",
+  "name": "Green-White Allies",
+  "short": "Allies",
+  "colors": [
+   "G",
+   "W"
+  ],
+  "built": true,
+  "sleeves": "Avatar",
+  "main": [
+   {
+    "card": "TLA-9",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-11",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "TLA-17",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-21",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "TLA-23",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-24",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-25",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "TLA-26",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "TLA-28",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-30",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-31",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "TLA-33",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "TLA-37",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-39",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-164",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-172",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-173",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-182",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "TLA-182",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "TLA-191",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "TLA-193",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "TLA-217",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-243",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-251",
+    "printing": "Normal",
+    "qty": 1
+   }
+  ],
+  "spares": [],
+  "basics": {
+   "Plains": 12,
+   "Forest": 11
+  }
  }
 ]

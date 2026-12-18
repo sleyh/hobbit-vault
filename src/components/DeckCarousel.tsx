@@ -15,6 +15,7 @@ const ENGINES: Record<string, string[]> = {
   humans: ['Recruit', 'Second draw'],
   elves: ['Landfall', 'Extra lands'],
   rabbits: ['Tokens', 'Go wide'],
+  allies: ['Allies', 'Go wide'],
   otters: ['Prowess', 'Spells'],
 }
 
