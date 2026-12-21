@@ -8151,5 +8151,2420 @@
 "colors": [
 "R"
 ]
+},
+{
+"id": "TMT-1",
+"set": "TMT",
+"num": 1,
+"name": "Action News Crew",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Creature Human Citizen",
+"pt": "2/2",
+"text": "Vigilance\nChannel — {6}, Discard this card: Put a +1/+1 counter on each creature you control. Draw a card.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-10",
+"set": "TMT",
+"num": 10,
+"name": "Jennika, Bad Apple Big Sister",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 W",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "3/3",
+"text": "When Jennika enters, create a 2/2 red Mutant creature token.\nPlainscycling {2} ({2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)",
+"cmc": 5,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-100",
+"set": "TMT",
+"num": 100,
+"name": "Purple Dragon Punks",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Human Rogue",
+"pt": "2/2",
+"text": "{T}: Add {R}. Spend this mana only to cast an artifact spell or to activate an ability.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-101",
+"set": "TMT",
+"num": 101,
+"name": "Raphael, Most Attitude",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "4/3",
+"text": "Menace (This creature can't be blocked except by two or more creatures.)\nAlliance — Whenever another creature you control enters, you may exile the top card of your library.\nWhenever Raphael attacks, until end of turn, you may play a card exiled with Raphael.",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-102",
+"set": "TMT",
+"num": 102,
+"name": "Raphael, Ninja Destroyer",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R R",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "4/4",
+"text": "Raphael must be blocked if able.\nEnrage — Whenever Raphael is dealt damage, add that much {R}. Until end of turn, you don't lose this mana as steps and phases end.",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-105",
+"set": "TMT",
+"num": 105,
+"name": "Raphael's Technique",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "4 R R",
+"types": "Instant",
+"pt": "",
+"text": "Sneak {2}{R} (You may cast this spell for {2}{R} if you also return an unblocked attacker you control to hand during the declare blockers step.)\nEach player may discard their hand and draw seven cards.",
+"cmc": 6,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-106",
+"set": "TMT",
+"num": 106,
+"name": "Ravenous Robots",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Artifact Creature Robot",
+"pt": "2/1",
+"text": "Whenever you cast an artifact spell, create a 1/1 colorless Robot artifact creature token.\n{R}, {T}: Creature tokens you control gain haste until end of turn.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-107",
+"set": "TMT",
+"num": 107,
+"name": "Rock Soldiers",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Artifact Creature Elemental Soldier",
+"pt": "4/3",
+"text": "When this creature enters, destroy up to one target noncreature artifact.",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-109",
+"set": "TMT",
+"num": 109,
+"name": "Spicy Oatmeal Pizza",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Artifact Food",
+"pt": "",
+"text": "When this artifact enters, it deals 4 damage to any target and 3 damage to you.\n{2}, {T}, Sacrifice this artifact: You gain 3 life.",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-11",
+"set": "TMT",
+"num": 11,
+"name": "Koya, Death from Above",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Legendary Creature Mutant Ninja Bird",
+"pt": "2/1",
+"text": "Flying\nWhen Koya enters, exile up to one other target creature. At the beginning of the next end step, you may pay {3}{B}. If you don't, return that card to the battlefield under its owner's control.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-110",
+"set": "TMT",
+"num": 110,
+"name": "Wingnut, Bat on the Belfry",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Legendary Creature Bat Mutant",
+"pt": "1/2",
+"text": "Alliance — Whenever another creature you control enters, Wingnut gains your choice of flying, menace, or haste until end of turn.\nWhenever Wingnut attacks, each other attacking creature gets +1/+0 until end of turn.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-111",
+"set": "TMT",
+"num": 111,
+"name": "Zog, Triceraton Castaway",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 R",
+"types": "Legendary Creature Dinosaur Soldier",
+"pt": "5/4",
+"text": "Reach, trample\nWhen Zog enters, target creature can't block this turn.\nMountaincycling {2} ({2}, Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle.)",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-112",
+"set": "TMT",
+"num": 112,
+"name": "Courier of Comestibles",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Creature Human Citizen",
+"pt": "1/2",
+"text": "When this creature enters, you may search your library for a Food card, reveal it, put it into your hand, then shuffle. If you don't put a card into your hand this way, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-113",
+"set": "TMT",
+"num": 113,
+"name": "Cowabunga!",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "G",
+"types": "Sorcery",
+"pt": "",
+"text": "Look at the top four cards of your library. You may reveal a Mutant, Ninja, Turtle, or land card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+"cmc": 1,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-116",
+"set": "TMT",
+"num": 116,
+"name": "Guac & Marshmallow Pizza",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "G",
+"types": "Artifact Food",
+"pt": "",
+"text": "Flash\nWhen this artifact enters, target creature gets +2/+2 until end of turn. Untap it.\n{2}, {T}, Sacrifice this artifact: You gain 3 life.",
+"cmc": 1,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-117",
+"set": "TMT",
+"num": 117,
+"name": "Leatherhead, Swamp Stalker",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G G",
+"types": "Legendary Creature Crocodile Mutant Rogue",
+"pt": "5/4",
+"text": "Trample\nLeatherhead enters with a hexproof counter on her.\nWhenever Leatherhead deals combat damage to a player, you may remove a counter from her. When you do, destroy target artifact or enchantment that player controls.",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-118",
+"set": "TMT",
+"num": 118,
+"name": "Michelangelo, Game Master",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "3/3",
+"text": "Disappear — At the beginning of your end step, if a permanent left the battlefield under your control this turn, put a +1/+1 counter on Michelangelo.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-12",
+"set": "TMT",
+"num": 12,
+"name": "The Last Ronin's Technique",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Instant",
+"pt": "",
+"text": "Sneak {1}{W} (You may cast this spell for {1}{W} if you also return an unblocked attacker you control to hand during the declare blockers step.)\nCreate three 1/1 white Ninja Turtle Spirit creature tokens. If this spell's sneak cost was paid, they enter tapped and attacking.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-120",
+"set": "TMT",
+"num": 120,
+"name": "Michelangelo, Mutant BFF",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G G",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "4/4",
+"text": "Each creature you control with a counter on it can't be blocked by more than one creature.\nWhenever Michelangelo enters or attacks, create a Mutagen token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.\")",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-123",
+"set": "TMT",
+"num": 123,
+"name": "Mona Lisa, Science Geek",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Legendary Creature Lizard Mutant",
+"pt": "1/3",
+"text": "Reach\n{T}: Add X mana of any one color, where X is Mona Lisa's power.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-124",
+"set": "TMT",
+"num": 124,
+"name": "Mutagen Man, Living Ooze",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "X G G",
+"types": "Legendary Creature Ooze Mutant",
+"pt": "2/3",
+"text": "Trample\nActivated abilities of artifact tokens you control cost {1} less to activate.\nWhen Mutagen Man enters, create X Mutagen tokens. (They're artifacts with \"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.\")",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-125",
+"set": "TMT",
+"num": 125,
+"name": "Mutant Chain Reaction",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Sorcery",
+"pt": "",
+"text": "Destroy up to one target artifact, enchantment, or creature with flying. Create a Mutagen token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.\")",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-126",
+"set": "TMT",
+"num": 126,
+"name": "New Generation's Technique",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Sorcery",
+"pt": "",
+"text": "Sneak {2}{G}\nSearch your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle.",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-129",
+"set": "TMT",
+"num": 129,
+"name": "Primordial Pachyderm",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Creature Elephant Avatar",
+"pt": "4/4",
+"text": "Reach, trample\nWhen this creature enters, you gain 2 life.",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-130",
+"set": "TMT",
+"num": 130,
+"name": "Ragamuffin Raptor",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 G",
+"types": "Creature Dinosaur",
+"pt": "4/3",
+"text": "When this creature enters, return up to one target creature or Food card from your graveyard to your hand.",
+"cmc": 5,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-132",
+"set": "TMT",
+"num": 132,
+"name": "Saved by the Shell",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Instant",
+"pt": "",
+"text": "This spell costs {1} less to cast if you control a Turtle.\nPut a +1/+1 counter on target creature you control. It gains trample, hexproof, and indestructible until end of turn.",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-133",
+"set": "TMT",
+"num": 133,
+"name": "Tenderize",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Instant",
+"pt": "",
+"text": "Target creature you control deals damage equal to its power to target creature an opponent controls.",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-134",
+"set": "TMT",
+"num": 134,
+"name": "Transdimensional Bovine",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Creature Ox Avatar",
+"pt": "0/4",
+"text": "Flying\n{T}: Add two mana of any one color.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-135",
+"set": "TMT",
+"num": 135,
+"name": "Turtle Power!",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Enchantment",
+"pt": "",
+"text": "Flash\nTurtles you control get +2/+2.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-136",
+"set": "TMT",
+"num": 136,
+"name": "Venus, Torn Between Worlds",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 G",
+"types": "Legendary Creature Mutant Frog Turtle",
+"pt": "5/5",
+"text": "Whenever Venus is dealt damage, put that many +1/+1 counters on her. (She must survive the damage to get the counters.)\nWhenever a creature you control with a counter on it deals combat damage to a player, you may pay {U}. If you do, draw a card.",
+"cmc": 5,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-138",
+"set": "TMT",
+"num": 138,
+"name": "Zoo Escapees",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Creature Boar Rhino",
+"pt": "2/2",
+"text": "When this creature leaves the battlefield, create a Mutagen token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.\")",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-139",
+"set": "TMT",
+"num": 139,
+"name": "Baxter Stockman",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U R",
+"types": "Legendary Creature Human Scientist",
+"pt": "3/3",
+"text": "When Baxter Stockman enters, create a 1/1 colorless Robot artifact creature token.\nAt the beginning of combat on your turn, target artifact creature you control gets +3/+0 and gains first strike and vigilance until end of turn.",
+"cmc": 5,
+"colors": [
+"U",
+"R"
+]
+},
+{
+"id": "TMT-14",
+"set": "TMT",
+"num": 14,
+"name": "Leonardo, Big Brother",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "1/3",
+"text": "Sneak {W} (You may cast this spell for {W} if you also return an unblocked attacker you control to hand during the declare blockers step. He enters tapped and attacking.)\nLeonardo gets +1/+0 for each other creature you control.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-140",
+"set": "TMT",
+"num": 140,
+"name": "Bebop & Rocksteady",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 BG BG",
+"types": "Legendary Creature Boar Rhino Mutant",
+"pt": "7/5",
+"text": "Whenever Bebop & Rocksteady attack or block, sacrifice a permanent unless you discard a card.",
+"cmc": 3,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "TMT-141",
+"set": "TMT",
+"num": 141,
+"name": "Brilliance Unleashed",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 U R",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose one or both —\n• Brilliance Unleashed deals 5 damage to target creature.\n• Choose target artifact card in your graveyard. Return it to the battlefield if it's an artifact creature card. Otherwise, return it to the battlefield and it's a 3/3 Robot artifact creature with flying.",
+"cmc": 6,
+"colors": [
+"U",
+"R"
+]
+},
+{
+"id": "TMT-142",
+"set": "TMT",
+"num": 142,
+"name": "Dark Leo & Shredder",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "W B",
+"types": "Legendary Creature Mutant Ninja Turtle Human",
+"pt": "1/3",
+"text": "Sneak {W}{B}\nAttacking Ninjas you control have deathtouch.\nWhenever Dark Leo & Shredder deal combat damage to a player, create a 1/1 black Ninja creature token. Then if you control five or more Ninjas, that player loses half their life, rounded up.",
+"cmc": 2,
+"colors": [
+"W",
+"B"
+]
+},
+{
+"id": "TMT-143",
+"set": "TMT",
+"num": 143,
+"name": "Don & Leo, Problem Solvers",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 WU WU",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "4/6",
+"text": "Vigilance\nAt the beginning of your end step, exile up to one target artifact you control and up to one target creature you control. Then return them to the battlefield under their owners' control.",
+"cmc": 5,
+"colors": [
+"W",
+"U"
+]
+},
+{
+"id": "TMT-144",
+"set": "TMT",
+"num": 144,
+"name": "Don & Raph, Hard Science",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 UR UR",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "2/4",
+"text": "Menace\nWhenever Don & Raph attack, the next noncreature spell you cast this turn has affinity for artifacts. (It costs {1} less to cast for each artifact you control.)",
+"cmc": 3,
+"colors": [
+"U",
+"R"
+]
+},
+{
+"id": "TMT-145",
+"set": "TMT",
+"num": 145,
+"name": "EPF Point Squad",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 RW RW",
+"types": "Creature Human Soldier",
+"pt": "2/1",
+"text": "Alliance — Whenever another creature you control enters, put a +1/+1 counter on this creature.",
+"cmc": 3,
+"colors": [
+"W",
+"R"
+]
+},
+{
+"id": "TMT-147",
+"set": "TMT",
+"num": 147,
+"name": "Foot Ninjas",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 WB WB",
+"types": "Creature Human Ninja",
+"pt": "5/5",
+"text": "Sneak {3}{W/B} (You may cast this spell for {3}{W/B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)\nWhen this creature enters, you gain 3 life.",
+"cmc": 6,
+"colors": [
+"W",
+"B"
+]
+},
+{
+"id": "TMT-148",
+"set": "TMT",
+"num": 148,
+"name": "Genghis Frog",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "G U",
+"types": "Legendary Creature Frog Mutant Rogue",
+"pt": "1/3",
+"text": "Trample\nWhenever Genghis Frog or another Mutant you control enters, create a Mutagen token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.\")",
+"cmc": 2,
+"colors": [
+"U",
+"G"
+]
+},
+{
+"id": "TMT-149",
+"set": "TMT",
+"num": 149,
+"name": "Go Ninja Go",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "R W",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose one or both —\n• Exile target creature you control, then return it to the battlefield under its owner's control.\n• Go Ninja Go deals damage equal to the greatest power among creatures you control to target creature an opponent controls.",
+"cmc": 2,
+"colors": [
+"W",
+"R"
+]
+},
+{
+"id": "TMT-15",
+"set": "TMT",
+"num": 15,
+"name": "Leonardo, Cutting Edge",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "1/1",
+"text": "Sneak {W} (You may cast this spell for {W} if you also return an unblocked attacker you control to hand during the declare blockers step. He enters tapped and attacking.)\nLifelink\nWhenever you gain life, put a +1/+1 counter on Leonardo.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-150",
+"set": "TMT",
+"num": 150,
+"name": "Ice Cream Kitty",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 BG",
+"types": "Artifact Creature Food Cat Mutant",
+"pt": "1/3",
+"text": "{2}, Sacrifice another creature or token: Draw a card. Activate only as a sorcery.\n{2}, {T}, Sacrifice this creature: You gain 3 life.",
+"cmc": 2,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "TMT-151",
+"set": "TMT",
+"num": 151,
+"name": "Karai, Future of the Foot",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W B",
+"types": "Legendary Creature Human Ninja",
+"pt": "3/3",
+"text": "Sneak {2}{W}{B} (You may cast this spell for {2}{W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. She enters tapped and attacking.)\nWhenever Karai deals combat damage to a player, return target creature card from your graveyard to your hand. If her sneak cost was paid this turn, instead return that card to the battlefield.",
+"cmc": 3,
+"colors": [
+"W",
+"B"
+]
+},
+{
+"id": "TMT-152",
+"set": "TMT",
+"num": 152,
+"name": "Karai's Technique",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W B",
+"types": "Sorcery",
+"pt": "",
+"text": "Sneak {W}{B} (You may cast this spell for {W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step.)\nChoose one or both —\n• Target creature gets +3/+3 until end of turn.\n• Target creature gets -3/-3 until end of turn.",
+"cmc": 3,
+"colors": [
+"W",
+"B"
+]
+},
+{
+"id": "TMT-153",
+"set": "TMT",
+"num": 153,
+"name": "Krang & Shredder",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "4 UB UB",
+"types": "Legendary Creature Utrom Human Ninja",
+"pt": "6/7",
+"text": "Whenever Krang & Shredder enter or attack, each opponent exiles cards from the top of their library until they exile a nonland card.\nDisappear — At the beginning of your end step, if a permanent left the battlefield under your control this turn, you may cast a card exiled with Krang & Shredder without paying its mana cost.",
+"cmc": 6,
+"colors": [
+"U",
+"B"
+]
+},
+{
+"id": "TMT-155",
+"set": "TMT",
+"num": 155,
+"name": "Lessons from Life",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G U",
+"types": "Sorcery",
+"pt": "",
+"text": "Draw three cards. You may put a land card from your hand onto the battlefield tapped.",
+"cmc": 4,
+"colors": [
+"U",
+"G"
+]
+},
+{
+"id": "TMT-156",
+"set": "TMT",
+"num": 156,
+"name": "Mechanized Ninja Cavalry",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 RW",
+"types": "Artifact Creature Robot Ninja",
+"pt": "1/1",
+"text": "When this creature enters, create a 1/1 colorless Robot artifact creature token.",
+"cmc": 2,
+"colors": [
+"W",
+"R"
+]
+},
+{
+"id": "TMT-158",
+"set": "TMT",
+"num": 158,
+"name": "Mikey & Leo, Chaos & Order",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "GW GW",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "2/2",
+"text": "Whenever you put a counter on a creature you control, draw a card. This ability triggers only once each turn.",
+"cmc": 2,
+"colors": [
+"W",
+"G"
+]
+},
+{
+"id": "TMT-159",
+"set": "TMT",
+"num": 159,
+"name": "Mouser Mark III",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 UR",
+"types": "Artifact Creature Robot",
+"pt": "2/3",
+"text": "This creature can't attack unless you control another artifact.",
+"cmc": 2,
+"colors": [
+"U",
+"R"
+]
+},
+{
+"id": "TMT-16",
+"set": "TMT",
+"num": 16,
+"name": "Leonardo, Leader in Blue",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "2/1",
+"text": "Sneak {3}{W}{W} (You may cast this spell for {3}{W}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. He enters tapped and attacking.)\nWhen Leonardo enters, if his sneak cost was paid, creatures you control get +2/+0 until end of turn.\n{1}{W}: Leonardo gains first strike until end of turn.",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-160",
+"set": "TMT",
+"num": 160,
+"name": "The Neutrinos",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R W",
+"types": "Legendary Creature Elf Rebel",
+"pt": "2/4",
+"text": "Flying\nAlliance — Whenever another creature you control enters, The Neutrinos get +1/+0 until end of turn.\nWhenever The Neutrinos attack, exile up to one target creature you own, then return it to the battlefield under your control tapped and attacking.",
+"cmc": 4,
+"colors": [
+"W",
+"R"
+]
+},
+{
+"id": "TMT-163",
+"set": "TMT",
+"num": 163,
+"name": "Pizza Face, Gastromancer",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B G",
+"types": "Legendary Artifact Creature Food Mutant",
+"pt": "2/4",
+"text": "When Pizza Face enters, create a Food token.\nDisappear — At the beginning of your end step, if a permanent left the battlefield under your control this turn, put three +1/+1 counters on up to one other target artifact or creature. If it isn't a creature, it becomes a 0/0 Mutant creature in addition to its other types.\n{10}, {T}, Sacrifice Pizza Face: You gain 15 life.",
+"cmc": 5,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "TMT-164",
+"set": "TMT",
+"num": 164,
+"name": "Punk Frogs",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 GU GU",
+"types": "Creature Frog Mutant Rebel",
+"pt": "4/5",
+"text": "Ward {3} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {3}.)",
+"cmc": 5,
+"colors": [
+"U",
+"G"
+]
+},
+{
+"id": "TMT-165",
+"set": "TMT",
+"num": 165,
+"name": "Putrid Pals",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 BG BG",
+"types": "Creature Human Ooze Mutant",
+"pt": "3/3",
+"text": "Deathtouch\nDisappear — This creature enters with two +1/+1 counters on it if a permanent left the battlefield under your control this turn.",
+"cmc": 4,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "TMT-167",
+"set": "TMT",
+"num": 167,
+"name": "Raph & Mikey, Troublemakers",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "5 RG RG",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "7/7",
+"text": "Trample, haste\nWhenever Raph & Mikey attack, reveal cards from the top of your library until you reveal a creature card. Put that card onto the battlefield tapped and attacking and the rest on the bottom of your library in a random order.",
+"cmc": 7,
+"colors": [
+"R",
+"G"
+]
+},
+{
+"id": "TMT-168",
+"set": "TMT",
+"num": 168,
+"name": "Slithering Cryptid",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 GU",
+"types": "Creature Fish Mutant",
+"pt": "2/3",
+"text": "When this creature enters, create a Mutagen token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.\")",
+"cmc": 3,
+"colors": [
+"U",
+"G"
+]
+},
+{
+"id": "TMT-170",
+"set": "TMT",
+"num": 170,
+"name": "Tainted Treats",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B G",
+"types": "Instant",
+"pt": "",
+"text": "Destroy target artifact or creature. If its mana value was 4 or less, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")",
+"cmc": 3,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "TMT-172",
+"set": "TMT",
+"num": 172,
+"name": "Chrome Dome",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2",
+"types": "Artifact Creature Robot Ninja",
+"pt": "1/3",
+"text": "Other artifact creatures you control get +1/+0.\n{5}: Create a token that's a copy of another target artifact you control. That token gains haste. Sacrifice it at the beginning of the next end step.",
+"cmc": 2,
+"colors": []
+},
+{
+"id": "TMT-173",
+"set": "TMT",
+"num": 173,
+"name": "Everything Pizza",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2",
+"types": "Artifact Food",
+"pt": "",
+"text": "When this artifact enters, search your library for a basic land card, reveal it, put it into your hand, then shuffle.\n{2}{W}{U}{B}{R}{G}, {T}, Sacrifice this artifact: Target player gains 3 life and draws a card. Each of your opponents discards a card. This artifact deals 3 damage to any target. Put three +1/+1 counters on up to one target creature.",
+"cmc": 2,
+"colors": []
+},
+{
+"id": "TMT-174",
+"set": "TMT",
+"num": 174,
+"name": "Henchbots",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4",
+"types": "Artifact Creature Robot",
+"pt": "2/3",
+"text": "When this creature enters, exile target tapped creature an opponent controls until this creature leaves the battlefield.",
+"cmc": 4,
+"colors": []
+},
+{
+"id": "TMT-176",
+"set": "TMT",
+"num": 176,
+"name": "Omni-Cheese Pizza",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2",
+"types": "Artifact Food",
+"pt": "",
+"text": "When this artifact enters, draw a card.\n{1}, {T}, Sacrifice this artifact: Add one mana of any color.\n{2}, {T}, Sacrifice this artifact: You gain 3 life.",
+"cmc": 2,
+"colors": []
+},
+{
+"id": "TMT-178",
+"set": "TMT",
+"num": 178,
+"name": "Skateboard",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "When this Equipment enters, tap target permanent.\nEquipped creature gets +1/+0 and has haste.\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+"cmc": 1,
+"colors": []
+},
+{
+"id": "TMT-179",
+"set": "TMT",
+"num": 179,
+"name": "Technodrome",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "2",
+"types": "Artifact Creature Construct",
+"pt": "3/3",
+"text": "Reach, trample\nThis creature can't attack or block unless its power is 6 or greater.\n{T}, Sacrifice another artifact: Draw a card. Put a +1/+1 counter on this creature.",
+"cmc": 2,
+"colors": []
+},
+{
+"id": "TMT-180",
+"set": "TMT",
+"num": 180,
+"name": "Turtle Blimp",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "5",
+"types": "Artifact Vehicle",
+"pt": "3/4",
+"text": "Flying\nWhen this Vehicle enters, create a 2/2 red Mutant creature token.\nCrew 2 (Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)",
+"cmc": 5,
+"colors": []
+},
+{
+"id": "TMT-183",
+"set": "TMT",
+"num": 183,
+"name": "Dimension X",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {R} or {W}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-184",
+"set": "TMT",
+"num": 184,
+"name": "Escape Tunnel",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "{T}, Sacrifice Escape Tunnel: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.\n{T}, Sacrifice Escape Tunnel: Target creature with power 2 or less can't be blocked this turn.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-186",
+"set": "TMT",
+"num": 186,
+"name": "Illegitimate Business",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {B} or {G}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-187",
+"set": "TMT",
+"num": 187,
+"name": "Mutant Town",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {G} or {U}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-188",
+"set": "TMT",
+"num": 188,
+"name": "Northampton Farm",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "{T}: Add {C}.\n{1}, {T}: Exile target creature you own.\n{2}, {T}, Sacrifice this land: Return a creature card exiled with this land to the battlefield under your control. Return each other card exiled with this land to its owner's hand.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-189",
+"set": "TMT",
+"num": 189,
+"name": "TCRI Building",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {U} or {R}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-19",
+"set": "TMT",
+"num": 19,
+"name": "Lita, Little Orphan Amphibian",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "2/1",
+"text": "Alliance — Whenever another creature you control enters, choose one that hasn't been chosen this turn —\n• Put a +1/+1 counter on Lita.\n• Create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\n• Scry 1.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-190",
+"set": "TMT",
+"num": 190,
+"name": "Turtle Lair",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a Ninja or Turtle spell.\n{3}, {T}: Target Ninja or Turtle can't be blocked this turn.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-191",
+"set": "TMT",
+"num": 191,
+"name": "Plains",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Plains",
+"pt": "",
+"text": "({T}: Add {W}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-192",
+"set": "TMT",
+"num": 192,
+"name": "Island",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Island",
+"pt": "",
+"text": "({T}: Add {U}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-193",
+"set": "TMT",
+"num": 193,
+"name": "Swamp",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Swamp",
+"pt": "",
+"text": "({T}: Add {B}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-194",
+"set": "TMT",
+"num": 194,
+"name": "Mountain",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Mountain",
+"pt": "",
+"text": "({T}: Add {R}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-195",
+"set": "TMT",
+"num": 195,
+"name": "Forest",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Forest",
+"pt": "",
+"text": "({T}: Add {G}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-20",
+"set": "TMT",
+"num": 20,
+"name": "Make Your Move",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Instant",
+"pt": "",
+"text": "Destroy target artifact, enchantment, or creature with power 4 or greater.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-202",
+"set": "TMT",
+"num": 202,
+"name": "Renet, Temporal Apprentice",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U U",
+"types": "Legendary Creature Human Wizard",
+"pt": "4/3",
+"text": "Flash\nWhen Renet enters, return each other nonland permanent that entered this turn to its owner's hand.",
+"cmc": 5,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-204",
+"set": "TMT",
+"num": 204,
+"name": "Bebop & Rocksteady",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 BG BG",
+"types": "Legendary Creature Boar Rhino Mutant",
+"pt": "7/5",
+"text": "Whenever Bebop & Rocksteady attack or block, sacrifice a permanent unless you discard a card.",
+"cmc": 3,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "TMT-21",
+"set": "TMT",
+"num": 21,
+"name": "Mighty Mutanimals",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W W",
+"types": "Creature Mutant Rebel",
+"pt": "2/1",
+"text": "When this creature enters, create a 2/2 red Mutant creature token.\nAlliance — Whenever another creature you control enters, put a +1/+1 counter on target creature you control.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-22",
+"set": "TMT",
+"num": 22,
+"name": "Prehistoric Pet",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Creature Dinosaur Ninja",
+"pt": "1/2",
+"text": "This creature can't be blocked by creatures with greater power.\n{1}{W}, {T}: Return another target creature you control to its owner's hand. Activate only during your turn.",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-23",
+"set": "TMT",
+"num": 23,
+"name": "Quintessential Katana",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "Equipped creature gets +1/+1 and has \"Whenever this creature deals combat damage, untap it and you gain 2 life.\"\nWhenever a Ninja you control enters, you may attach this Equipment to it.\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-234",
+"set": "TMT",
+"num": 234,
+"name": "Broadcast Takeover",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R R R",
+"types": "Sorcery",
+"pt": "",
+"text": "Gain control of all artifacts your opponents control until end of turn. Untap them. They gain haste until end of turn.",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-239",
+"set": "TMT",
+"num": 239,
+"name": "Michelangelo's Technique",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "4 G",
+"types": "Sorcery",
+"pt": "",
+"text": "Sneak {3}{G} (You may cast this spell for {3}{G} if you also return an unblocked attacker you control to hand during the declare blockers step.)\nLook at the top eight cards of your library. Put up to two creature cards with total mana value 6 or less from among them onto the battlefield and the rest on the bottom of your library in a random order.",
+"cmc": 5,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-240",
+"set": "TMT",
+"num": 240,
+"name": "New Generation's Technique",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Sorcery",
+"pt": "",
+"text": "Sneak {2}{G}\nSearch your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle.",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-28",
+"set": "TMT",
+"num": 28,
+"name": "Uneasy Alliance",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Enchantment Aura",
+"pt": "",
+"text": "Enchant creature\nEnchanted creature can't attack or block.\n{5}, Sacrifice this Aura: Exile enchanted creature. You create a 1/1 black Ninja creature token. Activate only as a sorcery.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-29",
+"set": "TMT",
+"num": 29,
+"name": "April O'Neil, Hacktivist",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Legendary Creature Human Scientist",
+"pt": "1/5",
+"text": "At the beginning of your end step, draw a card for each card type among spells you've cast this turn.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-3",
+"set": "TMT",
+"num": 3,
+"name": "April O'Neil, Kunoichi Trainee",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Legendary Creature Human Ninja",
+"pt": "2/2",
+"text": "When April O'Neil enters, scry 2. (Look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)\nApril O'Neil can't be blocked by creatures with power 3 or greater.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-30",
+"set": "TMT",
+"num": 30,
+"name": "April, Reporter of the Weird",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Legendary Creature Human Detective",
+"pt": "2/2",
+"text": "Whenever April deals combat damage to a player, draw that many cards, then discard a card.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-31",
+"set": "TMT",
+"num": 31,
+"name": "Bespoke Bō",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "",
+"pt": "",
+"text": "",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TMT-32",
+"set": "TMT",
+"num": 32,
+"name": "Buzz Bots",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Artifact Creature Robot Insect",
+"pt": "1/1",
+"text": "Flying, vigilance\nWhen this creature dies, draw a card.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-34",
+"set": "TMT",
+"num": 34,
+"name": "Does Machines",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Enchantment Class",
+"pt": "",
+"text": "(Gain the next level as a sorcery to add its ability.)\nWhen this Class enters, mill two cards, draw two cards, then discard two cards.\n{1}{U}: Level 2\nWhen this Class becomes level 2, return up to two target artifact cards from your graveyard to your hand.\n{4}{U}: Level 3\nAt the beginning of combat on your turn, put three +1/+1 counters on target artifact you control. If it isn't a creature, it becomes a 0/0 Robot creature in addition to its other types.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-35",
+"set": "TMT",
+"num": 35,
+"name": "Donatello, Gadget Master",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "3/2",
+"text": "Sneak {1}{U} (You may cast this spell for {1}{U} if you also return an unblocked attacker you control to hand during the declare blockers step. He enters tapped and attacking.)\nWhenever Donatello deals combat damage to a player, create a token that's a copy of target artifact you control.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-38",
+"set": "TMT",
+"num": 38,
+"name": "Donatello, Way with Machines",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "1/2",
+"text": "Flying\nWhenever an artifact you control enters, put a +1/+1 counter on Donatello.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-39",
+"set": "TMT",
+"num": 39,
+"name": "Donatello's Technique",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Sorcery",
+"pt": "",
+"text": "Sneak {U} (You may cast this spell for {U} if you also return an unblocked attacker you control to hand during the declare blockers step.)\nDraw two cards.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-4",
+"set": "TMT",
+"num": 4,
+"name": "Dimensional Exile",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Enchantment Aura",
+"pt": "",
+"text": "Enchant basic land you control\nWhen this Aura enters, exile target creature an opponent controls until this Aura leaves the battlefield.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-41",
+"set": "TMT",
+"num": 41,
+"name": "Kitsune, Dragon's Daughter",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "4 U U",
+"types": "Legendary Creature Fox Warlock Avatar",
+"pt": "6/6",
+"text": "Vigilance\nWhenever Kitsune enters or deals combat damage to a player, you may exchange control of two other target creatures controlled by different players.",
+"cmc": 6,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-44",
+"set": "TMT",
+"num": 44,
+"name": "Metalhead",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 U",
+"types": "Legendary Artifact Creature Robot Turtle",
+"pt": "4/4",
+"text": "When Metalhead enters, return up to one other target artifact or creature to its owner's hand.\n{R}, Sacrifice another artifact: Put a +1/+1 counter on Metalhead. He gains menace and haste until end of turn.",
+"cmc": 5,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-45",
+"set": "TMT",
+"num": 45,
+"name": "Mind Transfer Protocol",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Instant",
+"pt": "",
+"text": "Until end of turn, target artifact or creature becomes an artifact creature with base power and toughness 4/5.\nDraw a card.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-46",
+"set": "TMT",
+"num": 46,
+"name": "Mondo Gecko",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U U",
+"types": "Legendary Creature Lizard Mutant",
+"pt": "2/3",
+"text": "{1}, Discard a card: Until end of turn, Mondo Gecko becomes the color of your choice and gains hexproof from that color.\nWhenever Mondo Gecko deals combat damage to a player, draw a card for each color among permanents you control.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-47",
+"set": "TMT",
+"num": 47,
+"name": "Negate",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Instant",
+"pt": "",
+"text": "Counter target noncreature spell.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-48",
+"set": "TMT",
+"num": 48,
+"name": "Ooze Spill",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U U",
+"types": "Instant",
+"pt": "",
+"text": "Counter target spell. Create a Mutagen token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.\")",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-49",
+"set": "TMT",
+"num": 49,
+"name": "Ray Fillet, Man Ray",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Legendary Creature Fish Mutant",
+"pt": "3/3",
+"text": "Flying\nWhen Ray Fillet enters, create a Mutagen token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.\")\n{2}, Remove a +1/+1 counter from a creature you control: Draw a card.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-5",
+"set": "TMT",
+"num": 5,
+"name": "East Wind Avatar",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Creature Bird Spirit Avatar",
+"pt": "2/4",
+"text": "Flying, vigilance\nAlliance — Whenever another creature you control enters, this creature gets +1/+0 until end of turn.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-50",
+"set": "TMT",
+"num": 50,
+"name": "Renet, Temporal Apprentice",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U U",
+"types": "Legendary Creature Human Wizard",
+"pt": "4/3",
+"text": "Flash\nWhen Renet enters, return each other nonland permanent that entered this turn to its owner's hand.",
+"cmc": 5,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-51",
+"set": "TMT",
+"num": 51,
+"name": "Retro-Mutation",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Enchantment Aura",
+"pt": "",
+"text": "Flash\nEnchant creature\nEnchanted creature is a Turtle with base power and toughness 0/1. It can't attack and loses all abilities. (It also loses all other creature types.)",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-52",
+"set": "TMT",
+"num": 52,
+"name": "Return to the Sewers",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Instant",
+"pt": "",
+"text": "Target creature's owner puts it on their choice of the top or bottom of their library. You create a Mutagen token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.\")",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-53",
+"set": "TMT",
+"num": 53,
+"name": "Sewer-veillance Cam",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "U",
+"types": "Artifact",
+"pt": "",
+"text": "Flash\nWhen this artifact enters or leaves the battlefield, you may tap or untap target creature.\n{3}{U}, Sacrifice this artifact: Draw two cards.",
+"cmc": 1,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-54",
+"set": "TMT",
+"num": 54,
+"name": "Stockman, Mad Fly-entist",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 U",
+"types": "Legendary Creature Insect Mutant Scientist",
+"pt": "3/4",
+"text": "Flying\nWhen Stockman enters, draw a card, then discard a card.\nIslandcycling {2} ({2}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)",
+"cmc": 5,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-55",
+"set": "TMT",
+"num": 55,
+"name": "Turtles in Time",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "5 U U",
+"types": "Sorcery",
+"pt": "",
+"text": "Return all creatures to their owners' hands. Each player may shuffle their hand and graveyard into their library, then each player who does draws seven cards.\nExile Turtles in Time.",
+"cmc": 7,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-56",
+"set": "TMT",
+"num": 56,
+"name": "Utrom Scientists",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Artifact Creature Utrom Robot Scientist",
+"pt": "2/2",
+"text": "When this creature enters, tap up to one target creature and put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-57",
+"set": "TMT",
+"num": 57,
+"name": "Anchovy & Banana Pizza",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B B",
+"types": "Artifact Food",
+"pt": "",
+"text": "When this artifact enters, destroy target creature.\n{2}, {T}, Sacrifice this artifact: You gain 3 life.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-6",
+"set": "TMT",
+"num": 6,
+"name": "Featherbrained Filcher",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Creature Bird Mutant",
+"pt": "0/2",
+"text": "Flying\nWhen this creature leaves the battlefield, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-61",
+"set": "TMT",
+"num": 61,
+"name": "Death in the Family",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Instant",
+"pt": "",
+"text": "Exile target creature with mana value 3 or less.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-62",
+"set": "TMT",
+"num": 62,
+"name": "Dream Beavers",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Creature Beaver Nightmare",
+"pt": "1/1",
+"text": "Flying\nWhen this creature enters, each opponent loses 1 life and you gain 1 life. Scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-63",
+"set": "TMT",
+"num": 63,
+"name": "Foot Mystic",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Creature Human Ninja Warlock",
+"pt": "2/4",
+"text": "Lifelink\nDisappear — When this creature enters, if a permanent left the battlefield under your control this turn, create a 1/1 black Ninja creature token.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-64",
+"set": "TMT",
+"num": 64,
+"name": "Insectoid Exterminator",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Creature Insect Mutant",
+"pt": "2/2",
+"text": "Flying\nDisappear — At the beginning of your end step, if a permanent left the battlefield under your control this turn, scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-65",
+"set": "TMT",
+"num": 65,
+"name": "Lord Dregg, Insect Invader",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Legendary Creature Insect Warrior",
+"pt": "3/2",
+"text": "Flying\nDisappear — At the beginning of your end step, if a permanent left the battlefield under your control this turn, create a 1/1 black Insect Warrior creature token with flying.\n{3}{G}, Sacrifice a token: Draw a card.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-67",
+"set": "TMT",
+"num": 67,
+"name": "Ninja Teen",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Enchantment Class",
+"pt": "",
+"text": "(Gain the next level as a sorcery to add its ability.)\nWhenever a creature you control leaves the battlefield, each opponent loses 1 life.\n{1}{B}: Level 2\nCreatures you control get +1/+0 and have menace.\n{B}: Level 3\nCreature cards in your graveyard have sneak {3}{B}.\nYou may cast creature spells from your graveyard using their sneak abilities.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-68",
+"set": "TMT",
+"num": 68,
+"name": "Oroku Saki, Shredder Rising",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Legendary Creature Human Ninja",
+"pt": "3/1",
+"text": "Sneak {1}{B} (You may cast this spell for {1}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. He enters tapped and attacking.)\nWhenever Oroku Saki deals combat damage to a player, you draw a card and lose 1 life.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-7",
+"set": "TMT",
+"num": 7,
+"name": "Grounded for Life",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 W",
+"types": "Instant",
+"pt": "",
+"text": "This spell costs {3} less to cast if it targets a tapped creature.\nDestroy target creature.",
+"cmc": 5,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-70",
+"set": "TMT",
+"num": 70,
+"name": "Paramecia Coloniex",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Zombie Worm",
+"pt": "2/2",
+"text": "When this creature enters, mill three cards. (Put the top three cards of your library into your graveyard.)\nWhen this creature dies, you may exile it. When you do, put target creature card from your graveyard on top of your library.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-71",
+"set": "TMT",
+"num": 71,
+"name": "Rat King, Verminister",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Legendary Creature Rat Avatar",
+"pt": "1/1",
+"text": "Disappear — At the beginning of your end step, if a permanent left the battlefield under your control this turn, create a 1/1 black Rat creature token and put a +1/+1 counter on Rat King.\n{T}, Sacrifice three Rats: Return target creature card and all other cards with the same name as that card from your graveyard to the battlefield tapped.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-73",
+"set": "TMT",
+"num": 73,
+"name": "Shark Shredder, Killer Clone",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B B",
+"types": "Legendary Creature Shark Octopus Ninja",
+"pt": "4/4",
+"text": "Sneak {3}{B}{B}\nFirst strike\nWhenever Shark Shredder deals combat damage to a player, put up to one target creature card from that player's graveyard onto the battlefield under your control. It enters tapped and attacking that player.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-75",
+"set": "TMT",
+"num": 75,
+"name": "Shredder's Armor",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "Equipped creature gets +2/+1.\nWhen this Equipment enters, attach it to target creature you control.\nEquip—Sacrifice another nonland permanent. Activate only once each turn.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-76",
+"set": "TMT",
+"num": 76,
+"name": "Shredder's Revenge",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose one —\n• Target player discards two cards.\n• Target player draws two cards and loses 2 life.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-78",
+"set": "TMT",
+"num": 78,
+"name": "South Wind Avatar",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Creature Snake Spirit Avatar",
+"pt": "3/4",
+"text": "Deathtouch\nWhenever another creature you control dies, you gain life equal to its toughness.\nWhenever you gain life, each opponent loses 1 life.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-79",
+"set": "TMT",
+"num": 79,
+"name": "Splinter, Hamato Yoshi",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Legendary Creature Mutant Ninja Rat",
+"pt": "1/3",
+"text": "Sneak {B} (You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)\nMenace (This creature can't be blocked except by two or more creatures.)\nOther Ninjas you control get +1/+1.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-8",
+"set": "TMT",
+"num": 8,
+"name": "Hamato Guardian Stance",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Instant",
+"pt": "",
+"text": "Target creature gets +1/+3 and gains flying until end of turn. Scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-81",
+"set": "TMT",
+"num": 81,
+"name": "Squirrelanoids",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Creature Squirrel Mutant",
+"pt": "1/1",
+"text": "Deathtouch",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-82",
+"set": "TMT",
+"num": 82,
+"name": "Stomped by the Foot",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Instant",
+"pt": "",
+"text": "Kicker—Sacrifice an artifact or creature. (You may sacrifice an artifact or creature in addition to any other costs as you cast this spell.)\nTarget creature gets -2/-2 until end of turn. If this spell was kicked, that creature gets -5/-5 until end of turn instead.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-84",
+"set": "TMT",
+"num": 84,
+"name": "Tunnel Rats",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Rat",
+"pt": "2/2",
+"text": "{4}{B}: Return this card from your graveyard to the battlefield tapped.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-85",
+"set": "TMT",
+"num": 85,
+"name": "Bot Bashing Time",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Sorcery",
+"pt": "",
+"text": "Bot Bashing Time deals 6 damage to target creature. If that creature would die this turn, exile it instead.",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-87",
+"set": "TMT",
+"num": 87,
+"name": "Casey Jones, Jury-Rig Justiciar",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Legendary Creature Human Berserker",
+"pt": "2/1",
+"text": "Haste\nWhen Casey Jones enters, look at the top four cards of your library. You may reveal an artifact card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-89",
+"set": "TMT",
+"num": 89,
+"name": "Cool but Rude",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Enchantment Class",
+"pt": "",
+"text": "(Gain the next level as a sorcery to add its ability.)\nWhenever you attack, you may discard a card. If you do, draw a card.\n{1}{R}: Level 2\nWhenever you discard a card, this Class deals 2 damage to each opponent.\n{1}{R}: Level 3\nWhen this Class becomes level 3, search your library for a card, put it into your hand, shuffle, then discard a card at random.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-9",
+"set": "TMT",
+"num": 9,
+"name": "High-Flying Ace",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Creature Bird Mutant",
+"pt": "2/3",
+"text": "Flying\n{3}{W}: Target creature without flying gains flying until end of turn. Activate only as a sorcery.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-90",
+"set": "TMT",
+"num": 90,
+"name": "General Traag, Heart of Stone",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R R",
+"types": "Legendary Artifact Creature Elemental Soldier",
+"pt": "4/3",
+"text": "Trample\nWhen General Traag enters, you may sacrifice another artifact. When you do, General Traag deals 4 damage to target creature.",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-91",
+"set": "TMT",
+"num": 91,
+"name": "Hard-Won Jitte",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "Equipped creature has double strike.\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-98",
+"set": "TMT",
+"num": 98,
+"name": "Null Group Biological Assets",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Creature Mutant Mercenary",
+"pt": "3/1",
+"text": "During your turn, this creature has first strike.\nWhenever this creature attacks, you may discard a card. If you do, draw a card.",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-309",
+"set": "TRK",
+"num": 309,
+"name": "Swamp",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Swamp",
+"pt": "",
+"text": "({T}: Add {B}.)",
+"cmc": 0,
+"colors": []
 }
 ]
