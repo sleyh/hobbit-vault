@@ -10566,5 +10566,412 @@
 "text": "({T}: Add {B}.)",
 "cmc": 0,
 "colors": []
+},
+{
+"id": "BLB-123",
+"set": "BLB",
+"num": 123,
+"name": "Alania's Pathmaker",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Creature Otter Wizard",
+"pt": "4/2",
+"text": "When Alania's Pathmaker enters, exile the top card of your library. Until the end of your next turn, you may play that card.",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-128",
+"set": "BLB",
+"num": 128,
+"name": "Brazen Collector",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Raccoon Rogue",
+"pt": "2/1",
+"text": "First strike\nWhenever Brazen Collector attacks, add {R}. Until end of turn, you don't lose this mana as steps and phases end.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-131",
+"set": "BLB",
+"num": 131,
+"name": "Coruscation Mage",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Otter Wizard",
+"pt": "2/2",
+"text": "Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)\nWhenever you cast a noncreature spell, this creature deals 1 damage to each opponent.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-132",
+"set": "BLB",
+"num": 132,
+"name": "Dragonhawk, Fate's Tempest",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R R",
+"types": "Legendary Creature Bird Dragon",
+"pt": "5/5",
+"text": "Flying\nWhenever Dragonhawk enters or attacks, exile the top X cards of your library, where X is the number of creatures you control with power 4 or greater. You may play those cards until your next end step. At the beginning of your next end step, Dragonhawk deals 2 damage to each opponent for each of those cards that are still exiled.",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-136",
+"set": "BLB",
+"num": 136,
+"name": "Frilled Sparkshooter",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Creature Lizard Archer",
+"pt": "3/3",
+"text": "Menace, reach\nFrilled Sparkshooter enters with a +1/+1 counter on it if an opponent lost life this turn.",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-141",
+"set": "BLB",
+"num": 141,
+"name": "Hoarder's Overflow",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Enchantment",
+"pt": "",
+"text": "When Hoarder's Overflow enters and whenever you expend 4, put a stash counter on it. (You expend 4 as you spend your fourth total mana to cast spells during a turn.)\n{1}{R}, Sacrifice Hoarder's Overflow: Discard your hand, then draw cards equal to the number of stash counters on Hoarder's Overflow.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-147",
+"set": "BLB",
+"num": 147,
+"name": "Rabid Gnaw",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Instant",
+"pt": "",
+"text": "Target creature you control gets +1/+0 until end of turn. Then it deals damage equal to its power to target creature you don't control.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-148",
+"set": "BLB",
+"num": 148,
+"name": "Raccoon Rallier",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Raccoon Bard",
+"pt": "2/2",
+"text": "{T}: Target creature you control gains haste until end of turn. Activate only as a sorcery.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-149",
+"set": "BLB",
+"num": 149,
+"name": "Reptilian Recruiter",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R R",
+"types": "Creature Lizard Warrior",
+"pt": "4/2",
+"text": "Trample\nWhen Reptilian Recruiter enters, choose target creature. If that creature's power is 2 or less or if you control another Lizard, gain control of that creature until end of turn, untap it, and it gains haste until end of turn.",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-150",
+"set": "BLB",
+"num": 150,
+"name": "Roughshod Duo",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Creature Mouse Raccoon",
+"pt": "3/2",
+"text": "Trample\nWhenever you expend 4, target creature you control gets +1/+1 and gains trample until end of turn. (You expend 4 as you spend your fourth total mana to cast spells during a turn.)",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-151",
+"set": "BLB",
+"num": 151,
+"name": "Sazacap's Brew",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Instant",
+"pt": "",
+"text": "Gift a tapped Fish (You may promise an opponent a gift as you cast this spell. If you do, they create a tapped 1/1 blue Fish creature token before its other effects.)\nAs an additional cost to cast this spell, discard a card.\nTarget player draws two cards. If the gift was promised, target creature you control gets +2/+0 until end of turn.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-153",
+"set": "BLB",
+"num": 153,
+"name": "Steampath Charger",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Lizard Warlock",
+"pt": "2/1",
+"text": "Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)\nWhen this creature dies, it deals 1 damage to target player.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-161",
+"set": "BLB",
+"num": 161,
+"name": "Whiskerquill Scribe",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Mouse Citizen",
+"pt": "2/2",
+"text": "Valiant — Whenever Whiskerquill Scribe becomes the target of a spell or ability you control for the first time each turn, you may discard a card. If you do, draw a card.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-234",
+"set": "BLB",
+"num": 234,
+"name": "Stormcatch Mentor",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "U R",
+"types": "Creature Otter Wizard",
+"pt": "1/1",
+"text": "Haste\nProwess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nInstant and sorcery spells you cast cost {1} less to cast.",
+"cmc": 2,
+"colors": [
+"U",
+"R"
+]
+},
+{
+"id": "BLB-249",
+"set": "BLB",
+"num": 249,
+"name": "Starforged Sword",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "Gift a tapped Fish (You may promise an opponent a gift as you cast this spell. If you do, when it enters, they create a tapped 1/1 blue Fish creature token.)\nWhen Starforged Sword enters, if the gift was promised, attach Starforged Sword to target creature you control.\nEquipped creature gets +3/+3 and loses flying.\nEquip {3}",
+"cmc": 4,
+"colors": []
+},
+{
+"id": "BLB-46",
+"set": "BLB",
+"num": 46,
+"name": "Dire Downdraft",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Instant",
+"pt": "",
+"text": "This spell costs {1} less to cast if it targets an attacking or tapped creature.\nTarget creature's owner puts it on the top or bottom of their library.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "BLB-49",
+"set": "BLB",
+"num": 49,
+"name": "Eluge, the Shoreless Sea",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U U U",
+"types": "Legendary Creature Elemental Fish",
+"pt": "*/*",
+"text": "Eluge's power and toughness are each equal to the number of Islands you control.\nWhenever Eluge enters or attacks, put a flood counter on target land. It's an Island in addition to its other types for as long as it has a flood counter on it.\nThe first instant or sorcery spell you cast each turn costs {U} (or {1}) less to cast for each land you control with a flood counter on it.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "BLB-50",
+"set": "BLB",
+"num": 50,
+"name": "Finch Formation",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Creature Bird Scout",
+"pt": "2/2",
+"text": "Offspring {3} (You may pay an additional {3} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)\nFlying\nWhen this creature enters, target creature you control gains flying until end of turn.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "BLB-52",
+"set": "BLB",
+"num": 52,
+"name": "Into the Flood Maw",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "U",
+"types": "Instant",
+"pt": "",
+"text": "Gift a tapped Fish (You may promise an opponent a gift as you cast this spell. If you do, they create a tapped 1/1 blue Fish creature token before its other effects.)\nReturn target creature an opponent controls to its owner's hand. If the gift was promised, instead return target nonland permanent an opponent controls to its owner's hand.",
+"cmc": 1,
+"colors": [
+"U"
+]
+},
+{
+"id": "BLB-61",
+"set": "BLB",
+"num": 61,
+"name": "Mockingbird",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "X U",
+"types": "Creature Bird Bard",
+"pt": "1/1",
+"text": "Flying\nYou may have Mockingbird enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amount of mana spent to cast Mockingbird, except it's a Bird in addition to its other types and it has flying.",
+"cmc": 1,
+"colors": [
+"U"
+]
+},
+{
+"id": "BLB-67",
+"set": "BLB",
+"num": 67,
+"name": "Run Away Together",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Instant",
+"pt": "",
+"text": "Choose two target creatures controlled by different players. Return those creatures to their owners' hands.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "BLB-69",
+"set": "BLB",
+"num": 69,
+"name": "Shore Up",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "U",
+"types": "Instant",
+"pt": "",
+"text": "Target creature you control gets +1/+1 and gains hexproof until end of turn. Untap it. (It can't be the target of spells or abilities your opponents control.)",
+"cmc": 1,
+"colors": [
+"U"
+]
+},
+{
+"id": "BLB-71",
+"set": "BLB",
+"num": 71,
+"name": "Skyskipper Duo",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 U",
+"types": "Creature Bird Frog",
+"pt": "3/3",
+"text": "Flying\nWhen Skyskipper Duo enters, exile up to one other target creature you control. Return it to the battlefield under its owner's control at the beginning of the next end step.",
+"cmc": 5,
+"colors": [
+"U"
+]
+},
+{
+"id": "BLB-80",
+"set": "BLB",
+"num": 80,
+"name": "Waterspout Warden",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Creature Frog Soldier",
+"pt": "3/2",
+"text": "Whenever Waterspout Warden attacks, if another creature entered the battlefield under your control this turn, Waterspout Warden gains flying until end of turn.",
+"cmc": 3,
+"colors": [
+"U"
+]
 }
 ]
