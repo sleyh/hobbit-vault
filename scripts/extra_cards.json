@@ -10973,5 +10973,359 @@
 "colors": [
 "U"
 ]
+},
+{
+"id": "BLB-102",
+"set": "BLB",
+"num": 102,
+"name": "Nocturnal Hunger",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Instant",
+"pt": "",
+"text": "Gift a Food (You may promise an opponent a gift as you cast this spell. If you do, they create a Food token before its other effects. It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\nDestroy target creature. If the gift wasn't promised, you lose 2 life.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-104",
+"set": "BLB",
+"num": 104,
+"name": "Persistent Marshstalker",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Rat Berserker",
+"pt": "3/1",
+"text": "Persistent Marshstalker gets +1/+0 for each other Rat you control.\nThreshold — Whenever you attack with one or more Rats, if seven of more cards are in your graveyard, you may pay {2}{B}. If you do, return Persistent Marshstalker from your graveyard to the battlefield tapped and attacking.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-106",
+"set": "BLB",
+"num": 106,
+"name": "Ravine Raider",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Creature Lizard Rogue",
+"pt": "1/1",
+"text": "Menace (This creature can't be blocked except by two or more creatures.)\n{1}{B}: Ravine Raider gets +1/+1 until end of turn.",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-108",
+"set": "BLB",
+"num": 108,
+"name": "Ruthless Negotiation",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Sorcery",
+"pt": "",
+"text": "Target opponent exiles a card from their hand. If this spell was cast from a graveyard, draw a card.\nFlashback {4}{B} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-110",
+"set": "BLB",
+"num": 110,
+"name": "Scales of Shale",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Instant",
+"pt": "",
+"text": "Affinity for Lizards (This spell costs {1} less to cast for each Lizard you control.)\nTarget creature gets +2/+0 and gains lifelink and indestructible until end of turn.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-113",
+"set": "BLB",
+"num": 113,
+"name": "Sinister Monolith",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Artifact",
+"pt": "",
+"text": "At the beginning of combat on your turn, each opponent loses 1 life and you gain 1 life.\n{T}, Pay 2 life, Sacrifice Sinister Monolith: Draw two cards. Activate only as a sorcery.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-115",
+"set": "BLB",
+"num": 115,
+"name": "Starlit Soothsayer",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Creature Bat Cleric",
+"pt": "2/2",
+"text": "Flying\nAt the beginning of your end step, if you gained or lost life this turn, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-117",
+"set": "BLB",
+"num": 117,
+"name": "Thornplate Intimidator",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Creature Rat Rogue",
+"pt": "4/3",
+"text": "Offspring {3} (You may pay an additional {3} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)\nWhen this creature enters, target opponent loses 3 life unless they sacrifice a nonland permanent or discard a card.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-118",
+"set": "BLB",
+"num": 118,
+"name": "Thought-Stalker Warlock",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Creature Lizard Warlock",
+"pt": "2/2",
+"text": "Menace (This creature can't be blocked except by two or more creatures.)\nWhen Thought-Stalker Warlock enters, choose target opponent. If they lost life this turn, they reveal their hand, you choose a nonland card from it, and they discard that card. Otherwise, they discard a card.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-238",
+"set": "BLB",
+"num": 238,
+"name": "Vinereap Mentor",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "B G",
+"types": "Creature Squirrel Druid",
+"pt": "3/2",
+"text": "When Vinereap Mentor enters or dies, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")",
+"cmc": 2,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "BLB-257",
+"set": "BLB",
+"num": 257,
+"name": "Mudflat Village",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "{T}: Add {C}.\n{T}: Add {B}. Spend this mana only to cast a creature spell.\n{1}{B}, {T}, Sacrifice Mudflat Village: Return target Bat, Lizard, Rat, or Squirrel card from your graveyard to your hand.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "BLB-270",
+"set": "BLB",
+"num": 270,
+"name": "Swamp",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Swamp",
+"pt": "",
+"text": "({T}: Add {B}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "BLB-82",
+"set": "BLB",
+"num": 82,
+"name": "Agate-Blade Assassin",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Lizard Assassin",
+"pt": "1/3",
+"text": "Whenever Agate-Blade Assassin attacks, defending player loses 1 life and you gain 1 life.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-84",
+"set": "BLB",
+"num": 84,
+"name": "Bonebind Orator",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Squirrel Warlock Bard",
+"pt": "2/2",
+"text": "{3}{B}, Exile Bonebind Orator from your graveyard: Return another target creature card from your graveyard to your hand.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-85",
+"set": "BLB",
+"num": 85,
+"name": "Bonecache Overseer",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Creature Squirrel Warlock",
+"pt": "1/1",
+"text": "{T}, Pay 1 life: Draw a card. Activate only if three or more cards left your graveyard this turn or if you've sacrificed a Food this turn.",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-89",
+"set": "BLB",
+"num": 89,
+"name": "Daggerfang Duo",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Creature Rat Squirrel",
+"pt": "3/2",
+"text": "Deathtouch\nWhen Daggerfang Duo enters, you may mill two cards. (You may put the top two cards of your library into your graveyard.)",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-92",
+"set": "BLB",
+"num": 92,
+"name": "Downwind Ambusher",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Creature Skunk Assassin",
+"pt": "4/2",
+"text": "Flash\nWhen Downwind Ambusher enters, choose one —\n• Target creature an opponent controls gets -1/-1 until end of turn.\n• Destroy target creature an opponent controls that was dealt damage this turn.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-93",
+"set": "BLB",
+"num": 93,
+"name": "Early Winter",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 B",
+"types": "Instant",
+"pt": "",
+"text": "Choose one —\n• Exile target creature.\n• Target opponent exiles an enchantment they control.",
+"cmc": 5,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-96",
+"set": "BLB",
+"num": 96,
+"name": "Glidedive Duo",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 B",
+"types": "Creature Bat Lizard",
+"pt": "3/3",
+"text": "Flying\nWhen Glidedive Duo enters, each opponent loses 2 life and you gain 2 life.",
+"cmc": 5,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-98",
+"set": "BLB",
+"num": 98,
+"name": "Huskburster Swarm",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "7 B",
+"types": "Creature Elemental Insect",
+"pt": "6/6",
+"text": "This spell costs {1} less to cast for each creature card you own in exile and in your graveyard.\nMenace, deathtouch",
+"cmc": 8,
+"colors": [
+"B"
+]
+},
+{
+"id": "TLE-162",
+"set": "TLE",
+"num": 162,
+"name": "Diresight",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Sorcery",
+"pt": "",
+"text": "Surveil 2, then draw two cards. You lose 2 life. (To surveil 2, look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+"cmc": 3,
+"colors": [
+"B"
+]
 }
 ]
