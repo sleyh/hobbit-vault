@@ -753,7 +753,7 @@
   "spares": {}
  },
  "otters": {
-  "plan": "Spells and prowess. Cast cheap noncreature spells every turn so Bria, Tempest Angler and Kindlespark Duo grow and ping, burn their blockers and slip an unblockable attacker through.",
+  "plan": "Tempo with spells. Start with Stormcatch Mentor and Coruscation Mage, cast cheap spells every turn to grow and ping, clear blockers with Flame Lash and Rabid Gnaw, and finish with Quaketusk Boar, Dragonhawk and Eluge.",
   "main": {
    "Bria, Riptide Rogue": {
     "role": "Gives your creatures prowess and makes one unblockable per spell.",
@@ -870,6 +870,70 @@
    "Heated Argument": {
     "role": "6 damage to a creature.",
     "play": "Your answer to their biggest creature."
+   },
+   "Stormcatch Mentor": {
+    "role": "1-mana 1/1 haste and prowess; your instants and sorceries cost 1 less.",
+    "play": "Turn-1 play; every spell after it is cheaper."
+   },
+   "Coruscation Mage": {
+    "role": "2/2 that pings the opponent for each noncreature spell; offspring copy.",
+    "play": "Pay offspring late to double the pings."
+   },
+   "Dragonhawk, Fate's Tempest": {
+    "role": "5-mana 5/5 flyer that exiles cards to play for each of your 4-power creatures.",
+    "play": "Play it with Quaketusk Boar or Junkblade Bruiser out for extra cards."
+   },
+   "Eluge, the Shoreless Sea": {
+    "role": "Fish as big as your Islands; makes your first spell each turn cheaper.",
+    "play": "Each attack turns another land into an Island, so it keeps growing."
+   },
+   "Mockingbird": {
+    "role": "Enters as a flying copy of a creature.",
+    "play": "Copy Quaketusk Boar or their best creature."
+   },
+   "Steampath Charger": {
+    "role": "2-mana 2/1 that pings a player when it dies; offspring copy.",
+    "play": "Early attacker; trade it happily."
+   },
+   "Into the Flood Maw": {
+    "role": "1-mana bounce of their creature.",
+    "play": "Clear a blocker for a big attack or tempo a token away."
+   },
+   "Dire Downdraft": {
+    "role": "Puts a creature on top or bottom of its owner's library.",
+    "play": "Cheaper against an attacker or tapped creature: cast it in combat."
+   },
+   "Alania's Pathmaker": {
+    "role": "4/2 that lets you play the top card of your library.",
+    "play": "Play it with mana to spare so you can use the card."
+   },
+   "Rabid Gnaw": {
+    "role": "Your creature gets +1/+0 and deals its power to their creature.",
+    "play": "Best with Quaketusk Boar or Junkblade Bruiser."
+   },
+   "Waterspout Warden": {
+    "role": "3/2 that flies when another creature entered this turn.",
+    "play": "Play a creature before combat, then attack in the air."
+   },
+   "Brazen Collector": {
+    "role": "2/1 first strike that adds R when it attacks.",
+    "play": "Use the mana for a spell after combat."
+   },
+   "Roughshod Duo": {
+    "role": "3/2 trampler that pumps a creature when you spend 4 mana in a turn.",
+    "play": "Cast two spells in one turn for the pump."
+   },
+   "Sazacap's Brew": {
+    "role": "Discard a card, draw two, and pump a creature.",
+    "play": "Discard extra lands late."
+   },
+   "Whiskerquill Scribe": {
+    "role": "2/2 that loots when you target it.",
+    "play": "Target it with Rabid Gnaw or Sazacap's Brew."
+   },
+   "Frilled Sparkshooter": {
+    "role": "3/3 menace and reach, 4/4 if the opponent lost life this turn.",
+    "play": "Play it after attacking or pinging."
    }
   },
   "spares": {}

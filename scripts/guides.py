@@ -11,7 +11,7 @@ PLANS = {
     'elves': "Ramp and Landfall. Play extra lands every turn, let each land drop grow your Elves and make tokens, then finish with big Landfall turns. A turn-1 Elvish Mystic puts you a full turn ahead.",
     'rabbits': "Go wide. Flood the board with Rabbits and tokens, draw cards off every token with Caretaker's Talent, then pump the whole team and attack.",
     'allies': "Go wide with Allies. Almost every creature is an Ally, and each new one triggers the others: Haru turns a land into an attacker, Avatar Enthusiasts and Earth King's Lieutenant grow, White Lotus Reinforcements and Suki pump the team. Flood the board by turn 4, then attack together; Rocky Rebuke, Path to Redemption and Razor Rings clear the one blocker in the way.",
-    'otters': "Spells and prowess. Cast cheap noncreature spells every turn so Bria, Tempest Angler and Kindlespark Duo grow and ping, burn their blockers and slip an unblockable attacker through.",
+    'otters': "Tempo with spells. Start with Stormcatch Mentor and Coruscation Mage, cast cheap spells every turn to grow and ping, clear blockers with Flame Lash and Rabid Gnaw, and finish with Quaketusk Boar, Dragonhawk and Eluge.",
 }
 
 G = {
@@ -323,6 +323,22 @@ G['otters'] = {'main': {
   "Slash, Reptile Rampager": ("5-mana 7/5 that pings the opponent for 2 per creature you add.", "Your finisher; play creatures after it."),
   "Visionary's Dance": ("Two 3/3 flyers, or cycle it early.", "Cycle it for 2 if you need a land; cast it late."),
   "Heated Argument": ("6 damage to a creature.", "Your answer to their biggest creature."),
+  "Stormcatch Mentor": ("1-mana 1/1 haste and prowess; your instants and sorceries cost 1 less.", "Turn-1 play; every spell after it is cheaper."),
+  "Coruscation Mage": ("2/2 that pings the opponent for each noncreature spell; offspring copy.", "Pay offspring late to double the pings."),
+  "Dragonhawk, Fate's Tempest": ("5-mana 5/5 flyer that exiles cards to play for each of your 4-power creatures.", "Play it with Quaketusk Boar or Junkblade Bruiser out for extra cards."),
+  "Eluge, the Shoreless Sea": ("Fish as big as your Islands; makes your first spell each turn cheaper.", "Each attack turns another land into an Island, so it keeps growing."),
+  "Mockingbird": ("Enters as a flying copy of a creature.", "Copy Quaketusk Boar or their best creature."),
+  "Steampath Charger": ("2-mana 2/1 that pings a player when it dies; offspring copy.", "Early attacker; trade it happily."),
+  "Into the Flood Maw": ("1-mana bounce of their creature.", "Clear a blocker for a big attack or tempo a token away."),
+  "Dire Downdraft": ("Puts a creature on top or bottom of its owner's library.", "Cheaper against an attacker or tapped creature: cast it in combat."),
+  "Alania's Pathmaker": ("4/2 that lets you play the top card of your library.", "Play it with mana to spare so you can use the card."),
+  "Rabid Gnaw": ("Your creature gets +1/+0 and deals its power to their creature.", "Best with Quaketusk Boar or Junkblade Bruiser."),
+  "Waterspout Warden": ("3/2 that flies when another creature entered this turn.", "Play a creature before combat, then attack in the air."),
+  "Brazen Collector": ("2/1 first strike that adds R when it attacks.", "Use the mana for a spell after combat."),
+  "Roughshod Duo": ("3/2 trampler that pumps a creature when you spend 4 mana in a turn.", "Cast two spells in one turn for the pump."),
+  "Sazacap's Brew": ("Discard a card, draw two, and pump a creature.", "Discard extra lands late."),
+  "Whiskerquill Scribe": ("2/2 that loots when you target it.", "Target it with Rabid Gnaw or Sazacap's Brew."),
+  "Frilled Sparkshooter": ("3/3 menace and reach, 4/4 if the opponent lost life this turn.", "Play it after attacking or pinging."),
 }, 'spares': {}}
 
 G['allies'] = {'main': {
