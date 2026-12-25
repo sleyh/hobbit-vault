@@ -11654,5 +11654,91 @@
 "text": "",
 "cmc": 0,
 "colors": []
+},
+{
+"id": "TMT-197",
+"set": "TMT",
+"num": 197,
+"name": "Donatello, Way with Machines",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "1/2",
+"text": "Flying\nWhenever an artifact you control enters, put a +1/+1 counter on Donatello.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-198",
+"set": "TMT",
+"num": 198,
+"name": "Michelangelo, Mutant BFF",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G G",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "4/4",
+"text": "Each creature you control with a counter on it can't be blocked by more than one creature.\nWhenever Michelangelo enters or attacks, create a Mutagen token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.\")",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-210",
+"set": "TMT",
+"num": 210,
+"name": "Shredder, Unrelenting",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 B",
+"types": "Legendary Creature Human Ninja",
+"pt": "6/4",
+"text": "Sneak {3}{B} (You may cast this spell for {3}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. He enters tapped and attacking.)\nDeathtouch\nWhenever Shredder enters or attacks, another target creature you control gains deathtouch until end of turn.",
+"cmc": 5,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-232",
+"set": "TMT",
+"num": 232,
+"name": "Shredder's Technique",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Sorcery",
+"pt": "",
+"text": "Sneak {B} (You may cast this spell for {B} if you also return an unblocked attacker you control to hand during the declare blockers step.)\nDestroy target creature or enchantment. If an enchantment was destroyed this way, you lose 2 life.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-244",
+"set": "TMT",
+"num": 244,
+"name": "Karai's Technique",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W B",
+"types": "Sorcery",
+"pt": "",
+"text": "Sneak {W}{B} (You may cast this spell for {W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step.)\nChoose one or both —\n• Target creature gets +3/+3 until end of turn.\n• Target creature gets -3/-3 until end of turn.",
+"cmc": 3,
+"colors": [
+"W",
+"B"
+]
 }
 ]
