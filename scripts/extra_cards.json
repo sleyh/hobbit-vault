@@ -11327,5 +11327,332 @@
 "colors": [
 "B"
 ]
+},
+{
+"id": "PZA-2",
+"set": "PZA",
+"num": 2,
+"name": "Teleportation Circle",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Enchantment",
+"pt": "",
+"text": "At the beginning of your end step, exile up to one target artifact or creature you control, then return that card to the battlefield under its owner's control.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-121",
+"set": "TMT",
+"num": 121,
+"name": "Michelangelo, Weirdness to 11",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "1/1",
+"text": "When Michelangelo enters, create a Mutagen token. (It's an artifact with \"{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.\")\nIf one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on it instead.",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TMT-17",
+"set": "TMT",
+"num": 17,
+"name": "Leonardo, Sewer Samurai",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Legendary Creature Mutant Ninja Turtle Samurai",
+"pt": "3/3",
+"text": "Sneak {2}{W}{W}\nDouble strike\nDuring your turn, you may cast creature spells with power or toughness 1 or less from your graveyard. If you cast a spell this way, that creature enters with a finality counter on it. (If a creature with a finality counter on it would die, exile it instead.)",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-216",
+"set": "TMT",
+"num": 216,
+"name": "Donatello, Mutant Mechanic",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Legendary Creature Mutant Ninja Turtle",
+"pt": "3/5",
+"text": "{T}: Put three +1/+1 counters on target artifact you control. If it isn't a creature, it becomes a 0/0 Robot creature in addition to its other types. Activate only as a sorcery.\nWhenever an artifact you control is put into a graveyard from the battlefield, if it had counters on it, put those counters on up to one target artifact or creature you control.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TMT-222",
+"set": "TMT",
+"num": 222,
+"name": "Technodrome",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "2",
+"types": "Artifact Creature Construct",
+"pt": "3/3",
+"text": "Reach, trample\nThis creature can't attack or block unless its power is 6 or greater.\n{T}, Sacrifice another artifact: Draw a card. Put a +1/+1 counter on this creature.",
+"cmc": 2,
+"colors": []
+},
+{
+"id": "TMT-25",
+"set": "TMT",
+"num": 25,
+"name": "Triceraton Commander",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "X X W W",
+"types": "Creature Dinosaur Soldier",
+"pt": "2/2",
+"text": "Flying\nWhenever this creature attacks, Dinosaurs you control other than this creature get +1/+1 and gain flying until end of turn.\nWhen this creature enters, create X 2/2 white Dinosaur Soldier creature tokens.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-252",
+"set": "TMT",
+"num": 252,
+"name": "Tokka & Rahzar, Terrible Twos",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "BR BR",
+"types": "Legendary Creature Turtle Wolf Mutant",
+"pt": "3/2",
+"text": "This spell can't be countered.\nMenace\nWhenever a player casts a spell, if the amount of mana spent to cast it was less than its mana value, Tokka & Rahzar deal 3 damage to that player.",
+"cmc": 2,
+"colors": [
+"B",
+"R"
+]
+},
+{
+"id": "TMT-26",
+"set": "TMT",
+"num": 26,
+"name": "Turncoat Kunoichi",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Creature Mutant Ninja Fox",
+"pt": "3/2",
+"text": "Sneak {2}{W}{B} (You may cast this spell for {2}{W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)\nWhen this creature enters, choose target creature an opponent controls. Exile that creature until this creature leaves the battlefield. If this creature's sneak cost was paid, instead exile the chosen creature.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-27",
+"set": "TMT",
+"num": 27,
+"name": "Turtles Forever",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Instant",
+"pt": "",
+"text": "Search your library and/or outside the game for exactly four legendary creature cards you own with different names, then reveal those cards. An opponent chooses two of them. Put the chosen cards into your hand and shuffle the rest into your library.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TMT-66",
+"set": "TMT",
+"num": 66,
+"name": "Madame Null, Power Broker",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Legendary Creature Demon Advisor",
+"pt": "1/3",
+"text": "Deathtouch\nWhenever another creature you control enters, you may pay life equal to its power. If you do, put that many +1/+1 counters on it.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-80",
+"set": "TMT",
+"num": 80,
+"name": "Splinter's Technique",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Sorcery",
+"pt": "",
+"text": "Sneak {1}{B} (You may cast this spell for {1}{B} if you also return an unblocked attacker you control to hand during the declare blockers step.)\nSearch your library for a card, put that card into your hand, then shuffle.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-83",
+"set": "TMT",
+"num": 83,
+"name": "Super Shredder",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Legendary Creature Mutant Ninja Human",
+"pt": "1/1",
+"text": "Menace\nWhenever another permanent leaves the battlefield, put a +1/+1 counter on Super Shredder.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TMT-92",
+"set": "TMT",
+"num": 92,
+"name": "Improvised Arsenal",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "Equipped creature gets +1/+0 for each artifact you control.\n{4}{R}: Create a token that's a copy of this Equipment.\nEquip {R}",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TMT-99",
+"set": "TMT",
+"num": 99,
+"name": "Old Hob, Alleycat Blues",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 R",
+"types": "Legendary Creature Cat Mutant Rebel",
+"pt": "4/4",
+"text": "At the beginning of combat on your turn, create a 2/2 red Mutant creature token. It gains haste until end of turn. Destroy it at the beginning of the next end step.\n{1}{W}: Target attacking creature token gains indestructible until end of turn.",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-310",
+"set": "TRK",
+"num": 310,
+"name": "Mountain",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Mountain",
+"pt": "",
+"text": "({T}: Add {R}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-311",
+"set": "TRK",
+"num": 311,
+"name": "Forest",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Forest",
+"pt": "",
+"text": "({T}: Add {G}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TTMT-4",
+"set": "TTMT",
+"num": 4,
+"name": "Insect Warrior Token",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Token Creature Human Soldier",
+"pt": "",
+"text": "",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TTMT-7",
+"set": "TTMT",
+"num": 7,
+"name": "Mutant Token",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Token Creature Human Soldier",
+"pt": "",
+"text": "",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TTMT-8",
+"set": "TTMT",
+"num": 8,
+"name": "Food Token",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Token Creature Human Soldier",
+"pt": "",
+"text": "",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TTMT-9",
+"set": "TTMT",
+"num": 9,
+"name": "Mutagen Token",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Token Creature Human Soldier",
+"pt": "",
+"text": "",
+"cmc": 0,
+"colors": []
 }
 ]
