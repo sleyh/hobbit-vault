@@ -1267,5 +1267,103 @@
    "Plains": 12,
    "Forest": 11
   }
+ },
+ {
+  "id": "robots",
+  "name": "Blue-Red Robots",
+  "short": "Robots",
+  "colors": [
+   "U",
+   "R"
+  ],
+  "built": true,
+  "sleeves": "Avatar",
+  "main": [
+   {
+    "card": "TMT-32",
+    "printing": "Normal",
+    "qty": 4
+   },
+   {
+    "card": "TMT-37",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "TMT-40",
+    "printing": "Normal",
+    "qty": 4
+   },
+   {
+    "card": "TMT-87",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TMT-94",
+    "printing": "Normal",
+    "qty": 4
+   },
+   {
+    "card": "TMT-96",
+    "printing": "Normal",
+    "qty": 4
+   },
+   {
+    "card": "TMT-106",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "TMT-144",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "TMT-159",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "TMT-172",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "TMT-174",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "TMT-189",
+    "printing": "Normal",
+    "qty": 4
+   },
+   {
+    "card": "TMT-197",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "TMT-207",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "TMT-207",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TMT-216",
+    "printing": "Foil",
+    "qty": 1
+   }
+  ],
+  "spares": [],
+  "basics": {
+   "Island": 10,
+   "Mountain": 9
+  }
  }
 ]

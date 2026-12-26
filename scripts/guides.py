@@ -11,6 +11,7 @@ PLANS = {
     'elves': "Ramp and Landfall. Play extra lands every turn, let each land drop grow your Elves and make tokens, then finish with big Landfall turns. A turn-1 Elvish Mystic puts you a full turn ahead.",
     'rabbits': "Go wide. Flood the board with Rabbits and tokens, draw cards off every token with Caretaker's Talent, then pump the whole team and attack.",
     'allies': "Go wide with Allies. Almost every creature is an Ally, and each new one triggers the others: Haru turns a land into an attacker, Avatar Enthusiasts and Earth King's Lieutenant grow, White Lotus Reinforcements and Suki pump the team. Flood the board by turn 4, then attack together; Rocky Rebuke, Path to Redemption and Razor Rings clear the one blocker in the way.",
+    'robots': "Artifact aggro. Flood the board with cheap Robots, let Casey Jones dig for more artifacts, grow the team with Chrome Dome and Donatello, slip Fugitive Droid through, and clear blockers with Manhole Missile and Henchbots.",
     'otters': "Tempo with spells. Start with Stormcatch Mentor and Coruscation Mage, cast cheap spells every turn to grow and ping, clear blockers with Flame Lash and Rabid Gnaw, and finish with Quaketusk Boar, Dragonhawk and Eluge.",
 }
 
@@ -365,6 +366,22 @@ G['allies'] = {'main': {
   "Razor Rings": ("2-mana instant: 4 damage to an attacking or blocking creature.", "Hold it for combat: kill the blocker in front of your Suki or a big attacker."),
   "Allies at Last": ("Instant: two of your creatures deal damage to theirs; 1 cheaper per Ally.", "With four Allies out it costs 1 or less; kill their biggest creature."),
   "United Front": ("X 1/1 Ally tokens, then a counter on every creature you control.", "Late-game finisher: with 6 mana that's four Allies and +1/+1 for the team; every token triggers Haru."),
+}, 'spares': {}}
+
+G['robots'] = {'main': {
+  "Fugitive Droid": ("1-mana Robot that can't be blocked on any turn an artifact entered; can sacrifice itself to counter a spell for U.", "Play an artifact first, then attack with it unblocked."),
+  "Buzz Bots": ("2-mana 1/1 flying, vigilance Robot that draws a card when it dies.", "Cheap artifact for every synergy; trades and replaces itself."),
+  "Ravenous Robots": ("2-mana Robot that makes a 1/1 Robot token for every artifact spell you cast.", "Play it early, then cast artifacts; R and tap gives the tokens haste."),
+  "Casey Jones, Jury-Rig Justiciar": ("2-mana 2/1 haste that looks at the top 4 for an artifact.", "Your best card: early pressure that finds the next Robot. Grab Chrome Dome or Ravenous Robots when you can."),
+  "Mouser Foundry": ("2-mana artifact that makes a 1/1 Robot when it enters and when it leaves.", "Two bodies for 2 mana; later sacrifice it for 3 damage."),
+  "Mouser Mark III": ("2-mana 2/3 Robot that needs another artifact to attack.", "Solid early blocker that attacks once your board is set up."),
+  "Chrome Dome": ("2-mana 1/3 Robot: your other artifact creatures get +1/+0.", "Play it before attacking with tokens; late game copy your best artifact for 5."),
+  "Donatello, Way with Machines": ("2-mana 1/2 flyer that gets a +1/+1 counter whenever an artifact enters.", "Play early; every Robot after makes him a bigger flying threat."),
+  "Don & Raph, Hard Science": ("3-mana 2/4 menace; when they attack your next noncreature spell gets cheaper per artifact.", "Attack, then cast Mouser Foundry or Manhole Missile for almost nothing."),
+  "Donatello, Turtle Techie": ("4-mana 3/4 that draws a card if you control an artifact.", "Play once you have any artifact out for a free card."),
+  "Donatello, Mutant Mechanic": ("4-mana 3/5: tap to put three +1/+1 counters on an artifact.", "Turn a 1/1 token or Fugitive Droid into a 4/4 every turn."),
+  "Henchbots": ("4-mana 2/3 Robot that exiles a tapped enemy creature while it stays.", "Cast after they attack, or on a creature that tapped, to remove their best threat."),
+  "Manhole Missile": ("2-mana instant: 3 damage to a creature, and you can swap a card from hand.", "Clear a blocker or kill an early attacker; bottom a spare land to draw."),
 }, 'spares': {}}
 
 out = {d: {'plan': PLANS[d], 'main': {k: {'role': r, 'play': p} for k, (r, p) in v['main'].items()}, 'spares': v['spares']} for d, v in G.items()}
