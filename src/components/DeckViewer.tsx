@@ -20,7 +20,8 @@ const RANK: Record<string, number> = { mythic: 0, rare: 1, uncommon: 2, common: 
 function order(d: Deck, part: 'main' | 'spares', sort: SortKey): Row[] {
   const rows: Row[] = [...d[part]]
   const c = (e: Row) => byId[e.card]
-  const num = (a: Row, b: Row) => c(a).set.localeCompare(c(b).set) || c(a).num - c(b).num
+  const sub = (e: Row) => (d.home && c(e).set !== d.home ? 1 : 0)
+  const num = (a: Row, b: Row) => sub(a) - sub(b) || c(a).set.localeCompare(c(b).set) || c(a).num - c(b).num
   const val = (e: Row) => price(c(e), e.printing) ?? -1
   const land = (e: Row) => +c(e).types.includes('Land')
   const by: Record<SortKey, (a: Row, b: Row) => number> = {
@@ -34,7 +35,7 @@ function order(d: Deck, part: 'main' | 'spares', sort: SortKey): Row[] {
   return rows
 }
 
-function Slot({ row, i, pos, active, ghost, onOpen }: { row: Row; i: number; pos: MotionValue<number>; active: boolean; ghost?: boolean; onOpen: () => void }) {
+function Slot({ row, i, pos, active, ghost, home, onOpen }: { row: Row; i: number; pos: MotionValue<number>; active: boolean; ghost?: boolean; home?: string; onOpen: () => void }) {
   const off = useTransform(pos, (p) => i - p)
   const x = useTransform(off, (o) => `${Math.sign(o) * Math.min(Math.abs(o), 3) * 58 + (Math.abs(o) > 1 ? Math.sign(o) * (Math.abs(o) - 1) * -18 : 0)}%`)
   const rotateY = useTransform(off, (o) => Math.max(-62, Math.min(62, o * -42)))
@@ -50,6 +51,7 @@ function Slot({ row, i, pos, active, ghost, onOpen }: { row: Row; i: number; pos
         <HoloCard card={card} printing={row.printing} interactive={active} eager={Math.abs(i) < 3} />
       </button>
       {row.qty > 1 && <span className="qty-badge">×{row.qty}</span>}
+      {home && card.set !== home && <span className="set-chip">{card.set}</span>}
     </motion.div>
   )
 }
@@ -126,13 +128,13 @@ export function DeckViewer({ deck, onBack, onCard, total }: { deck: Deck; onBack
 
       <div className="stage" ref={fit.ref} style={fit.style}>
         {rows.map((r, i) => Math.abs(i - index) <= 4 && (
-          <Slot key={part + i} row={r} i={i} pos={pos} active={i === index} ghost={isSet && part === 'spares'} onOpen={() => (i === index ? onCard(byId[r.card], r.printing) : go(i))} />
+          <Slot key={part + i} row={r} i={i} pos={pos} active={i === index} ghost={isSet && part === 'spares'} home={deck.home} onOpen={() => (i === index ? onCard(byId[r.card], r.printing) : go(i))} />
         ))}
       </div>
 
       <div className="info">
         <div className="info-row">
-          <span className="count">{isSet && <span className="count-num">#{card.num}</span>}{index + 1} <small>of {rows.length}</small></span>
+          <span className="count">{isSet && <span className="count-num">{deck.home && card.set !== deck.home && <span className="set-chip inline">{card.set}</span>}#{card.num}</span>}{index + 1} <small>of {rows.length}</small></span>
           <Mana cost={card.cost} size={18} />
         </div>
         <KineticTitle text={deName(card)} className="card-title" dir={dir} />

@@ -16,6 +16,8 @@ export interface Entry { card: string; printing: Printing; qty: number }
 export interface Deck {
   id: string; name: string; short: string; colors: Color[]; built: boolean; sleeves: string
   main: Entry[]; spares: Entry[]; basics: Record<string, number>
+  /** For a set view: the main set's code, so cards from its extras (Eternal, promos, tokens, Commander) can show their own code. */
+  home?: string
 }
 interface SfImg { normal?: string; large?: string; png?: string; art?: string }
 interface SfEntry { en?: SfImg; de?: SfImg; deName?: string; deType?: string; deText?: string; prices?: Record<string, string | null>; oracleName?: string; rarity?: string }
