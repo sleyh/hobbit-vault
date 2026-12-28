@@ -41,11 +41,6 @@
     "qty": 1
    },
    {
-    "card": "HOB-90",
-    "printing": "Foil",
-    "qty": 1
-   },
-   {
     "card": "HOB-91",
     "printing": "Normal",
     "qty": 2
@@ -166,17 +161,22 @@
     "qty": 1
    },
    {
-    "card": "LTR-38",
-    "printing": "Foil",
-    "qty": 1
-   },
-   {
     "card": "HOC-39",
     "printing": "Normal",
     "qty": 1
    },
    {
     "card": "LTR-145",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "LTC-174",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "LTC-175",
     "printing": "Normal",
     "qty": 1
    },
@@ -676,16 +676,6 @@
    },
    {
     "card": "LTC-173",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
-    "card": "LTC-174",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
-    "card": "LTC-175",
     "printing": "Normal",
     "qty": 1
    },

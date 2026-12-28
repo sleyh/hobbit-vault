@@ -150,6 +150,14 @@
     "role": "Turns a hand of useless cards into new ones, and into damage with Storied.",
     "play": "Whenever he or another Dwarf enters, discard your hand and draw that many. With Storied he deals that much damage straight to the opponent: no blockers, no death triggers. Your finisher when they sit at a few life."
    },
+   "Palace Jailer": {
+    "role": "4-mana creature: exile their best creature and become the monarch.",
+    "play": "Exile means no death triggers for Pest decks. As monarch you draw an extra card every end step; keep a blocker back so they can't take the crown by hitting you, or the creature comes back."
+   },
+   "Path to Exile": {
+    "role": "1-mana instant: exile any creature; they get a basic land.",
+    "play": "Use it on a pumped attacker or an engine creature. Exile means no death or Pest triggers, and unlike Swords they gain no life."
+   },
    "Settle the Wreckage": {
     "role": "Instant: exile all of the opponent's attackers.",
     "play": "Keep {2}{W}{W} open on their turn and cast it after they attack with everything. Exile means nothing dies, so Pest and Blood Artist triggers don't fire. Then swing back into an empty board."
@@ -164,7 +172,8 @@
    "Ori, Keeper of Songs": "Swap in for a Belladonna Took if their removal keeps killing your 2-drops.",
    "Settle the Wreckage": "Swap in against big-creature decks that attack with everything at once.",
    "Thorin's Last Stand": "Swap in when they rely on artifacts or enchantments, or you need a finishing pump.",
-   "Burn, Burn, Tree and Fern": "Swap back in for Settle the Wreckage against decks that don't attack with everything at once.",
+   "Burn, Burn, Tree and Fern": "Swap back in for Settle the Wreckage or Palace Jailer against decks without death triggers.",
+   "You Cannot Pass!": "Swap back in for Path to Exile when the Humans deck needs Path back.",
    "The Queen of Dale": "Swap back in for Balin against spell-heavy decks; she recruits off their noncreature spells.",
    "Dáin Ironfoot": "Swap in a third copy if you are drawing lots of Equipment.",
    "Dori, Bearer of Friends": "Swap in a third copy to make Smaug more reliable.",
@@ -414,7 +423,7 @@
   }
  },
  "humans": {
-  "plan": "Tempo and card draw. Draw your second card every turn to grow Bard, the Apothecaries and the Flock, hold counterspells for board wipes and win in the air. Mentor of the Meek turns every small creature into a draw, which also counts toward your second card each turn; Swords, Path and Palace Jailer handle their threats.",
+  "plan": "Tempo and card draw. Draw your second card every turn to grow Bard, the Apothecaries and the Flock, hold counterspells for board wipes and win in the air. Mentor of the Meek turns every small creature into a draw, which also counts toward your second card each turn; Swords handles their biggest threat (Path and Palace Jailer are on loan to the Dwarves for now).",
   "main": {
    "Swords to Plowshares": {
     "role": "1-mana instant: exile any creature.",
