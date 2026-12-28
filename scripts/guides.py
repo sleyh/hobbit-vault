@@ -54,6 +54,8 @@ G = {
   'Fíli the Pathfinder': ("Anthem with Storied and a token engine for every nontoken Dwarf.", "Play him before your other Dwarves so each later Dwarf brings a 2/2 token, which also triggers Belladonna."),
   'Kíli the Resourceful': ("Card draw for every Dwarf or Equipment and free equipping.", "Turn-2 play. With Storied, equip for free once a turn, which saves you 2 to 3 mana each turn."),
   'An Unexpected Party': ("Either a wave of Dwarf tokens or +2/+2 for all Dwarves.", "Early, cast At the Door for X Dwarves. Later, cast the enchantment from exile naming Dwarf to pump the whole team."),
+  'Balin, Loremaster': ("Turns a hand of useless cards into new ones, and into damage with Storied.", "Whenever he or another Dwarf enters, discard your hand and draw that many. With Storied he deals that much damage straight to the opponent: no blockers, no death triggers. Your finisher when they sit at a few life."),
+  'Settle the Wreckage': ("Instant: exile all of the opponent's attackers.", "Keep {2}{W}{W} open on their turn and cast it after they attack with everything. Exile means nothing dies, so Pest and Blood Artist triggers don't fire. Then swing back into an empty board."),
   'Dwalin, Weaponmaster': ("First striker that permanently pumps all your Equipment.", "Play him once two or more Equipment are out. Every attack adds another +1/+0 to each Equipment."),
  },
  'spares': {
@@ -61,7 +63,8 @@ G = {
   'Ori, Keeper of Songs': "Swap in for a Belladonna Took if their removal keeps killing your 2-drops.",
   'Settle the Wreckage': "Swap in against big-creature decks that attack with everything at once.",
   'Thorin\'s Last Stand': "Swap in when they rely on artifacts or enchantments, or you need a finishing pump.",
-  'Burn, Burn, Tree and Fern': "Swap in a third copy when they play several big creatures.",
+  'Burn, Burn, Tree and Fern': "Swap back in for Settle the Wreckage against decks that don't attack with everything at once.",
+  'The Queen of Dale': "Swap back in for Balin against spell-heavy decks; she recruits off their noncreature spells.",
   'Dáin Ironfoot': "Swap in a third copy if you are drawing lots of Equipment.",
   'Dori, Bearer of Friends': "Swap in a third copy to make Smaug more reliable.",
   'Gundabad Opportunist': "Swap in for My Precious when you need more card flow.",
