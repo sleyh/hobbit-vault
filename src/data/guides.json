@@ -150,6 +150,14 @@
     "role": "Turns a hand of useless cards into new ones, and into damage with Storied.",
     "play": "Whenever he or another Dwarf enters, discard your hand and draw that many. With Storied he deals that much damage straight to the opponent: no blockers, no death triggers. Your finisher when they sit at a few life."
    },
+   "Éowyn, Fearless Knight": {
+    "role": "4-mana haste legend: exiles a bigger creature and gives your legends protection from its colors.",
+    "play": "Cast her before combat to exile their biggest creature (no death trigger), then attack with every legend: creatures of that color can't block them this turn. Against black-green Pests that means the Pests can't block."
+   },
+   "Merry, Esquire of Rohan": {
+    "role": "2-mana haste legend that draws a card when it attacks with another legend.",
+    "play": "Attack with Merry alongside Thorin, Dáin or any legend to draw. Give her an Axe or Mattock first: equipped, she has first strike and survives Pest blocks."
+   },
    "Palace Jailer": {
     "role": "4-mana creature: exile their best creature and become the monarch.",
     "play": "Exile means no death triggers for Pest decks. As monarch you draw an extra card every end step; keep a blocker back so they can't take the crown by hitting you, or the creature comes back."
@@ -173,12 +181,13 @@
    "Settle the Wreckage": "Swap in against big-creature decks that attack with everything at once.",
    "Thorin's Last Stand": "Swap in when they rely on artifacts or enchantments, or you need a finishing pump.",
    "Burn, Burn, Tree and Fern": "Swap back in for Settle the Wreckage or Palace Jailer against decks without death triggers.",
+   "Óin the Brave": "Swap in when you keep running out of cards; he loots and gets haste with Storied.",
+   "Belladonna Took": "Swap back in for Éowyn against decks without big creatures to exile; she turns tokens into life and cards.",
    "You Cannot Pass!": "Swap back in for Path to Exile when the Humans deck needs Path back.",
    "The Queen of Dale": "Swap back in for Balin against spell-heavy decks; she recruits off their noncreature spells.",
    "Dáin Ironfoot": "Swap in a third copy if you are drawing lots of Equipment.",
    "Dori, Bearer of Friends": "Swap in a third copy to make Smaug more reliable.",
    "Gundabad Opportunist": "Swap in for My Precious when you need more card flow.",
-   "Óin the Brave": "Swap in when you keep running out of cards; he loots and gets haste with Storied.",
    "Ragged Short Spear": "Swap in for Key to the Side-Door when you need card draw plus an Equipment.",
    "Smaug, the Great Calamity": "Swap in when you need big removal: Spew Flame first, a 5/5 flyer later.",
    "Bifur, Melodic Rider": "Swap in for a slower game; with Storied he doubles every Dwarf trigger.",
