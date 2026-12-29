@@ -11740,5 +11740,790 @@
 "W",
 "B"
 ]
+},
+{
+"id": "BLB-105",
+"set": "BLB",
+"num": 105,
+"name": "Psychic Whorl",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Sorcery",
+"pt": "",
+"text": "Target player discards two cards. Then if you control a Rat, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-11",
+"set": "BLB",
+"num": 11,
+"name": "Driftgloom Coyote",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W W",
+"types": "Creature Elemental Coyote",
+"pt": "3/4",
+"text": "When Driftgloom Coyote enters, exile target creature an opponent controls until Driftgloom Coyote leaves the battlefield. If that creature had power 2 or less, put a +1/+1 counter on Driftgloom Coyote.",
+"cmc": 5,
+"colors": [
+"W"
+]
+},
+{
+"id": "BLB-116",
+"set": "BLB",
+"num": 116,
+"name": "Starscape Cleric",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Bat Cleric",
+"pt": "2/1",
+"text": "Offspring {2}{B} (You may pay an additional {2}{B} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)\nFlying\nThis creature can't block.\nWhenever you gain life, each opponent loses 1 life.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-119",
+"set": "BLB",
+"num": 119,
+"name": "Valley Rotcaller",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Squirrel Warlock",
+"pt": "1/3",
+"text": "Menace\nWhenever Valley Rotcaller attacks, each opponent loses X life and you gain X life, where X is the number of other Squirrels, Bats, Lizards, and Rats you control.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "BLB-130",
+"set": "BLB",
+"num": 130,
+"name": "Conduct Electricity",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 R",
+"types": "Instant",
+"pt": "",
+"text": "Conduct Electricity deals 6 damage to target creature and 2 damage to up to one target creature token.",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-144",
+"set": "BLB",
+"num": 144,
+"name": "Might of the Meek",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "R",
+"types": "Instant",
+"pt": "",
+"text": "Target creature gains trample until end of turn. It also gets +1/+0 until end of turn if you control a Mouse.\nDraw a card.",
+"cmc": 1,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-152",
+"set": "BLB",
+"num": 152,
+"name": "Season of the Bold",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R R",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose up to five {P} worth of modes. You may choose the same mode more than once.\n{P} — Create a tapped Treasure token.\n{P}{P} — Exile the top two cards of your library. Until the end of your next turn, you may play them.\n{P}{P}{P} — Until the end of your next turn, whenever you cast a spell, Season of the Bold deals 2 damage to up to one target creature.",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-156",
+"set": "BLB",
+"num": 156,
+"name": "Take Out the Trash",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Instant",
+"pt": "",
+"text": "Take Out the Trash deals 3 damage to target creature or planeswalker. If you control a Raccoon, you may discard a card. If you do, draw a card.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "BLB-179",
+"set": "BLB",
+"num": 179,
+"name": "Hunter's Talent",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Enchantment Class",
+"pt": "",
+"text": "(Gain the next level as a sorcery to add its ability.)\nWhen Hunter's Talent enters, target creature you control deals damage equal to its power to target creature you don't control.\n{1}{G}: Level 2\nWhenever you attack, target attacking creature gets +1/+0 and gains trample until end of turn.\n{3}{G}: Level 3\nAt the beginning of your end step, if you control a creature with power 4 or greater, draw a card.",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "BLB-190",
+"set": "BLB",
+"num": 190,
+"name": "Rust-Shield Rampager",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Creature Raccoon Warrior",
+"pt": "4/4",
+"text": "Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)\nThis creature can't be blocked by creatures with power 2 or less.",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "BLB-194",
+"set": "BLB",
+"num": 194,
+"name": "Stocking the Pantry",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "G",
+"types": "Enchantment",
+"pt": "",
+"text": "Whenever you put one or more +1/+1 counters on a creature you control, put a supply counter on Stocking the Pantry.\n{2}, Remove a supply counter from Stocking the Pantry: Draw a card.",
+"cmc": 1,
+"colors": [
+"G"
+]
+},
+{
+"id": "BLB-208",
+"set": "BLB",
+"num": 208,
+"name": "Cindering Cutthroat",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 BR",
+"types": "Creature Lizard Assassin",
+"pt": "3/2",
+"text": "Cindering Cutthroat enters with a +1/+1 counter on it if an opponent lost life this turn.\n{1}{B/R}: Cindering Cutthroat gains menace until end of turn. (It can't be blocked except by two or more creatures.)",
+"cmc": 3,
+"colors": [
+"B",
+"R"
+]
+},
+{
+"id": "BLB-210",
+"set": "BLB",
+"num": 210,
+"name": "Corpseberry Cultivator",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 BG BG",
+"types": "Creature Squirrel Warlock",
+"pt": "2/3",
+"text": "At the beginning of combat on your turn, you may forage. (Exile three cards from your graveyard or sacrifice a Food.)\nWhenever you forage, put a +1/+1 counter on Corpseberry Cultivator.",
+"cmc": 3,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "BLB-215",
+"set": "BLB",
+"num": 215,
+"name": "Glarb, Calamity's Augur",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "B G U",
+"types": "Legendary Creature Frog Wizard Noble",
+"pt": "2/4",
+"text": "Deathtouch\nYou may look at the top card of your library any time.\nYou may play lands and cast spells with mana value 4 or greater from the top of your library.\n{T}: Surveil 2.",
+"cmc": 3,
+"colors": [
+"U",
+"B",
+"G"
+]
+},
+{
+"id": "BLB-225",
+"set": "BLB",
+"num": 225,
+"name": "Mind Drill Assailant",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 UB UB",
+"types": "Creature Rat Warlock",
+"pt": "2/5",
+"text": "Threshold — As long as there are seven or more cards in your graveyard, Mind Drill Assailant gets +3/+0.\n{2}{U/B}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+"cmc": 4,
+"colors": [
+"U",
+"B"
+]
+},
+{
+"id": "BLB-227",
+"set": "BLB",
+"num": 227,
+"name": "Muerra, Trash Tactician",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R G",
+"types": "Legendary Creature Raccoon Warrior",
+"pt": "2/4",
+"text": "At the beginning of your first main phase, add {R} or {G} for each Raccoon you control.\nWhenever you expend 4, you gain 3 life. (You expend 4 as you spend your fourth total mana to cast spells during a turn.)\nWhenever you expend 8, exile the top two cards of your library. Until the end of your next turn, you may play those cards.",
+"cmc": 3,
+"colors": [
+"R",
+"G"
+]
+},
+{
+"id": "BLB-24",
+"set": "BLB",
+"num": 24,
+"name": "Parting Gust",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "W W",
+"types": "Instant",
+"pt": "",
+"text": "Gift a tapped Fish (You may promise an opponent a gift as you cast this spell. If you do, they create a tapped 1/1 blue Fish creature token before its other effects.)\nExile target nontoken creature. If the gift wasn't promised, return that creature to the battlefield under its owner's control with a +1/+1 counter on it at the beginning of the next end step.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "BLB-254",
+"set": "BLB",
+"num": 254,
+"name": "Hidden Grotto",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "When Hidden Grotto enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)\n{T}: Add {C}.\n{1}, {T}: Add one mana of any color.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "BLB-259",
+"set": "BLB",
+"num": 259,
+"name": "Rockface Village",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "{T}: Add {C}.\n{T}: Add {R}. Spend this mana only to cast a creature spell.\n{R}, {T}: Target Lizard, Mouse, Otter, or Raccoon you control gets +1/+0 and gains haste until end of turn. Activate only as a sorcery.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "BLB-262",
+"set": "BLB",
+"num": 262,
+"name": "Plains",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Plains",
+"pt": "",
+"text": "({T}: Add {W}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "BLB-264",
+"set": "BLB",
+"num": 264,
+"name": "Plains",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Plains",
+"pt": "",
+"text": "({T}: Add {W}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "BLB-268",
+"set": "BLB",
+"num": 268,
+"name": "Island",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Island",
+"pt": "",
+"text": "({T}: Add {U}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "BLB-277",
+"set": "BLB",
+"num": 277,
+"name": "Mountain",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Mountain",
+"pt": "",
+"text": "({T}: Add {R}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "BLB-278",
+"set": "BLB",
+"num": 278,
+"name": "Forest",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Forest",
+"pt": "",
+"text": "({T}: Add {G}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "BLB-32",
+"set": "BLB",
+"num": 32,
+"name": "Sonar Strike",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Instant",
+"pt": "",
+"text": "Sonar Strike deals 4 damage to target attacking, blocking, or tapped creature. You gain 3 life if you control a Bat.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "BLB-35",
+"set": "BLB",
+"num": 35,
+"name": "Thistledown Players",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Creature Mouse Bard",
+"pt": "3/3",
+"text": "Whenever Thistledown Players attacks, untap target nonland permanent.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "BLB-39",
+"set": "BLB",
+"num": 39,
+"name": "Wax-Wane Witness",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Creature Bat Cleric",
+"pt": "2/4",
+"text": "Flying, vigilance\nWhenever you gain or lose life during your turn, Wax-Wane Witness gets +1/+0 until end of turn.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "BLB-57",
+"set": "BLB",
+"num": 57,
+"name": "Long River Lurker",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Creature Frog Scout",
+"pt": "2/3",
+"text": "Ward {1}\nOther Frogs you control have ward {1}.\nWhen Long River Lurker enters, target creature you control can't be blocked this turn. Whenever that creature deals combat damage this turn, you may exile it. If you do, return it to the battlefield under its owner's control.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "BLB-60",
+"set": "BLB",
+"num": 60,
+"name": "Mindwhisker",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Creature Rat Wizard",
+"pt": "3/2",
+"text": "At the beginning of your upkeep, surveil 1. (Look at the top card of your library. You may put that card into your graveyard.)\nThreshold — As long as there are seven or more cards in your graveyard, creatures your opponents control get -1/-0.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "BLB-62",
+"set": "BLB",
+"num": 62,
+"name": "Nightwhorl Hermit",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Creature Rat Rogue",
+"pt": "1/4",
+"text": "Vigilance\nThreshold — As long as there are seven or more cards in your graveyard, Nightwhorl Hermit gets +1/+0 and can't be blocked.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "BLB-94",
+"set": "BLB",
+"num": 94,
+"name": "Feed the Cycle",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Instant",
+"pt": "",
+"text": "As an additional cost to cast this spell, forage or pay {B}. (To forage, exile three cards from your graveyard or sacrifice a Food.)\nDestroy target creature or planeswalker.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRC-207",
+"set": "TRC",
+"num": 207,
+"name": "Commander William Riker",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R W",
+"types": "Legendary Creature Human Officer",
+"pt": "3/3",
+"text": "Vigilance, haste\n{1}, {T}: You and target opponent each draw two cards.",
+"cmc": 3,
+"colors": [
+"W",
+"R"
+]
+},
+{
+"id": "TRC-274",
+"set": "TRC",
+"num": 274,
+"name": "Painful Truths",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Sorcery",
+"pt": "",
+"text": "Converge — You draw X cards and you lose X life, where X is the number of colors of mana spent to cast this spell.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-107",
+"set": "TRK",
+"num": 107,
+"name": "Fugitive Listener",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Creature El-Aurian Scout",
+"pt": "3/1",
+"text": "When this creature enters, each opponent discards a card.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-123",
+"set": "TRK",
+"num": 123,
+"name": "Pattern Buffer Preservation",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Sorcery",
+"pt": "",
+"text": "Look at the top two cards of your library. Put one of them into your hand and the other into your graveyard.\nBeam me up {1}{B} (You may cast this card from your graveyard for {1}{B} if you also return a creature you control to its owner's hand. Then exile this spell.)",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-19",
+"set": "TRK",
+"num": 19,
+"name": "Free Borg Revolutionaries",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W W",
+"types": "Artifact Creature Borg Rebel",
+"pt": "4/5",
+"text": "When this creature enters, creatures you control get +1/+1 until end of turn.\nBasic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)",
+"cmc": 5,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-212",
+"set": "TRK",
+"num": 212,
+"name": "Saru, Unthreatened",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Legendary Creature Kelpien Officer",
+"pt": "3/2",
+"text": "Flash\nWhen Saru enters, another target creature you control gains hexproof until end of turn. (It can't be the target of spells or abilities your opponents control.)",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-272",
+"set": "TRK",
+"num": 272,
+"name": "U.S.S. Cerritos, Following Up",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Artifact",
+"pt": "",
+"text": "",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-294",
+"set": "TRK",
+"num": 294,
+"name": "Romulus",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land Planet",
+"pt": "",
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {U} or {B}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-387",
+"set": "TRK",
+"num": 387,
+"name": "Warp Speed",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Enchantment",
+"pt": "",
+"text": "Lands you control enter untapped.\nWhen this enchantment enters, search your library for a basic land card or Planet card, reveal it, put it into your hand, then shuffle.\nStrange new worlds — {7}{U}{U}, Sacrifice this enchantment: Draw two cards. This ability costs {X} less to activate, where X is the number of differently named lands you control.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-415",
+"set": "TRK",
+"num": 415,
+"name": "General Chang, Cold Warrior",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Legendary Creature Klingon Warrior Officer",
+"pt": "1/2",
+"text": "{1}, Sacrifice a creature: Put a +1/+1 counter on each Klingon you control.",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-423",
+"set": "TRK",
+"num": 423,
+"name": "Live Long and Prosper",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "5 W U",
+"types": "Sorcery",
+"pt": "",
+"text": "This spell can't be countered.\nDouble your life total. Draw cards equal to the number of cards in your hand. You have no maximum hand size until your next turn.",
+"cmc": 7,
+"colors": [
+"W",
+"U"
+]
+},
+{
+"id": "TRK-66",
+"set": "TRK",
+"num": 66,
+"name": "Interstellar Effigy",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 U",
+"types": "Artifact Creature Construct",
+"pt": "4/3",
+"text": "When this creature enters, return target creature an opponent controls to its owner's hand.",
+"cmc": 5,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-89",
+"set": "TRK",
+"num": 89,
+"name": "Wesley Crusher, Starfleet Cadet",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U U",
+"types": "Legendary Creature Human Officer",
+"pt": "2/2",
+"text": "Flash\nWhen Wesley Crusher enters, choose two —\n• Counter target noncreature spell unless its controller pays {2}.\n• Return target creature with mana value 2 or less to its owner's hand.\n• Target creature can't be blocked this turn.\n• Target player draws two cards, then discards two cards.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-9",
+"set": "TRK",
+"num": 9,
+"name": "Command Subadjunct",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Artifact Creature Borg",
+"pt": "2/1",
+"text": "Artifact creatures you control have vigilance.",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TTRK-27",
+"set": "TTRK",
+"num": 27,
+"name": "New Planet Token",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Token",
+"pt": "",
+"text": "",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TTRK-6",
+"set": "TTRK",
+"num": 6,
+"name": "Officer Token",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Token Creature",
+"pt": "",
+"text": "",
+"cmc": 0,
+"colors": []
 }
 ]

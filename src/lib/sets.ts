@@ -21,6 +21,8 @@ const META: Record<string, { short: string; full: string; complete?: boolean }> 
   PLTR: { short: 'LotR Promos', full: 'Tales of Middle-earth Promos' },
   PZA: { short: 'Turtles Source Material', full: 'Teenage Mutant Ninja Turtles Source Material' },
   TRK: { short: 'Star Trek', full: 'Star Trek' },
+  TRC: { short: 'Star Trek Commander', full: 'Star Trek Commander' },
+  TTRK: { short: 'Star Trek Tokens', full: 'Star Trek Tokens' },
   THOB: { short: 'Hobbit Tokens', full: 'The Hobbit Tokens' },
   TLA: { short: 'Avatar', full: 'Avatar: The Last Airbender' },
   TLE: { short: 'Avatar Eternal', full: 'Avatar: The Last Airbender Eternal' },
@@ -28,7 +30,7 @@ const META: Record<string, { short: string; full: string; complete?: boolean }> 
 const ORDER = ['HOB', 'LTR', 'BLB', 'TLA']
 /** Extras, Eternal cards, promos, tokens and Commander cards count towards their main set. */
 const PARENT: Record<string, string> = {
-  HOC: 'HOB', THOB: 'HOB', TMC: 'TMT', PZA: 'TMT', TTMT: 'TMT', SOA: 'SOS', PSOS: 'SOS', TLE: 'TLA', LTC: 'LTR', PLTR: 'LTR',
+  HOC: 'HOB', THOB: 'HOB', TMC: 'TMT', PZA: 'TMT', TTMT: 'TMT', SOA: 'SOS', PSOS: 'SOS', TLE: 'TLA', LTC: 'LTR', PLTR: 'LTR', TRC: 'TRK', TTRK: 'TRK',
 }
 export const homeSet = (code: string) => PARENT[code] || code
 const BEST: Printing[] = ['Surge Foil', 'Foil', 'Normal']
