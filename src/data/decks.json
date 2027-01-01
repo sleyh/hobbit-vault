@@ -1391,5 +1391,178 @@
    "Island": 10,
    "Mountain": 9
   }
+ },
+ {
+  "id": "villains",
+  "name": "Black-Red Villains",
+  "short": "Villains",
+  "colors": [
+   "B",
+   "R"
+  ],
+  "built": false,
+  "sleeves": "",
+  "main": [
+   {
+    "card": "HOB-61",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "HOB-62",
+    "printing": "Normal",
+    "qty": 3
+   },
+   {
+    "card": "HOB-67",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "HOB-75",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "HOB-77",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "HOB-148",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "HOB-164",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "HOB-170",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "HOB-222",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "HOB-224",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "HOB-297",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "PZA-18",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "PZA-19",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TMT-61",
+    "printing": "Normal",
+    "qty": 4
+   },
+   {
+    "card": "TMT-73",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "SOS-81",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-96",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-98",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-103",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-116",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "FRA-190",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-213",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-219",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "TMT-252",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TLA-267",
+    "printing": "Foil",
+    "qty": 1
+   },
+   {
+    "card": "TLA-267",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TMT-268",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TRC-273",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TRK-291",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TRK-292",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TRK-432",
+    "printing": "Normal",
+    "qty": 1
+   }
+  ],
+  "spares": [],
+  "basics": {
+   "Swamp": 11,
+   "Mountain": 7
+  }
  }
 ]

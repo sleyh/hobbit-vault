@@ -188,7 +188,8 @@ indeck = collections.defaultdict(collections.Counter)
 for d in decks:
     d.setdefault('spares', [])
     for part in ('main', 'spares'):
-        for e in d[part]: indeck[(e['card'], e['printing'])][f"{d['id']}:{part}"] += e['qty']
+        if d['built']:   # cards of a planned deck stay where they are
+            for e in d[part]: indeck[(e['card'], e['printing'])][f"{d['id']}:{part}"] += e['qty']
         d[part].sort(key=lambda e: (cards[e['card']]['set'] != 'HOB', cards[e['card']]['num'], e['printing']))
 
 # free copies per version, then sort them into the storage
