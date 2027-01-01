@@ -12525,5 +12525,2249 @@
 "text": "",
 "cmc": 0,
 "colors": []
+},
+{
+"id": "SDS-10",
+"set": "SDS",
+"num": 10,
+"name": "Drivnod, Carnage Dominus",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B B",
+"types": "Legendary Creature Phyrexian Horror",
+"pt": "8/3",
+"text": "If a creature dying causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.\n{B/P}{B/P}, Exile three creature cards from your graveyard: Put an indestructible counter on Drivnod, Carnage Dominus. ({B/P} can be paid with either {B} or 2 life.)",
+"cmc": 5,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRC-273",
+"set": "TRC",
+"num": 273,
+"name": "Kurn, Son of Mogh",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Legendary Creature Klingon Warrior Officer",
+"pt": "2/3",
+"text": "Deathtouch\nBattlefront — Whenever Kurn attacks, you draw X cards and lose X life, where X is the number of opponents you attacked this turn.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-101",
+"set": "TRK",
+"num": 101,
+"name": "D'Ghor Bloodletter",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Creature Klingon Assassin",
+"pt": "2/2",
+"text": "When this creature enters, choose one —\n• All other creatures get -1/-1 until end of turn.\n• Each player sacrifices a creature of their choice.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-104",
+"set": "TRK",
+"num": 104,
+"name": "De-evolve",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Enchantment Aura",
+"pt": "",
+"text": "Enchant creature\nEnchanted creature gets -4/-0, can't block, and is a Salamander. (It loses all other creature types.)\nThreshold — At the beginning of each upkeep, if there are seven or more cards in your graveyard, exile enchanted creature.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-105",
+"set": "TRK",
+"num": 105,
+"name": "Eject the Warp Core",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Instant",
+"pt": "",
+"text": "Kicker—Sacrifice an artifact or creature. (You may sacrifice an artifact or creature in addition to any other costs as you cast this spell.)\nTarget creature gets -2/-2 until end of turn. If this spell was kicked, that creature gets -6/-6 until end of turn instead.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-111",
+"set": "TRK",
+"num": 111,
+"name": "A Good Day to Die",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Instant",
+"pt": "",
+"text": "Target creature gets +2/+0 until end of turn. When that creature dies this turn, you draw a card.",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-115",
+"set": "TRK",
+"num": 115,
+"name": "Hive Mind Coprocessor",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 B",
+"types": "Artifact Creature Borg",
+"pt": "4/4",
+"text": "Artifact creatures you control have \"Whenever this creature deals combat damage to a player, you may pay 1 life. If you do, draw a card.\"",
+"cmc": 5,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-116",
+"set": "TRK",
+"num": 116,
+"name": "Impossible Choice",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Instant",
+"pt": "",
+"text": "Choose one —\n• Surgical Separation — Destroy target creature. Its controller creates two 1/1 red Officer creature tokens.\n• Remain Fused — You draw two cards and each player loses 2 life.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-117",
+"set": "TRK",
+"num": 117,
+"name": "In the Pale Moonlight",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B B",
+"types": "Enchantment Saga",
+"pt": "",
+"text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Each opponent sacrifices a nontoken creature of their choice.\nII — Investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nIII — You may sacrifice an artifact or creature. If you do, create two 2/2 black Romulan creature tokens.",
+"cmc": 5,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-12",
+"set": "TRK",
+"num": 12,
+"name": "DOT-7 Repair Squad",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Artifact Creature Robot",
+"pt": "3/3",
+"text": "Flying\n{1}{W}: Untap target creature. Activate only as a sorcery and only once each turn.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-120",
+"set": "TRK",
+"num": 120,
+"name": "Obsidian Order Operative",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Creature Cardassian Officer Spy",
+"pt": "2/5",
+"text": "Whenever you face a dilemma, each opponent loses 1 life and you gain 1 life. (You face a dilemma as you choose one or more modes for a spell or ability.)",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-121",
+"set": "TRK",
+"num": 121,
+"name": "Organic Avulsion Unit",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Artifact Creature Borg",
+"pt": "2/3",
+"text": "{2}: Artifact creatures you control gain menace until end of turn. (A creature with menace can’t be blocked except by two or more creatures.)",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-124",
+"set": "TRK",
+"num": 124,
+"name": "Relentless Drednok",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Artifact Creature Robot",
+"pt": "1/1",
+"text": "Lifelink\n{2}{B}, Exile this card from your graveyard: You draw a card and lose 1 life.",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-126",
+"set": "TRK",
+"num": 126,
+"name": "Rogue Artificial Intelligence",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 B B",
+"types": "Artifact Creature Construct",
+"pt": "6/5",
+"text": "When this creature enters, choose one —\n• You gain 3 life.\n• Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)\nBasic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)",
+"cmc": 6,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-130",
+"set": "TRK",
+"num": 130,
+"name": "Stray from History",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose one —\n• Rewrite the Past — Return one or two target creature and/or Spacecraft cards from your graveyard to your hand.\n• Repair the Timeline — Target opponent reveals their hand. You choose a nonland card from it. Exile that card.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-131",
+"set": "TRK",
+"num": 131,
+"name": "Tal Shiar Operative",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Romulan Officer Spy",
+"pt": "2/2",
+"text": "Whenever this creature attacks, choose one —\n• Target creature you control gains deathtouch until end of turn.\n• Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-133",
+"set": "TRK",
+"num": 133,
+"name": "Tenacious Drone",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Artifact Creature Borg",
+"pt": "2/1",
+"text": "When this creature dies, create a 1/1 colorless Borg artifact creature token.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-134",
+"set": "TRK",
+"num": 134,
+"name": "Test of Loyalty",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose one —\n• Plain, Simple Garak — Exile target card from a graveyard. Draw a card.\n• Of the Obsidian Order — Return target creature card from your graveyard to your hand.",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-136",
+"set": "TRK",
+"num": 136,
+"name": "Vengeance Mission",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Enchantment",
+"pt": "",
+"text": "Whenever a creature dies, put a quest counter on this enchantment. Target opponent loses 1 life. That player loses 2 life instead if there are seven or more quest counters on this enchantment.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-137",
+"set": "TRK",
+"num": 137,
+"name": "Academy Instructor",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Creature Bolian Officer",
+"pt": "0/3",
+"text": "This creature gets +1/+0 for each Officer token you control.\nWhenever you cast a noncreature spell, create a 1/1 red Officer creature token.",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-139",
+"set": "TRK",
+"num": 139,
+"name": "Boarding Action",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Sorcery",
+"pt": "",
+"text": "Create a 2/1 red Klingon Warrior creature token with haste.\nBeam me up {2}{R} (You may cast this card from your graveyard for {2}{R} if you also return a creature you control to its owner's hand. Then exile this spell.)",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-14",
+"set": "TRK",
+"num": 14,
+"name": "Dr. McCoy, Surly Surgeon",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W W",
+"types": "Legendary Creature Human Doctor",
+"pt": "2/2",
+"text": "When Dr. McCoy enters, put a +1/+1 counter on another target creature you control.\nIf another creature you control with a +1/+1 counter on it would be destroyed, instead remove all +1/+1 counters from it and all damage already dealt to it is healed.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-141",
+"set": "TRK",
+"num": 141,
+"name": "Cantankerous Captain",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Creature Tellarite Officer",
+"pt": "2/3",
+"text": "At the beginning of combat on your turn, target creature you control gets +1/+0 until end of turn. Then that creature gains menace until end of turn if creatures you control have total power 8 or greater. (It can't be blocked except by two or more creatures.)",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-146",
+"set": "TRK",
+"num": 146,
+"name": "Dahar Master",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 R",
+"types": "Creature Klingon Warrior",
+"pt": "4/3",
+"text": "When this creature enters, you may sacrifice another nonland permanent. When you do, this creature deals 2 damage to any target.",
+"cmc": 4,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-147",
+"set": "TRK",
+"num": 147,
+"name": "Dominion Infiltration",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "X R R R",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose X target creatures your opponents control. For each of them, create a token that's a copy of that creature, except it has changeling. Those tokens gain haste. Exile those tokens at the beginning of the next end step. (They're every creature type.)",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-148",
+"set": "TRK",
+"num": 148,
+"name": "Encounter the Unknown",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R R",
+"types": "Instant",
+"pt": "",
+"text": "Choose one —\n• Come in Peace — Exile the top two cards of your library. Until the end of your next turn, you may play those cards.\n• Shoot to Kill — Encounter the Unknown deals 2 damage to each creature and each player.",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-15",
+"set": "TRK",
+"num": 15,
+"name": "Emergency Medical Hologram",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Artifact Creature Illusion Doctor",
+"pt": "0/1",
+"text": "When this creature enters, put a +1/+1 counter on target creature. You gain 1 life.",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-152",
+"set": "TRK",
+"num": 152,
+"name": "Horta",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 R R",
+"types": "Creature Elemental",
+"pt": "7/6",
+"text": "Trample\nBasic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)",
+"cmc": 6,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-158",
+"set": "TRK",
+"num": 158,
+"name": "Munitions Enthusiast",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Klingon Warrior",
+"pt": "3/2",
+"text": "Trample\nWhen this creature dies, it deals 1 damage to any target.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-162",
+"set": "TRK",
+"num": 162,
+"name": "Planetary Bombardment",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "R",
+"types": "Sorcery",
+"pt": "",
+"text": "Planetary Bombardment deals 2 damage to target creature. Planetary Bombardment deals 4 damage to that creature instead if a creature died this turn.",
+"cmc": 1,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-163",
+"set": "TRK",
+"num": 163,
+"name": "Planetary Patrol",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Scout",
+"pt": "2/2",
+"text": "Landfall — Whenever a land you control enters, this creature gets +1/+1 until end of turn.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-164",
+"set": "TRK",
+"num": 164,
+"name": "Plasma Cascade",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Instant",
+"pt": "",
+"text": "Plasma Cascade deals 3 damage to any target. You may discard a card. If you do, draw a card.",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-167",
+"set": "TRK",
+"num": 167,
+"name": "Ravenous Cosmozoan",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "5 R",
+"types": "Creature Fish",
+"pt": "3/3",
+"text": "This spell costs {1} less to cast for each noncreature, nonland card in your graveyard.\nFlying, haste",
+"cmc": 6,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-168",
+"set": "TRK",
+"num": 168,
+"name": "Reckless Impulse",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Sorcery",
+"pt": "",
+"text": "Exile the top two cards of your library. Until the end of your next turn, you may play those cards.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-170",
+"set": "TRK",
+"num": 170,
+"name": "Sarcophagus, Ship of the Dead",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Legendary Artifact Spacecraft",
+"pt": "",
+"text": "Other creatures you control get +1/+0.\nWhenever a creature dies, if Sarcophagus isn't a creature, put a charge counter on it.\nStation (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 10+.)\nSTATION 10+\nFlying",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-171",
+"set": "TRK",
+"num": 171,
+"name": "Savvy Profiteer",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Creature Ferengi Rogue",
+"pt": "2/1",
+"text": "{T}: Add {R}.\n{3}, {T}: Create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-172",
+"set": "TRK",
+"num": 172,
+"name": "Silicate Surveyor",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 R",
+"types": "Creature Tholian Scout",
+"pt": "4/4",
+"text": "Reach\nWhen this creature enters, exile the top card of your library. Until the end of your next turn, you may play that card.",
+"cmc": 5,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-173",
+"set": "TRK",
+"num": 173,
+"name": "Starfleet Security",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "R",
+"types": "Creature Human Officer",
+"pt": "1/1",
+"text": "Haste\nWhen this creature dies during your turn, investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 1,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-174",
+"set": "TRK",
+"num": 174,
+"name": "Tal Shiar Analyst",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 R",
+"types": "Creature Romulan Scientist",
+"pt": "3/2",
+"text": "{T}: This creature deals 1 damage to each opponent.\nWhenever you cast a noncreature spell, untap this creature.",
+"cmc": 3,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-177",
+"set": "TRK",
+"num": 177,
+"name": "Test of Identity",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Instant",
+"pt": "",
+"text": "Choose one —\n• I Am Klingon — Target Klingon gets +1/+1 and gains double strike until end of turn.\n• I Am Starfleet — Discard a card. If you do, draw two cards.",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-178",
+"set": "TRK",
+"num": 178,
+"name": "Transporter Malfunction",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R",
+"types": "Sorcery",
+"pt": "",
+"text": "Transporter Malfunction deals 3 damage to any target.\nBeam me up {3}{R}{R}{R} (You may cast this card from your graveyard for {3}{R}{R}{R} if you also return a creature you control to its owner's hand. Then exile this spell.)",
+"cmc": 2,
+"colors": [
+"R"
+]
+},
+{
+"id": "TRK-184",
+"set": "TRK",
+"num": 184,
+"name": "Astute Terraformer",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Creature Vulcan Scientist",
+"pt": "2/2",
+"text": "Strange new worlds — {6}: This creature gets +2/+2 until end of turn. This ability costs {X} less to activate, where X is the number of differently named lands you control. Activate only once each turn.",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-185",
+"set": "TRK",
+"num": 185,
+"name": "Branching Timeline",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "6 G G",
+"types": "Sorcery",
+"pt": "",
+"text": "Strange new worlds — Reveal the top X cards of your library, where X is the number of differently named lands you control. Put all permanent cards revealed this way onto the battlefield tapped and the rest on the bottom of your library in a random order.",
+"cmc": 8,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-187",
+"set": "TRK",
+"num": 187,
+"name": "Captain Kathryn Janeway",
+"rarity": "mythic",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Legendary Creature Human Officer",
+"pt": "2/3",
+"text": "You may play an additional land on each of your turns.\nWhenever Captain Janeway or another creature you control enters, that creature explores. (Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on the creature, then put the card back or put it into your graveyard.)",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-190",
+"set": "TRK",
+"num": 190,
+"name": "Common Goal",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Sorcery",
+"pt": "",
+"text": "One or two target creatures you control each deal damage equal to their power to target creature an opponent controls.",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-192",
+"set": "TRK",
+"num": 192,
+"name": "Dathon and Picard at El-Adrel",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Instant",
+"pt": "",
+"text": "Choose one —\n• Temba, His Arms Wide — Target creature gets +3/+3 and gains trample until end of turn.\n• Shaka, When the Walls Fell — Each opponent sacrifices a nontoken artifact or enchantment of their choice.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-195",
+"set": "TRK",
+"num": 195,
+"name": "Dominion Supervisor",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Creature Vorta Doctor",
+"pt": "3/1",
+"text": "When this creature enters, put a +1/+1 counter on target creature.\nCreatures you control with counters on them have trample.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-198",
+"set": "TRK",
+"num": 198,
+"name": "Final Frontier",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Sorcery",
+"pt": "",
+"text": "Search your library for a basic land card or Planet card, put it onto the battlefield tapped, then shuffle.\nBeam me up {1}{G} (You may cast this card from your graveyard for {1}{G} if you also return a creature you control to its owner's hand. Then exile this spell.)",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-199",
+"set": "TRK",
+"num": 199,
+"name": "First Contact",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Instant",
+"pt": "",
+"text": "Mill four cards. You may put a permanent card from among them into your hand. If this spell is the first spell you've cast this game, you gain 2 life. (To mill four cards, put the top four cards of your library into your graveyard.)",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-20",
+"set": "TRK",
+"num": 20,
+"name": "Ghost of Illyria",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Creature Elemental Spirit",
+"pt": "3/3",
+"text": "Flying\nWhen this creature enters, exile up to one other target nonland permanent you control. Return that card to the battlefield under its owner's control at the beginning of the next end step.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-202",
+"set": "TRK",
+"num": 202,
+"name": "Hologram Stalker",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 G G",
+"types": "Creature Hirogen Warrior",
+"pt": "2/2",
+"text": "When this creature enters, return target permanent card from your graveyard to your hand.\nWhenever a card leaves your graveyard, create a 3/3 colorless Illusion artifact creature token. This ability triggers only once each turn.",
+"cmc": 6,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-205",
+"set": "TRK",
+"num": 205,
+"name": "Jake Sisko, War Correspondent",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 G",
+"types": "Legendary Creature Human Citizen",
+"pt": "2/2",
+"text": "Landfall — Whenever a land you control enters, you gain 1 life. If this is the second time this ability has resolved this turn, investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+"cmc": 2,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-207",
+"set": "TRK",
+"num": 207,
+"name": "Moopsy",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "G",
+"types": "Creature Beast",
+"pt": "1/1",
+"text": "Deathtouch\n{2}: This creature gains reach until end of turn.",
+"cmc": 1,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-210",
+"set": "TRK",
+"num": 210,
+"name": "Photosynthetic Physician",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 G",
+"types": "Creature Plant Doctor",
+"pt": "5/5",
+"text": "Reach\n{G}, Exile this card from your graveyard: Create a 1/1 red Officer creature token. Activate only as a sorcery.",
+"cmc": 5,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-213",
+"set": "TRK",
+"num": 213,
+"name": "Saurian Explorer",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 G",
+"types": "Creature Dinosaur Scout",
+"pt": "4/3",
+"text": "Landfall — Whenever a land you control enters, this creature gets +2/+2 until end of turn.\n{6}: Create a tapped Planet land token named New Planet with \"{T}: Add one mana of any color.\" Activate only as a sorcery.",
+"cmc": 4,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-215",
+"set": "TRK",
+"num": 215,
+"name": "Stable Wormhole",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Enchantment",
+"pt": "",
+"text": "Whenever you attack, create a tapped Planet land token named New Planet with \"{T}: Add one mana of any color.\"",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-217",
+"set": "TRK",
+"num": 217,
+"name": "Sylvia Tilly, Joy of Discovery",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Legendary Creature Human Scientist Artificer",
+"pt": "2/2",
+"text": "When Sylvia Tilly enters, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)\nAt the beginning of combat on your turn, you may pay {1} and exile a card from your graveyard. When you do, put a +1/+1 counter on target creature.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-218",
+"set": "TRK",
+"num": 218,
+"name": "Syndicate Liquidators",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "4 G",
+"types": "Creature Orion Pirate",
+"pt": "4/4",
+"text": "Trample\nLandfall — Whenever a land you control enters, put two +1/+1 counters on target creature you control.",
+"cmc": 5,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-219",
+"set": "TRK",
+"num": 219,
+"name": "Temporal Conqueror",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Creature Na'kuhl Warrior",
+"pt": "2/3",
+"text": "When this creature enters, mill three cards. Then return a land card from your graveyard to your hand. If you can't, create a Treasure token. (To mill three cards, put the top three cards from your library into your graveyard.)",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-22",
+"set": "TRK",
+"num": 22,
+"name": "Malfunctioning Holodeck",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Artifact",
+"pt": "",
+"text": "Ward {2} (Whenever this artifact becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)\nWhen this artifact enters, exile target nonland permanent an opponent controls until this artifact leaves the battlefield.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-225",
+"set": "TRK",
+"num": 225,
+"name": "Xindi Surveyors",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 G",
+"types": "Creature Xindi Scientist",
+"pt": "3/2",
+"text": "Landfall — Whenever a land you control enters, put a +1/+1 counter on this creature.",
+"cmc": 3,
+"colors": [
+"G"
+]
+},
+{
+"id": "TRK-232",
+"set": "TRK",
+"num": 232,
+"name": "Daniels, Temporal Agent",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 BG BG",
+"types": "Legendary Creature Human Advisor",
+"pt": "3/1",
+"text": "When Daniels enters, return target creature card from your graveyard to your hand.\n{2}, Put this card from your graveyard on the bottom of your library: You gain 2 life.",
+"cmc": 4,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "TRK-236",
+"set": "TRK",
+"num": 236,
+"name": "D'Vana Tendi, Optimistic Ensign",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 GU GU",
+"types": "Legendary Creature Orion Scientist",
+"pt": "2/4",
+"text": "{T}: Untap another target permanent.\n{3}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+"cmc": 3,
+"colors": [
+"U",
+"G"
+]
+},
+{
+"id": "TRK-238",
+"set": "TRK",
+"num": 238,
+"name": "Gray and Adira, Forever Joined",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 UR UR",
+"types": "Legendary Creature Trill Human Officer",
+"pt": "2/3",
+"text": "At the beginning of combat on your turn, if you've cast a noncreature spell this turn, create a token that's a copy of target creature you control, except it isn't legendary. It gains haste until end of turn. Sacrifice it at the beginning of the next end step.",
+"cmc": 4,
+"colors": [
+"U",
+"R"
+]
+},
+{
+"id": "TRK-239",
+"set": "TRK",
+"num": 239,
+"name": "Hemmer, Fixing What Is Broken",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "W U",
+"types": "Legendary Creature Aenar Artificer",
+"pt": "2/3",
+"text": "During your turn, Spacecraft you control have hexproof. (They can't be the targets of spells or abilities your opponents control.)\nWhenever Hemmer becomes tapped, draw a card, then discard a card.",
+"cmc": 2,
+"colors": [
+"W",
+"U"
+]
+},
+{
+"id": "TRK-243",
+"set": "TRK",
+"num": 243,
+"name": "Kirk, Commanding Officer",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 R W",
+"types": "Legendary Creature Human Officer",
+"pt": "3/3",
+"text": "Whenever you attack while creatures you control have total power 8 or greater, exile the top card of your library. You may play that card this turn.\n{2}, Sacrifice Kirk: Destroy target artifact or enchantment.",
+"cmc": 3,
+"colors": [
+"W",
+"R"
+]
+},
+{
+"id": "TRK-246",
+"set": "TRK",
+"num": 246,
+"name": "Lore, Positronic Provocateur",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 UB UB",
+"types": "Legendary Artifact Creature Android Rogue",
+"pt": "2/3",
+"text": "When Lore enters, choose one —\n• Target creature gets +1/+0 until end of turn and can't be blocked this turn.\n• Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+"cmc": 3,
+"colors": [
+"U",
+"B"
+]
+},
+{
+"id": "TRK-252",
+"set": "TRK",
+"num": 252,
+"name": "Seven of Nine",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U B",
+"types": "Legendary Artifact Creature Human Scientist",
+"pt": "2/4",
+"text": "Whenever you face a dilemma, draw a card. (You face a dilemma as you choose one or more modes for a spell or ability.)",
+"cmc": 4,
+"colors": [
+"U",
+"B"
+]
+},
+{
+"id": "TRK-254",
+"set": "TRK",
+"num": 254,
+"name": "The Traveler",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "G U",
+"types": "Legendary Creature Scout",
+"pt": "*/3",
+"text": "Reach, vigilance\nStrange new worlds — The Traveler's power is equal to the number of differently named lands you control.",
+"cmc": 2,
+"colors": [
+"U",
+"G"
+]
+},
+{
+"id": "TRK-255",
+"set": "TRK",
+"num": 255,
+"name": "Vash, Freelance Archaeologist",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B G",
+"types": "Legendary Creature Human Rogue Scientist",
+"pt": "2/4",
+"text": "At the beginning of your upkeep, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)\nWhenever a card leaves your graveyard, draw a card. This ability triggers only once each turn.",
+"cmc": 3,
+"colors": [
+"B",
+"G"
+]
+},
+{
+"id": "TRK-256",
+"set": "TRK",
+"num": 256,
+"name": "Worf, Honor-Bound Warrior",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "RW RW",
+"types": "Legendary Creature Klingon Warrior Officer",
+"pt": "1/1",
+"text": "Whenever you attack while creatures you control have total power 8 or greater, double Worf's power until end of turn.\nTap two untapped artifacts and/or creatures you control: Put a +1/+1 counter on Worf. Activate only as a sorcery.",
+"cmc": 2,
+"colors": [
+"W",
+"R"
+]
+},
+{
+"id": "TRK-257",
+"set": "TRK",
+"num": 257,
+"name": "Year of Hell",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U R",
+"types": "Enchantment Saga",
+"pt": "",
+"text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI, II, III — Each player draws a card. This Saga deals 2 damage to each player.",
+"cmc": 3,
+"colors": [
+"U",
+"R"
+]
+},
+{
+"id": "TRK-259",
+"set": "TRK",
+"num": 259,
+"name": "Class-F Shuttlecraft",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3",
+"types": "Artifact Spacecraft",
+"pt": "",
+"text": "{T}: Add one mana of any color.\nStation (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 6+.)\nSTATION 6+\nFlying, vigilance",
+"cmc": 3,
+"colors": []
+},
+{
+"id": "TRK-260",
+"set": "TRK",
+"num": 260,
+"name": "Combadge",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3",
+"types": "Artifact Communicator Equipment",
+"pt": "",
+"text": "When you cast this spell, copy it. (The copy becomes a token.)\nEquipped creature has \"Whenever this creature attacks while you control another creature with a Communicator attached to it, this creature can't be blocked this turn.\"\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+"cmc": 3,
+"colors": []
+},
+{
+"id": "TRK-262",
+"set": "TRK",
+"num": 262,
+"name": "Cybernetic Specialist",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2",
+"types": "Artifact Creature Human Scientist",
+"pt": "2/1",
+"text": "When this creature enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)\n{1}, {T}: Put target card from your graveyard on the bottom of your library.",
+"cmc": 2,
+"colors": []
+},
+{
+"id": "TRK-265",
+"set": "TRK",
+"num": 265,
+"name": "The Holodeck",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "7",
+"types": "Legendary Artifact",
+"pt": "",
+"text": "Once during each of your turns, you may play a permanent card you own from outside the game or from your graveyard.",
+"cmc": 7,
+"colors": []
+},
+{
+"id": "TRK-269",
+"set": "TRK",
+"num": 269,
+"name": "Tea, Earl Grey, Hot",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2",
+"types": "Artifact Food",
+"pt": "",
+"text": "When this artifact enters, draw a card.\n{2}, {T}, Sacrifice this artifact: Choose one —\n• This artifact deals 2 damage to target opponent.\n• You gain 3 life.",
+"cmc": 2,
+"colors": []
+},
+{
+"id": "TRK-270",
+"set": "TRK",
+"num": 270,
+"name": "Tricorder",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "Equipped creature gets +1/+1.\nWhenever equipped creature attacks, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+"cmc": 1,
+"colors": []
+},
+{
+"id": "TRK-271",
+"set": "TRK",
+"num": 271,
+"name": "Type-2 Phaser",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2",
+"types": "Artifact Equipment",
+"pt": "",
+"text": "When this Equipment enters, tap target creature an opponent controls and put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)\nEquipped creature gets +3/+0.\nEquip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)",
+"cmc": 2,
+"colors": []
+},
+{
+"id": "TRK-277",
+"set": "TRK",
+"num": 277,
+"name": "Bajor",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land Planet",
+"pt": "",
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {R} or {W}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-279",
+"set": "TRK",
+"num": 279,
+"name": "Breeding Pool",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land Forest Island",
+"pt": "",
+"text": "({T}: Add {G} or {U}.)\nAs Breeding Pool enters, you may pay 2 life. If you don't, it enters tapped.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-280",
+"set": "TRK",
+"num": 280,
+"name": "Cardassia Prime",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land Planet",
+"pt": "",
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {W} or {B}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-281",
+"set": "TRK",
+"num": 281,
+"name": "Earth, Sector 001",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land Planet",
+"pt": "",
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {G} or {U}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-282",
+"set": "TRK",
+"num": 282,
+"name": "Federation Outpost",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped unless you control two or more other lands.\nWhen this land enters untapped, choose one —\n• You gain 2 life.\n• Surveil 1.\n{T}: Add {W}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-283",
+"set": "TRK",
+"num": 283,
+"name": "Ferenginar",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land Planet",
+"pt": "",
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {B} or {G}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-284",
+"set": "TRK",
+"num": 284,
+"name": "Gaseous Anomaly",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "{T}: Add {C}.\n{5}{U}, {T}, Sacrifice this land: Draw two cards. Create a tapped Planet land token named New Planet with \"{T}: Add one mana of any color.\"",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-291",
+"set": "TRK",
+"num": 291,
+"name": "Qo'noS",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land Planet",
+"pt": "",
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {B} or {R}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-292",
+"set": "TRK",
+"num": 292,
+"name": "Quark's Bar",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land",
+"pt": "",
+"text": "This land enters tapped unless you control two or more other lands.\nWhen this land enters untapped, choose one —\n• This land deals 1 damage to each opponent.\n• Surveil 1.\n{T}: Add {R}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-293",
+"set": "TRK",
+"num": 293,
+"name": "Risa",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Land Planet",
+"pt": "",
+"text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {G} or {W}.",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-307",
+"set": "TRK",
+"num": 307,
+"name": "Plains",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Plains",
+"pt": "",
+"text": "({T}: Add {W}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-308",
+"set": "TRK",
+"num": 308,
+"name": "Island",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Island",
+"pt": "",
+"text": "({T}: Add {U}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-31",
+"set": "TRK",
+"num": 31,
+"name": "Pure Energy",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Sorcery",
+"pt": "",
+"text": "Distribute two +1/+1 counters among one or two target creatures.\nBeam me up {2}{W} (You may cast this card from your graveyard for {2}{W} if you also return a creature you control to its owner’s hand. Then exile this spell.)",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-315",
+"set": "TRK",
+"num": 315,
+"name": "Mountain",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Mountain",
+"pt": "",
+"text": "({T}: Add {R}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-319",
+"set": "TRK",
+"num": 319,
+"name": "Island",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Island",
+"pt": "",
+"text": "({T}: Add {U}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-32",
+"set": "TRK",
+"num": 32,
+"name": "Rutherford, Upgraded Ensign",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Legendary Creature Human Artificer",
+"pt": "2/2",
+"text": "When Rutherford enters, look at the top six cards of your library. You may reveal an artifact card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.\nWhenever you cast a Spacecraft spell, put a +1/+1 counter on target creature.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-341",
+"set": "TRK",
+"num": 341,
+"name": "Command Subadjunct",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "W",
+"types": "Artifact Creature Borg",
+"pt": "2/1",
+"text": "Artifact creatures you control have vigilance.",
+"cmc": 1,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-35",
+"set": "TRK",
+"num": 35,
+"name": "Shields Up!",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Instant",
+"pt": "",
+"text": "Target artifact or creature you control gains hexproof and indestructible until end of turn. If it's a creature, put a +1/+1 counter on it. (It can't be the target of spells or abilities your opponents control. Damage and effects that say \"destroy\" don't destroy it.)",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-36",
+"set": "TRK",
+"num": 36,
+"name": "Shuttle Ace",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 W",
+"types": "Creature Kelpien Pilot",
+"pt": "4/4",
+"text": "During your turn, this creature has flying.\nWhenever this creature becomes tapped, you gain 2 life.",
+"cmc": 5,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-367",
+"set": "TRK",
+"num": 367,
+"name": "Peace in Our Time",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "3 W",
+"types": "Enchantment",
+"pt": "",
+"text": "At the beginning of combat on each player's turn, that player may draw a card. If they do, they can't attack this turn and you put a peace counter on this enchantment.\nAt the beginning of your upkeep, if this enchantment has twelve or more peace counters on it, you win the game.",
+"cmc": 4,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-37",
+"set": "TRK",
+"num": 37,
+"name": "Sulu, Space Swashbuckler",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Legendary Creature Human Pilot",
+"pt": "2/2",
+"text": "First strike\nWhenever Sulu becomes tapped, if an Equipment or Spacecraft entered the battlefield under your control this turn, draw a card.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-38",
+"set": "TRK",
+"num": 38,
+"name": "Tactical Officer",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Creature Human Officer",
+"pt": "2/1",
+"text": "Whenever you attack while creatures you control have total power 8 or greater, put a +1/+1 counter on this creature. Untap it.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-39",
+"set": "TRK",
+"num": 39,
+"name": "Test of Conviction",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose one —\n• Battle Stations — Put a +1/+1 counter on each creature you control.\n• Begin Negotiations — Target opponent draws a card. You draw two cards.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-4",
+"set": "TRK",
+"num": 4,
+"name": "Assembly Specialist",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Artifact Creature Borg",
+"pt": "1/1",
+"text": "When this creature enters, create a 1/1 colorless Borg artifact creature token.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-408",
+"set": "TRK",
+"num": 408,
+"name": "Troubling Tribbles",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 W",
+"types": "Creature Tribble",
+"pt": "0/1",
+"text": "This creature can't block.\nAt the beginning of your upkeep, create a token that's a copy of this creature.",
+"cmc": 3,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-432",
+"set": "TRK",
+"num": 432,
+"name": "The Duras Sisters",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "BR BR",
+"types": "Legendary Creature Klingon Warrior",
+"pt": "3/2",
+"text": "When The Duras Sisters die, create a 2/1 red Klingon Warrior creature token with haste.",
+"cmc": 2,
+"colors": [
+"B",
+"R"
+]
+},
+{
+"id": "TRK-437",
+"set": "TRK",
+"num": 437,
+"name": "General Chang, Cold Warrior",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Legendary Creature Klingon Warrior Officer",
+"pt": "1/2",
+"text": "{1}, Sacrifice a creature: Put a +1/+1 counter on each Klingon you control.",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-44",
+"set": "TRK",
+"num": 44,
+"name": "U.S.S. Excelsior, Cutting Edge",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Legendary Artifact",
+"pt": "",
+"text": "",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-45",
+"set": "TRK",
+"num": 45,
+"name": "Vexing Drone",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Artifact Creature Borg",
+"pt": "2/2",
+"text": "When this creature enters, tap target creature an opponent controls.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-48",
+"set": "TRK",
+"num": 48,
+"name": "Cetacean Ops",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Creature Whale Officer",
+"pt": "3/3",
+"text": "Ward {1} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)\nWhenever you cast a noncreature spell, put a +1/+1 counter on this creature.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-484",
+"set": "TRK",
+"num": 484,
+"name": "Swamp",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "",
+"types": "Basic Land Swamp",
+"pt": "",
+"text": "({T}: Add {B}.)",
+"cmc": 0,
+"colors": []
+},
+{
+"id": "TRK-50",
+"set": "TRK",
+"num": 50,
+"name": "Cloistered Telepath",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Creature Talosian Advisor",
+"pt": "2/1",
+"text": "Flash\nWhen this creature enters, draw a card, then discard a card.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-52",
+"set": "TRK",
+"num": 52,
+"name": "Data, New Life",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Legendary Artifact Creature Android Scientist",
+"pt": "0/1",
+"text": "Whenever you draw a card, put a +1/+1 counter on Data.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-55",
+"set": "TRK",
+"num": 55,
+"name": "Emergency Holographic Crew",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Artifact Creature Illusion Officer",
+"pt": "3/4",
+"text": "When this creature enters, choose one —\n• Return target Spacecraft card from your graveyard to your hand.\n• Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-59",
+"set": "TRK",
+"num": 59,
+"name": "Federation Probe",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "U",
+"types": "Artifact Creature Construct",
+"pt": "1/1",
+"text": "Flying\nWhen this creature enters, choose one —\n• Target creature gets +1/+1 until end of turn.\n• Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+"cmc": 1,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-60",
+"set": "TRK",
+"num": 60,
+"name": "Guidance Failure",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Instant",
+"pt": "",
+"text": "This spell costs {1} less to cast if it targets an attacking creature.\nTarget creature or Spacecraft's owner puts it on their choice of the top or bottom of their library.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-62",
+"set": "TRK",
+"num": 62,
+"name": "Highly Illogical",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Instant",
+"pt": "",
+"text": "Kicker {1}{U} (You may pay an additional {1}{U} as you cast this spell.)\nCounter target spell with mana value 2 or less. If this spell was kicked, instead counter target spell.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-67",
+"set": "TRK",
+"num": 67,
+"name": "Jett Reno, Problem Solver",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Legendary Creature Human Artificer",
+"pt": "1/2",
+"text": "Whenever Jett Reno becomes tapped, surveil 1. If her power is 4 or greater, instead draw a card.\nWhenever you face a dilemma, put a +1/+1 counter on Jett Reno. (You face a dilemma as you choose one or more modes for a spell or ability.)",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-71",
+"set": "TRK",
+"num": 71,
+"name": "Make It So",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 U",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose one —\n• Untap target permanent you control. Target player draws two cards.\n• Create a 1/1 red Officer creature token and draw two cards.",
+"cmc": 4,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-73",
+"set": "TRK",
+"num": 73,
+"name": "Melkotian Adjudicator",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Creature Melkotian Advisor",
+"pt": "2/1",
+"text": "Flying, vigilance\nWhenever you face a dilemma, put a +1/+1 counter on this creature. (You face a dilemma as you choose one or more modes for a spell or ability.)",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-75",
+"set": "TRK",
+"num": 75,
+"name": "Nyota Uhura, Communications",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Legendary Creature Human Officer",
+"pt": "2/4",
+"text": "Hailing Frequencies — As Nyota Uhura enters, choose a number between 0 and 10.\nOpen a Channel — Whenever an opponent casts a spell with mana value equal to the chosen number, you draw a card.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-77",
+"set": "TRK",
+"num": 77,
+"name": "Romulan Bird-of-Prey",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Artifact Spacecraft",
+"pt": "",
+"text": "Cloaking Device — As long as this Spacecraft isn't a creature, it has hexproof.\nWhenever you cast a noncreature spell, if this Spacecraft isn't a creature, put two charge counters on it.\nStation\nSTATION 8+\nFlying",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-8",
+"set": "TRK",
+"num": 8,
+"name": "Command Decision",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 W",
+"types": "Sorcery",
+"pt": "",
+"text": "Choose one —\n• Destroy target creature with power 4 or greater.\n• Draw a card.",
+"cmc": 2,
+"colors": [
+"W"
+]
+},
+{
+"id": "TRK-81",
+"set": "TRK",
+"num": 81,
+"name": "Starfleet Spanner Jockey",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 U",
+"types": "Creature Human Artificer",
+"pt": "3/3",
+"text": "Defender\nAs long as you've cast a noncreature spell this turn, this creature can attack as though it didn't have defender.",
+"cmc": 2,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-83",
+"set": "TRK",
+"num": 83,
+"name": "Suurok-Class Science Vessel",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Artifact Spacecraft",
+"pt": "",
+"text": "When this Spacecraft enters, draw a card.\nStation (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 5+.)\nSTATION 5+\nFlying",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-84",
+"set": "TRK",
+"num": 84,
+"name": "Suus Mahna Practitioner",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Creature Vulcan Officer",
+"pt": "3/2",
+"text": "Strange new worlds — {4}{U}, {T}: Tap target creature. This ability costs {X} less to activate, where X is the number of differently named lands you control.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-86",
+"set": "TRK",
+"num": 86,
+"name": "Those Old Scientists",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "2 U",
+"types": "Enchantment Saga",
+"pt": "",
+"text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Draw two cards, then discard two cards.\nII — Return up to one target artifact, instant, or sorcery card from your graveyard to your hand.\nIII — Choose up to two target cards in graveyards. The owners of those cards shuffle them into their libraries.",
+"cmc": 3,
+"colors": [
+"U"
+]
+},
+{
+"id": "TRK-91",
+"set": "TRK",
+"num": 91,
+"name": "Armus, Skin of Evil",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "5 B B",
+"types": "Legendary Creature Ooze Horror",
+"pt": "6/6",
+"text": "Menace\nAt the beginning of your end step, target opponent discards two cards.\n{2}{B}, Discard this card: Target creature gets -4/-4 until end of turn.",
+"cmc": 7,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-92",
+"set": "TRK",
+"num": 92,
+"name": "Assault Drone",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Artifact Creature Borg",
+"pt": "2/4",
+"text": "Artifact creatures you control get +1/+0.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-93",
+"set": "TRK",
+"num": 93,
+"name": "Automated Warfare System",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "2 B",
+"types": "Artifact Creature Construct",
+"pt": "2/2",
+"text": "Flying\nWhenever this creature attacks, you may sacrifice another creature or artifact. If you do, draw a card.",
+"cmc": 3,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-95",
+"set": "TRK",
+"num": 95,
+"name": "Battle-Scarred Survivalist",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Creature Klingon Scout",
+"pt": "1/1",
+"text": "Menace (This creature can't be blocked except by two or more creatures.)\nWhenever another creature dies, put a +1/+1 counter on this creature. This ability triggers only once each turn.",
+"cmc": 2,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-96",
+"set": "TRK",
+"num": 96,
+"name": "Blastoneuron",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "3 B",
+"types": "Creature Jellyfish Leech",
+"pt": "2/2",
+"text": "Flying\nWhen this creature enters, exile target creature card with mana value 3 or less from your graveyard. Create a token that's a copy of it. That token gains haste. Sacrifice it at the beginning of the next end step.\nWhenever one or more cards leave your graveyard, each opponent loses 1 life and you gain 1 life.",
+"cmc": 4,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-97",
+"set": "TRK",
+"num": 97,
+"name": "Cha'DIch Investigator",
+"rarity": "common",
+"treatment": "normal",
+"artist": "",
+"cost": "4 B",
+"types": "Creature Klingon Warrior",
+"pt": "4/4",
+"text": "When this creature enters, create a 2/1 red Klingon Warrior creature token with haste.",
+"cmc": 5,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-98",
+"set": "TRK",
+"num": 98,
+"name": "Collation Trimatrix",
+"rarity": "rare",
+"treatment": "normal",
+"artist": "",
+"cost": "B",
+"types": "Artifact Creature Borg",
+"pt": "1/1",
+"text": "Tap three untapped artifact creatures you control: You draw a card and lose 1 life.",
+"cmc": 1,
+"colors": [
+"B"
+]
+},
+{
+"id": "TRK-99",
+"set": "TRK",
+"num": 99,
+"name": "Collective Drone",
+"rarity": "uncommon",
+"treatment": "normal",
+"artist": "",
+"cost": "1 B",
+"types": "Artifact Creature Borg",
+"pt": "*/2",
+"text": "Collective Drone's power is equal to the number of artifact creatures you control.",
+"cmc": 2,
+"colors": [
+"B"
+]
 }
 ]
