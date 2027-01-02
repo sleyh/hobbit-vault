@@ -1404,11 +1404,6 @@
   "sleeves": "",
   "main": [
    {
-    "card": "HOB-61",
-    "printing": "Foil",
-    "qty": 1
-   },
-   {
     "card": "HOB-62",
     "printing": "Normal",
     "qty": 3
@@ -1419,14 +1414,9 @@
     "qty": 2
    },
    {
-    "card": "HOB-75",
-    "printing": "Normal",
-    "qty": 1
-   },
-   {
     "card": "HOB-77",
     "printing": "Normal",
-    "qty": 2
+    "qty": 1
    },
    {
     "card": "HOB-148",
@@ -1435,26 +1425,6 @@
    },
    {
     "card": "HOB-164",
-    "printing": "Normal",
-    "qty": 2
-   },
-   {
-    "card": "HOB-170",
-    "printing": "Foil",
-    "qty": 1
-   },
-   {
-    "card": "HOB-222",
-    "printing": "Foil",
-    "qty": 1
-   },
-   {
-    "card": "HOB-224",
-    "printing": "Foil",
-    "qty": 1
-   },
-   {
-    "card": "HOB-297",
     "printing": "Normal",
     "qty": 1
    },
@@ -1494,6 +1464,11 @@
     "qty": 1
    },
    {
+    "card": "TMT-101",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
     "card": "TLA-103",
     "printing": "Normal",
     "qty": 1
@@ -1504,7 +1479,22 @@
     "qty": 1
    },
    {
+    "card": "TRK-158",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
+    "card": "TRK-178",
+    "printing": "Normal",
+    "qty": 2
+   },
+   {
     "card": "FRA-190",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "TMT-208",
     "printing": "Normal",
     "qty": 1
    },
@@ -1550,6 +1540,11 @@
    },
    {
     "card": "TRK-292",
+    "printing": "Normal",
+    "qty": 1
+   },
+   {
+    "card": "BLB-395",
     "printing": "Normal",
     "qty": 1
    },

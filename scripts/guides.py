@@ -11,7 +11,7 @@ PLANS = {
     'elves': "Ramp and Landfall. Play extra lands every turn, let each land drop grow your Elves and make tokens, then finish with big Landfall turns. A turn-1 Elvish Mystic puts you a full turn ahead.",
     'rabbits': "Go wide. Flood the board with Rabbits and tokens, draw cards off every token with Caretaker's Talent, then pump the whole team and attack.",
     'allies': "Go wide with Allies. Almost every creature is an Ally, and each new one triggers the others: Haru turns a land into an attacker, Avatar Enthusiasts and Earth King's Lieutenant grow, White Lotus Reinforcements and Suki pump the team. Flood the board by turn 4, then attack together; Rocky Rebuke, Path to Redemption and Razor Rings clear the one blocker in the way.",
-    'villains': "Removal and big threats. Ten removal spells clear the way, most of them for 2 mana, then Smaug, Shark Shredder or any creature carrying Umezawa's Jitte wins the game. Death in the Family, Epic Downfall and End of the Hunt exile, so they also beat death triggers.",
+    'villains': "Removal and big threats. Twelve removal spells clear the way, most of them for 2 mana, then Slash, Smaug, Shark Shredder or any creature carrying Umezawa's Jitte wins the game. Death in the Family, Epic Downfall and End of the Hunt exile, so they also beat death triggers.",
     'robots': "Artifact aggro. Flood the board with cheap Robots, let Casey Jones dig for more artifacts, grow the team with Chrome Dome and Donatello, slip Fugitive Droid through, and clear blockers with Manhole Missile and Henchbots.",
     'otters': "Tempo with spells. Start with Stormcatch Mentor and Coruscation Mage, cast cheap spells every turn to grow and ping, clear blockers with Flame Lash and Rabid Gnaw, and finish with Quaketusk Boar, Dragonhawk and Eluge.",
 }
@@ -400,12 +400,10 @@ G['villains'] = {'main': {
   "Tokka & Rahzar, Terrible Twos": ("2-mana 3/2 menace that can't be countered; punishes spells cast for less than their mana value with 3 damage.", "Attack early. It counts your own cheated spells too, such as one cast with Cruelclaw."),
   "The Duras Sisters": ("2-mana 3/2 that leaves a 2/1 haste Klingon when it dies.", "Attack early; also a good sacrifice for Bolg."),
   "The Infamous Cruelclaw": ("3-mana 3/3 menace: when it hits the player, you may cast a card from your library by discarding one.", "Clear blockers first, then trade a spare land in hand for a free spell."),
-  "Azog, Moria's Ruin": ("3-mana 1/3 that destroys a creature when it enters; its controller gets a Goblin Army as big as its power.", "Best on a creature with strong abilities but little power."),
   "Kurn, Son of Mogh": ("3-mana 2/3 deathtouch that draws a card for 1 life whenever it attacks.", "Attack when they have few blockers; nobody likes trading with deathtouch."),
   "Raven Eagle": ("3-mana 2/3 flyer that exiles graveyard cards and makes a Clue if it was a creature.", "Great carrier for Umezawa's Jitte."),
   "The Master of Lake-town": ("3-mana 3/2 deathtouch that mills players who lose life.", "Strong blocker. It mills you as well; when it dies you draw for each graveyard with seven or more cards."),
   "Shark Shredder, Killer Clone": ("4-mana 4/4 first strike that steals a creature from their graveyard when it hits the player.", "Kill something good first, then connect to bring it back on your side."),
-  "Head of the Hunt": ("4-mana 4/3 with flash: enemy creatures that would die are exiled and give you a 2/2 Wolf.", "Play it on their turn, before your destroy spells, to get a Wolf for each and stop death triggers."),
   "Bolg of the North": ("5-mana 5/5 that can sacrifice a creature to deal its power as damage.", "Sacrifice a small creature that has done its job; excess damage becomes a Goblin Army."),
   "Smaug, Wicked Worm": ("5-mana 5/5 flyer that makes Treasures for your opponent's artifacts.", "Your main finisher. Spells paid with a Treasure draw you a card for 1 life."),
   "Cruel Administrator": ("5-mana 5/4 that makes a 2/2 Soldier every time it attacks.", "Attack with something first and play it afterwards for an extra +1/+1 counter."),
@@ -416,8 +414,12 @@ G['villains'] = {'main': {
   "End of the Hunt": ("2-mana sorcery: they exile their creature with the highest mana value.", "It doesn't target, so it gets around hexproof and ward."),
   "Umezawa's Jitte": ("Equipment that gains two counters whenever its carrier deals combat damage.", "Your strongest card. Put it on a flyer or menace creature; use counters for -1/-1 on small creatures, +2/+2 or 2 life."),
   "Sword of Sinew and Steel": ("Equipment: +2/+2 and protection from black and red.", "Black and red creatures can't block the carrier; a hit also destroys an artifact."),
-  "The Arkenstone": ("5 mana: your creatures get +1/+1 and you draw an extra card every turn.", "Play it once the board is under control; it wins long games."),
   "The Fire Nation Drill": ("4-mana 6/3 trample Vehicle that can destroy a creature with power 4 or less when it enters.", "Use it as removal first, then crew it with a small creature. Pay 1 to switch off hexproof and indestructible."),
+  "Munitions Enthusiast": ("2-mana 3/2 trample that deals 1 damage to any target when it dies.", "Attack early; also a fine sacrifice for Bolg."),
+  "Raphael, Most Attitude": ("4-mana 4/3 menace that exiles your top card whenever another creature of yours enters.", "Play creatures while he is out, then attack with him: that turn you may play one of the exiled cards."),
+  "Transporter Malfunction": ("2-mana sorcery: 3 damage to any target.", "Kill an early creature or finish the player. Later you can cast it again from the graveyard for 6 mana by returning a creature to hand."),
+  "Slash, Reptile Rampager": ("5-mana 7/5: 2 damage to the opponent whenever another creature of yours enters.", "Finisher. Every attack makes a 2/2 Mutant, which triggers him again."),
+  "Sword of Vengeance": ("Equipment: +2/+0, first strike, vigilance, trample and haste.", "Put it on a fresh creature to attack at once; great with Cruelclaw or Shark Shredder."),
 }, 'spares': {}}
 
 out = {d: {'plan': PLANS[d], 'main': {k: {'role': r, 'play': p} for k, (r, p) in v['main'].items()}, 'spares': v['spares']} for d, v in G.items()}

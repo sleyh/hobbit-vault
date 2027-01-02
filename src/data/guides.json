@@ -1122,7 +1122,7 @@
   "spares": {}
  },
  "villains": {
-  "plan": "Removal and big threats. Ten removal spells clear the way, most of them for 2 mana, then Smaug, Shark Shredder or any creature carrying Umezawa's Jitte wins the game. Death in the Family, Epic Downfall and End of the Hunt exile, so they also beat death triggers.",
+  "plan": "Removal and big threats. Twelve removal spells clear the way, most of them for 2 mana, then Slash, Smaug, Shark Shredder or any creature carrying Umezawa's Jitte wins the game. Death in the Family, Epic Downfall and End of the Hunt exile, so they also beat death triggers.",
   "main": {
    "Front Porch Sentries": {
     "role": "2-mana 2/2 that gives an enemy creature -1/-1 when it dies.",
@@ -1140,10 +1140,6 @@
     "role": "3-mana 3/3 menace: when it hits the player, you may cast a card from your library by discarding one.",
     "play": "Clear blockers first, then trade a spare land in hand for a free spell."
    },
-   "Azog, Moria's Ruin": {
-    "role": "3-mana 1/3 that destroys a creature when it enters; its controller gets a Goblin Army as big as its power.",
-    "play": "Best on a creature with strong abilities but little power."
-   },
    "Kurn, Son of Mogh": {
     "role": "3-mana 2/3 deathtouch that draws a card for 1 life whenever it attacks.",
     "play": "Attack when they have few blockers; nobody likes trading with deathtouch."
@@ -1159,10 +1155,6 @@
    "Shark Shredder, Killer Clone": {
     "role": "4-mana 4/4 first strike that steals a creature from their graveyard when it hits the player.",
     "play": "Kill something good first, then connect to bring it back on your side."
-   },
-   "Head of the Hunt": {
-    "role": "4-mana 4/3 with flash: enemy creatures that would die are exiled and give you a 2/2 Wolf.",
-    "play": "Play it on their turn, before your destroy spells, to get a Wolf for each and stop death triggers."
    },
    "Bolg of the North": {
     "role": "5-mana 5/5 that can sacrifice a creature to deal its power as damage.",
@@ -1204,13 +1196,29 @@
     "role": "Equipment: +2/+2 and protection from black and red.",
     "play": "Black and red creatures can't block the carrier; a hit also destroys an artifact."
    },
-   "The Arkenstone": {
-    "role": "5 mana: your creatures get +1/+1 and you draw an extra card every turn.",
-    "play": "Play it once the board is under control; it wins long games."
-   },
    "The Fire Nation Drill": {
     "role": "4-mana 6/3 trample Vehicle that can destroy a creature with power 4 or less when it enters.",
     "play": "Use it as removal first, then crew it with a small creature. Pay 1 to switch off hexproof and indestructible."
+   },
+   "Munitions Enthusiast": {
+    "role": "2-mana 3/2 trample that deals 1 damage to any target when it dies.",
+    "play": "Attack early; also a fine sacrifice for Bolg."
+   },
+   "Raphael, Most Attitude": {
+    "role": "4-mana 4/3 menace that exiles your top card whenever another creature of yours enters.",
+    "play": "Play creatures while he is out, then attack with him: that turn you may play one of the exiled cards."
+   },
+   "Transporter Malfunction": {
+    "role": "2-mana sorcery: 3 damage to any target.",
+    "play": "Kill an early creature or finish the player. Later you can cast it again from the graveyard for 6 mana by returning a creature to hand."
+   },
+   "Slash, Reptile Rampager": {
+    "role": "5-mana 7/5: 2 damage to the opponent whenever another creature of yours enters.",
+    "play": "Finisher. Every attack makes a 2/2 Mutant, which triggers him again."
+   },
+   "Sword of Vengeance": {
+    "role": "Equipment: +2/+0, first strike, vigilance, trample and haste.",
+    "play": "Put it on a fresh creature to attack at once; great with Cruelclaw or Shark Shredder."
    }
   },
   "spares": {}
